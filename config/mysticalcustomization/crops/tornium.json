@@ -6,7 +6,6 @@
     "item": "mystical_extended_tier:tornium_essence"
   },
   "essence": "mystical_extended_tier:tornium_essence",
-  "color": "B0B0B0",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "B0B0B0",
+    "essence": "FFFFFF",
+    "seeds": "B0B0B0"
   }
 }

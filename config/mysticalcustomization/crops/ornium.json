@@ -6,7 +6,6 @@
     "item": "mystical_extended_tier:ornium_essence"
   },
   "essence": "mystical_extended_tier:ornium_essence",
-  "color": "C762FF",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "C762FF",
+    "essence": "FFFFFF",
+    "seeds": "C762FF"
   }
 }

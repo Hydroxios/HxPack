@@ -6,7 +6,6 @@
     "item": "mysticalagriculture:prudentium_essence"
   },
   "essence": "mysticalagriculture:prudentium_essence",
-  "color": "00FF3F",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "008C23",
+    "essence": "FFFFFF",
+    "seeds": "008C23"
   }
 }

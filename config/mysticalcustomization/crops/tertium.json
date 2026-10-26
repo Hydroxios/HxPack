@@ -6,7 +6,6 @@
     "item": "mysticalagriculture:tertium_essence"
   },
   "essence": "mysticalagriculture:tertium_essence",
-  "color": "FF6300",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "B74900",
+    "essence": "FFFFFF",
+    "seeds": "B74900"
   }
 }

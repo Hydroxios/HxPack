@@ -6,7 +6,6 @@
     "item": "mysticalexpansion:extremium_essence"
   },
   "essence": "mysticalexpansion:extremium_essence",
-  "color": "FF4D00",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "FF4D00",
+    "essence": "FFFFFF",
+    "seeds": "FF4D00"
   }
 }

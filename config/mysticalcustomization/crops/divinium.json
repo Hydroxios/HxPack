@@ -6,7 +6,6 @@
     "item": "mysticalexpansion:divinium_essence"
   },
   "essence": "mysticalexpansion:divinium_essence",
-  "color": "FDFF00",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "FDFF00",
+    "essence": "FFFFFF",
+    "seeds": "FDFF00"
   }
 }

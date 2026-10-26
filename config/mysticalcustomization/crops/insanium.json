@@ -6,7 +6,6 @@
     "item": "mysticalagradditions:insanium_essence"
   },
   "essence": "mysticalagradditions:insanium_essence",
-  "color": "A400FF",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "40005E",
+    "essence": "FFFFFF",
+    "seeds": "40005E"
   }
 }

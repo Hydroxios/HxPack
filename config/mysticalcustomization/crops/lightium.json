@@ -6,7 +6,6 @@
     "item": "mystical_extended_tier:lightium_essence"
   },
   "essence": "mystical_extended_tier:lightium_essence",
-  "color": "9DD5FF",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "9DD5FF",
+    "essence": "FFFFFF",
+    "seeds": "9DD5FF"
   }
 }

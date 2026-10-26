@@ -6,7 +6,6 @@
     "item": "mystical_extended_tier:ouranium_essence"
   },
   "essence": "mystical_extended_tier:ouranium_essence",
-  "color": "37E1FF",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "37E1FF",
+    "essence": "FFFFFF",
+    "seeds": "37E1FF"
   }
 }

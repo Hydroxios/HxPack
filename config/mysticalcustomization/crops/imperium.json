@@ -6,7 +6,6 @@
     "item": "mysticalagriculture:imperium_essence"
   },
   "essence": "mysticalagriculture:imperium_essence",
-  "color": "0093FF",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "007FDB",
+    "essence": "FFFFFF",
+    "seeds": "007FDB"
   }
 }

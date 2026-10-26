@@ -6,7 +6,6 @@
     "item": "mysticalagriculture:supremium_essence"
   },
   "essence": "mysticalagriculture:supremium_essence",
-  "color": "FF0000",
   "textures": {
     "flower": "mysticalagriculture:block/flower_ingot",
     "essence": "mysticalagriculture:item/essence_ingot",
@@ -16,5 +15,10 @@
     "crafting": false,
     "infusion": false,
     "reprocessor": false
+  },
+  "colors": {
+    "flower": "C40000",
+    "essence": "FFFFFF",
+    "seeds": "C40000"
   }
 }

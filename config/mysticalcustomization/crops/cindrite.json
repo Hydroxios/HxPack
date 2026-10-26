@@ -1,0 +1,17 @@
+{
+  "name": "Cindrite",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:3",
+  "ingredient": {
+    "item": "hxpack:cindrite"
+  },
+  "color": "F07A1A",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  },
+  "recipes": {
+    "infusion": false
+  }
+}

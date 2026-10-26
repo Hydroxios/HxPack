@@ -1,0 +1,1020 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "avaritia"
+	group: "30C583B8C092A38B"
+	icon: "avaritia:neutron_gear"
+	id: "2011CBDAD8D4D162"
+	order_index: 4
+	quest_links: [
+		{
+			id: "5EF4B3F4D19C4C56"
+			linked_quest: "3C34BAE003468435"
+			x: -2.5d
+			y: 8.5d
+		}
+		{
+			id: "69488799750D3BF7"
+			linked_quest: "4E5B745476CD1BB8"
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			id: "63546B7B92A4073A"
+			linked_quest: "1F9D56A6997982D6"
+			x: 2.5d
+			y: 8.5d
+		}
+	]
+	quests: [
+		{
+			id: "2758104B3F684886"
+			tasks: [{
+				id: "3D7B98280DDB099B"
+				item: "avaritia:sculk_crafting_table"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2758104B3F684886"]
+			id: "628CD04ED4826235"
+			tasks: [{
+				id: "78394D73A39679B5"
+				item: "avaritia:nether_crafting_table"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["628CD04ED4826235"]
+			id: "127FE0C23FD6DF02"
+			tasks: [{
+				id: "2198562332A32FC1"
+				item: "avaritia:end_crafting_table"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["127FE0C23FD6DF02"]
+			id: "3091111BCA28821A"
+			tasks: [{
+				id: "65F21E4AB60F5B15"
+				item: "avaritia:extreme_crafting_table"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3091111BCA28821A"]
+			id: "6F9B6733F349DAD9"
+			tasks: [{
+				id: "0F11ECD398B295B1"
+				item: "avaritia:neutron_collector"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F9B6733F349DAD9"]
+			id: "403A8FD6422193BC"
+			tasks: [{
+				id: "19D3DB088965D1F6"
+				item: "avaritia:neutron_pile"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["403A8FD6422193BC"]
+			id: "5ED60DFAB78E155E"
+			tasks: [{
+				id: "24195C8858533E6A"
+				item: "avaritia:neutron_nugget"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5ED60DFAB78E155E"]
+			id: "04D74496487C8C3A"
+			tasks: [{
+				id: "4A2FCC5D310E8BE9"
+				item: "avaritia:neutron_ingot"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04D74496487C8C3A"]
+			id: "3073618AEDE13A2D"
+			tasks: [{
+				id: "2708D807A0DFCFA8"
+				item: "avaritia:neutron"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6F9B6733F349DAD9"]
+			id: "624F733037A1280C"
+			tasks: [{
+				id: "35439D0B371DE677"
+				item: "avaritia:dense_neutron_collector"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3091111BCA28821A"]
+			id: "369A56F6EE63BAF8"
+			tasks: [{
+				id: "1E2C9AB7EB84A7AB"
+				item: "avaritia:neutron_compressor"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: false
+			id: "6173D213E7B81814"
+			tasks: [{
+				id: "02E01A6EDB967D06"
+				item: "avaritia:dense_neutron_compressor"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["624F733037A1280C"]
+			id: "46770C2780265255"
+			tasks: [{
+				id: "55A2C686FA3F9D94"
+				item: "avaritia:denser_neutron_collector"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6173D213E7B81814"]
+			id: "5F393E3259CB5CE0"
+			tasks: [{
+				id: "09D2346B30883532"
+				item: "avaritia:denser_neutron_compressor"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46770C2780265255"]
+			id: "2119F66937B62467"
+			tasks: [{
+				id: "4597448760A320B7"
+				item: "avaritia:densest_neutron_collector"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F393E3259CB5CE0"]
+			id: "5D64F4867160F76A"
+			tasks: [{
+				id: "41EB49E2A253D14A"
+				item: "avaritia:densest_neutron_compressor"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"31747A7FEC6CD3E7"
+				"612AD9D3BD67F8DC"
+				"31B6A49E086FA1C3"
+				"431F7E5B52281D2A"
+				"443919C34C674E1B"
+				"0EB1B9EE71D02F47"
+				"14B8ABFB9ED901D2"
+				"5ADCDBB61A3B4758"
+				"5D9C83FE6B3DCC52"
+				"2453CC5BCCEAC96F"
+				"3FD31A17DCD57440"
+				"1FF9809B4870F2C0"
+				"6495DA309E7B65CD"
+				"0169AC8B77C88CF3"
+				"117647F716980802"
+				"687BDC192D737E0C"
+				"109F789B4C275CBE"
+				"58680BC78AA7216F"
+				"18D193D55F0D906E"
+				"160AF78C35EA2206"
+				"7FDC64A127A760F6"
+				"30744CEA1460A813"
+				"4BAD36D58D5FAEC9"
+				"412AD4C27D40F959"
+				"1EDA4A3CC5DAABCD"
+				"3327C193412B9FAA"
+				"73C2603F48E838E2"
+				"5E03AB07452BFD56"
+			]
+			hide_dependency_lines: true
+			icon_scale: 2.0d
+			id: "23B0B8FB66718043"
+			shape: "none"
+			tasks: [{
+				id: "0A10B36134117659"
+				item: "avaritia:eternal_singularity"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "31747A7FEC6CD3E7"
+			shape: "none"
+			tasks: [{
+				id: "52E97ABDD321AD32"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:lapis_lazuli"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "431F7E5B52281D2A"
+			shape: "none"
+			tasks: [{
+				id: "6FA49911FADD4E7C"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:blue_ice"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "1FF9809B4870F2C0"
+			shape: "none"
+			tasks: [{
+				id: "060D48F3DDDE2CF7"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:netherite"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "3327C193412B9FAA"
+			shape: "none"
+			tasks: [{
+				id: "0EEEE74D83793E3B"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:obsidian"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "612AD9D3BD67F8DC"
+			shape: "none"
+			tasks: [{
+				id: "7C835415A053B8D1"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:copper"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "31B6A49E086FA1C3"
+			shape: "none"
+			tasks: [{
+				id: "35E14A9ACC6F740E"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:aluminum"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "412AD4C27D40F959"
+			shape: "none"
+			tasks: [{
+				id: "3951F9E774BD306C"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:refined_obsidian"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "5D9C83FE6B3DCC52"
+			shape: "none"
+			tasks: [{
+				id: "1F6F1F595EC68810"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:emerald"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "687BDC192D737E0C"
+			shape: "none"
+			tasks: [{
+				id: "1D048CFB6B53DD7A"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:redstone"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "1EDA4A3CC5DAABCD"
+			shape: "none"
+			tasks: [{
+				id: "1DFFDAE9E3D6178C"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:electrum"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "4BAD36D58D5FAEC9"
+			shape: "none"
+			tasks: [{
+				id: "13E2000BADA1E3E6"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:nickel"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "2453CC5BCCEAC96F"
+			shape: "none"
+			tasks: [{
+				id: "2EC06CC9D7D745ED"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:iron"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "7FDC64A127A760F6"
+			shape: "none"
+			tasks: [{
+				id: "013B9AB1C4FC0BED"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:platinum"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "0EB1B9EE71D02F47"
+			shape: "none"
+			tasks: [{
+				id: "435A4768EDEF06C1"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:diamond"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "73C2603F48E838E2"
+			shape: "none"
+			tasks: [{
+				id: "77AED5C491BFCFF1"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:silver"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "0169AC8B77C88CF3"
+			shape: "none"
+			tasks: [{
+				id: "70F33AD63A91E6D9"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:lead"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "160AF78C35EA2206"
+			shape: "none"
+			tasks: [{
+				id: "122F59FB8923CCA1"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:tin"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "5ADCDBB61A3B4758"
+			shape: "none"
+			tasks: [{
+				id: "28E2DA0856737DCD"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:coal"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "58680BC78AA7216F"
+			shape: "none"
+			tasks: [{
+				id: "7193D67F588A84FA"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:bedrock"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "18D193D55F0D906E"
+			shape: "none"
+			tasks: [{
+				id: "12FA92412EBCA252"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:bronze"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "3FD31A17DCD57440"
+			shape: "none"
+			tasks: [{
+				id: "4CDFF7A0E8CDA3F9"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:invar"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "30744CEA1460A813"
+			shape: "none"
+			tasks: [{
+				id: "36CE56DAD6628BCD"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:osmium"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "14B8ABFB9ED901D2"
+			shape: "none"
+			tasks: [{
+				id: "5AA96E4E926D3079"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:gold"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "109F789B4C275CBE"
+			shape: "none"
+			tasks: [{
+				id: "2D4DBDE611DE2EBC"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:amethyst_shard"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "117647F716980802"
+			shape: "none"
+			tasks: [{
+				id: "6A58E9F123E66594"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:quartz"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "6495DA309E7B65CD"
+			shape: "none"
+			tasks: [{
+				id: "24F7840B7FB76636"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:glowstone"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "443919C34C674E1B"
+			shape: "none"
+			tasks: [{
+				id: "69EC98EB318658A3"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:uranium"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			hide_dependency_lines: true
+			id: "5E03AB07452BFD56"
+			shape: "none"
+			tasks: [{
+				id: "7D67D6FCC01C3512"
+				item: {
+					Count: 1
+					id: "avaritia:singularity"
+					tag: {
+						Id: "avaritia:steel"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"23B0B8FB66718043"
+				"39590FE446E83996"
+				"137D2EA58A11FF03"
+				"3C34BAE003468435"
+				"4E5B745476CD1BB8"
+				"1F9D56A6997982D6"
+			]
+			hide_dependency_lines: true
+			icon_scale: 2.0d
+			id: "613FB4E66F6EA117"
+			rewards: [{
+				id: "66925D94FE885C66"
+				item: "avaritia:infinity_catalyst"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "03623F1B520A2CCD"
+				item: "avaritia:infinity_catalyst"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "137D2EA58A11FF03"
+			shape: "none"
+			tasks: [{
+				id: "4CB8A5B0AA758106"
+				item: "avaritia:ultimate_stew"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			icon_scale: 2.0d
+			id: "39590FE446E83996"
+			shape: "none"
+			tasks: [{
+				id: "1FBDDF982647C6C4"
+				item: "avaritia:cosmic_meatballs"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["369A56F6EE63BAF8"]
+			description: ["&dBedrock&r can be made in a &dNeutronium Compressor&r with &b10000&r &dDeepslate&r or it can be mined using a &dCrystal Pickaxe&r. It has &eEMC&r too."]
+			id: "042565FE36EE7DCC"
+			rewards: [{
+				count: 4
+				id: "66EA11FAE90AE81D"
+				item: "minecraft:bedrock"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C29AFD2E6EAF5B6"
+				item: "minecraft:bedrock"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["613FB4E66F6EA117"]
+			description: ["Use the Infinity Catalyst to produce Infinity Ingots. They are required for chaotic fusion and creative items."]
+			icon_scale: 2.0d
+			id: "75CA66EE12B4D884"
+			shape: "none"
+			tasks: [{
+				id: "6D55B17688421485"
+				item: "avaritia:infinity_ingot"
+				type: "item"
+			}]
+			title: "Infinity Ingot"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "211A4B0405E88641"
+			shape: "none"
+			tasks: [{
+				id: "2A3452DABDA1F7BF"
+				item: {
+					Count: 1
+					id: "avaritia:infinity_sword"
+					tag: {
+						mode: { }
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "7497E712E89A1446"
+			shape: "none"
+			tasks: [{
+				id: "5BD4D85547DD2231"
+				item: {
+					Count: 1
+					id: "avaritia:infinity_pickaxe"
+					tag: {
+						mode: { }
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["62A2111FE40A532D"]
+			id: "3101CFC04D45D299"
+			shape: "none"
+			tasks: [{
+				id: "3AFB77AB1E00158B"
+				item: "avaritia:endless_cake"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 9.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "59BD7276CAAB9097"
+			shape: "none"
+			tasks: [{
+				id: "7E8518E763C3FD71"
+				item: "avaritia:infinity_helmet"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 11.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "698312151891B04A"
+			shape: "none"
+			tasks: [{
+				id: "44F0E7BD5842A786"
+				item: "avaritia:infinity_chestplate"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 11.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "55A84B7DA258BFE0"
+			shape: "none"
+			tasks: [{
+				id: "3B15CF27E8A60B60"
+				item: "avaritia:infinity_pants"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 11.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "1A1F8F10A72C8D7B"
+			shape: "none"
+			tasks: [{
+				id: "00B19121089C10BB"
+				item: "avaritia:infinity_boots"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 11.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "62A2111FE40A532D"
+			shape: "none"
+			tasks: [{
+				id: "745355406BF6B630"
+				item: "avaritia:extreme_smithing_table"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["62A2111FE40A532D"]
+			id: "38A81B5AE6B8424C"
+			shape: "none"
+			tasks: [{
+				id: "649A329D84510FDB"
+				item: {
+					Count: 1
+					id: "avaritia:infinity_totem"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.5d
+		}
+	]
+	title: "Avaritia"
+}

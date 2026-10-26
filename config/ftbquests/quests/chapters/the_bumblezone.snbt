@@ -1,0 +1,180 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_bumblezone"
+	group: "4BF202E0A1FD8E78"
+	icon: "minecraft:bee_nest"
+	id: "5E79A4562C2B8DCF"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Throw an Ender Pearl into a Bee Nest or Beehive and enter the Bumblezone."]
+			id: "12EF48BC8A190253"
+			tasks: [{
+				dimension: "the_bumblezone:the_bumblezone"
+				id: "2FC58B46A705700B"
+				type: "dimension"
+			}]
+			title: "Enter the Hive"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Collect Honey Crystal Shards from the dimension's native formations."]
+			id: "3CACFAB4304EF94B"
+			tasks: [{
+				id: "7FEEB91F2C9645D9"
+				item: "the_bumblezone:honey_crystal_shards"
+				type: "item"
+			}]
+			title: "Honey Crystal"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Craft a Honey Compass and use it to locate important structures."]
+			id: "49413360A0BAC5DB"
+			tasks: [{
+				id: "1D6B2DA727C4E03E"
+				item: "the_bumblezone:honey_compass"
+				type: "item"
+			}]
+			title: "Honey Compass"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Craft a Bee Cannon and learn to use the dimension's unusual utility equipment."]
+			id: "7642F27802EDF84E"
+			tasks: [{
+				id: "71FA40D8EC746C39"
+				item: {
+					Count: 1
+					id: "the_bumblezone:bee_cannon"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Bee Cannon"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Locate the Bee Queen and advance her trade and desire progression."]
+			id: "21EF50B76DCF8741"
+			tasks: [{
+				id: "175DEBD952769909"
+				item: "the_bumblezone:royal_jelly_bottle"
+				type: "item"
+			}]
+			title: "The Bee Queen"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Recover the Knowing Essence from its sanctum challenge."]
+			id: "7FE82E6C7B435870"
+			tasks: [{
+				id: "5C5FA98B7B62A011"
+				item: "the_bumblezone:essence_knowing"
+				type: "item"
+			}]
+			title: "Knowing Essence"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Recover the Life Essence from its sanctum challenge."]
+			id: "0DEA6D1E8E6F6BED"
+			tasks: [{
+				id: "35953D251136F5A9"
+				item: "the_bumblezone:essence_life"
+				type: "item"
+			}]
+			title: "Life Essence"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Recover the Radiance Essence from its sanctum challenge."]
+			id: "5B5C1D979CC96024"
+			tasks: [{
+				id: "338DB85701868E28"
+				item: "the_bumblezone:essence_radiance"
+				type: "item"
+			}]
+			title: "Radiance Essence"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Recover the Raging Essence from its sanctum challenge."]
+			id: "04A22F4BF6370A99"
+			tasks: [{
+				id: "33BCE6557BE8B97C"
+				item: "the_bumblezone:essence_raging"
+				type: "item"
+			}]
+			title: "Raging Essence"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Recover the Continuity Essence from its sanctum challenge."]
+			id: "6415CEA1BC4BB457"
+			tasks: [{
+				id: "7083C852AFBD8BF9"
+				item: "the_bumblezone:essence_continuity"
+				type: "item"
+			}]
+			title: "Continuity Essence"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Recover the Calming Essence and complete the installed essence collection."]
+			id: "4CCFE99185BE7F61"
+			tasks: [{
+				id: "3EBD2240DFD3781C"
+				item: "the_bumblezone:essence_calming"
+				type: "item"
+			}]
+			title: "Calming Essence"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Combine the dimension's late progression into the Essence of the Bees."]
+			id: "4D378B21613ABEA8"
+			tasks: [{
+				id: "0D50CBBF0EF72C43"
+				item: "the_bumblezone:essence_of_the_bees"
+				type: "item"
+			}]
+			title: "Essence of the Bees"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "45E9677DC469D131"
+			rewards: [{
+				id: "3EF5326DAD2EE932"
+				item: "hxpack:bumblezone_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "5569A507492C187D"
+				item: "hxpack:bumblezone_composite"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+	]
+	title: "The Bumblezone"
+}

@@ -1,0 +1,1128 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "4BD52290D99DFA72"
+	icon: "create:wrench"
+	id: "7EDE00E8226773DD"
+	images: [{
+		height: 6.0d
+		image: "kubejs:textures/quests/create.png"
+		rotation: 0.0d
+		width: 6.0d
+		x: -2.5d
+		y: -1.5d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Fabrique la clé Create. Elle permet de configurer les machines, de tourner les arbres et de visualiser les contraintes."]
+			id: "40124E97388E8F1E"
+			tasks: [{
+				id: "118CB1B68E31112B"
+				item: "create:wrench"
+				type: "item"
+			}]
+			title: "Outil de l'ingénieur"
+			x: -12.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["50E391CB0924AE87"]
+			description: [
+				"&dAndesite Alloy&r is made with the &dEnchanting Apparatus&r from &bArs Nouveau&r."
+				"It can later be made either by a &dMixer&r from &bCreate&r or with an &dInduction Smelter&r from &bThermal&r."
+			]
+			id: "5548315EF5B6B218"
+			rewards: [{
+				count: 8
+				id: "334691E8803ECC1E"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			tasks: [{
+				id: "072E5C513B122500"
+				item: { Count: 16, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			title: "Alliage d'andésite"
+			x: -9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5548315EF5B6B218"]
+			description: ["Fabrique un casing en andésite. Utilise la clé sur un rondin posé, puis retiens que les casings sont les coques de la machinerie Create."]
+			id: "48A2710997486A67"
+			rewards: [{
+				count: 4
+				id: "5B5D67E820EA5310"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E1068214AEF4860"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			title: "Casing d'andésite"
+			x: -9.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5548315EF5B6B218"]
+			description: ["Fabrique un arbre et une roue dentée. Respecte le sens de rotation et utilise les roues grande/petite pour changer la vitesse."]
+			id: "0922363E110F4F84"
+			tasks: [
+				{
+					id: "3AEBBA9E031BBD96"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "2CCC6160C3A1F34E"
+					item: "create:cogwheel"
+					type: "item"
+				}
+			]
+			title: "Transmission rotative"
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0922363E110F4F84"]
+			description: ["Installe une roue à eau face à un courant. Connecte-la à tes arbres et vérifie qu'elle produit assez de SU pour l'atelier."]
+			id: "22A2B9DB693E7E7A"
+			tasks: [{
+				id: "25A8BDCFC59093AB"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Première source de puissance"
+			x: -7.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["22A2B9DB693E7E7A"]
+			description: ["Passe à une grande roue à eau pour alimenter plusieurs machines sans dépasser la contrainte de stress disponible."]
+			id: "7FD0183AA63FE426"
+			tasks: [{
+				id: "5B8B8F76AAEDD475"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			title: "Puissance hydraulique"
+			x: -6.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["48A2710997486A67"]
+			description: ["Fabrique des Goggles et un Stressometer. Les Goggles affichent le stress consommé ; le Stressometer contrôle ton réseau directement."]
+			id: "7613C167C4BC9C99"
+			rewards: [{
+				count: 2
+				id: "6CB0DE892E805088"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "189C9A97B43DA247"
+					item: "create:goggles"
+					type: "item"
+				}
+				{
+					id: "1D16D75EECA98A7B"
+					item: "create:stressometer"
+					type: "item"
+				}
+			]
+			title: "Lire le réseau"
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			description: ["Construis un bearing de moulin. Un moulin correctement dimensionné fournit beaucoup de stress mais exige voiles et vent régulier."]
+			id: "75ACDE21430CA0E9"
+			tasks: [{
+				id: "36C4F56225D4B87E"
+				item: "create:windmill_bearing"
+				type: "item"
+			}]
+			title: "Moulin à vent"
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			description: ["Fabrique un contrôleur de vitesse. Augmenter les RPM augmente la vitesse des machines, mais leur consommation de stress augmente au carré."]
+			id: "6A20C217A5081FC7"
+			tasks: [{
+				id: "0CE6211C45228BCB"
+				item: "create:rotation_speed_controller"
+				type: "item"
+			}]
+			title: "Maîtriser les RPM"
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["48A2710997486A67"]
+			description: ["Fabrique une meule. Elle est idéale pour les premières farines, poudres et petits traitements sans combustible."]
+			id: "5698AA1B7DBA06AA"
+			rewards: [{
+				count: 2
+				id: "2915BB242C93F457"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B8E579121BD70D1"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "Meule"
+			x: -11.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["48A2710997486A67"]
+			description: ["Fabrique une presse mécanique. Utilise un Depot ou un Belt sous la presse pour les plaques, compactages et premiers crafts mécaniques."]
+			id: "77ADD6A4136BEC32"
+			rewards: [{
+				count: 2
+				id: "51D54BAB1A29F069"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "64C7F5389A14E2B8"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "Pressage mécanique"
+			x: -10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["48A2710997486A67"]
+			description: ["Fabrique un Encased Fan. Avec une source de chaleur ou d'air, il permet le bulk washing, haunting, smoking et blasting."]
+			id: "2C6ECE48228C828F"
+			rewards: [{
+				count: 2
+				id: "579BF7B9ACFD28DC"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0297444FC04C443B"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			title: "Ventilation industrielle"
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["48A2710997486A67"]
+			description: ["Fabrique une scie mécanique. Elle découpe les bûches, les blocs et automatise les récoltes avec une contraption."]
+			id: "49B14E8F8F5A644E"
+			rewards: [{
+				count: 2
+				id: "47E57F44933B9DBF"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "66E92CABBD63F07A"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			title: "Découpe mécanique"
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			description: ["Assemble deux roues de concassage. Elles améliorent les rendements de minerai et ouvrent de nombreux procédés de broyage Create."]
+			id: "4B21F68AEBB3A475"
+			tasks: [{
+				id: "65B35EA790E98341"
+				item: { Count: 2, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			title: "Concassage"
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			description: ["Associe un Basin à un Mechanical Mixer. Les recettes de mélange et de compactage exigent souvent une chaleur sous le Basin."]
+			id: "2882DC1B575D9302"
+			tasks: [
+				{
+					id: "40219C583F92CDE8"
+					item: "create:basin"
+					type: "item"
+				}
+				{
+					id: "4C0F112AAD685F72"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+			]
+			title: "Mélange en bassin"
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			description: ["Fabrique un Blaze Burner. Utilise-le sous le Basin pour la chaleur normale, puis nourris-le avec du Blaze Cake pour la chaleur superchauffée."]
+			id: "3D802E8147A31188"
+			tasks: [{
+				id: "58283F517AD127F0"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			title: "Chaleur du blaze"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			description: ["Produis du laiton puis un casing en laiton. Le laiton débloque les filtres, la logistique intelligente et l'automatisation précise."]
+			id: "3098A7CABE521E7F"
+			tasks: [{
+				id: "31FB609F9FA0AE02"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			title: "Âge du laiton"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			description: ["Fabrique un Electron Tube. Il sert aux contrôles avancés, aux tableaux d'affichage et aux mécanismes de précision."]
+			id: "726963C2CA1CDD2A"
+			tasks: [{
+				id: "3B412C357DBF8604"
+				item: "create:electron_tube"
+				type: "item"
+			}]
+			title: "Électronique mécanique"
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			description: ["Fabrique un mécanisme de précision avec un Sequenced Assembly. Prévois toujours un filtre de sortie pour récupérer les résultats incomplets."]
+			id: "49C54A2F6D033677"
+			tasks: [{
+				id: "73C4035FB1D211E4"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			title: "Mécanisme de précision"
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			description: ["Fabrique un Belt Connector et transforme deux arbres en convoyeur. Un belt permet le transport, le processing et le brassage d'objets."]
+			id: "0BFCFE3D5F5A95CB"
+			tasks: [{
+				id: "46B5108CE37FEFB9"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			title: "Convoyeur"
+			x: -12.0d
+			y: -3.5d
+		}
+		{
+			description: ["Ajoute un Depot et une Chute. Le Depot stabilise les objets pour le processing ; la Chute assure les transferts verticaux simples."]
+			id: "1EB4A25F472D0D18"
+			tasks: [
+				{
+					id: "17EBEA1B5804DEDB"
+					item: "create:depot"
+					type: "item"
+				}
+				{
+					id: "3B887A4DFCF22D77"
+					item: "create:chute"
+					type: "item"
+				}
+			]
+			title: "Poste de transfert"
+			x: -10.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique un Andesite Funnel. Il extrait ou insère les objets avec la puissance rotative et peut être réglé avec la clé."]
+			id: "4D0DE518666AA5D4"
+			tasks: [{
+				id: "5B7C7333E14EE299"
+				item: "create:andesite_funnel"
+				type: "item"
+			}]
+			title: "Funnel d'andésite"
+			x: -8.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique un Andesite Tunnel. Utilise-le sous un Belt pour répartir, fusionner ou rediriger des objets sans tuyaux externes."]
+			id: "72510A3F05419DD7"
+			tasks: [{
+				id: "72C3EFD61484DC54"
+				item: "create:andesite_tunnel"
+				type: "item"
+			}]
+			title: "Tunnel d'andésite"
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			description: ["Passe au Brass Funnel : il accepte les filtres et rend les entrées/sorties de machines sélectives."]
+			id: "0A6F5A2FF429E445"
+			tasks: [{
+				id: "2A88B9B4F1CBB9B5"
+				item: "create:brass_funnel"
+				type: "item"
+			}]
+			title: "Funnel en laiton"
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique un Brass Tunnel. Il permet le routage conditionnel, le round-robin et les filtres sur convoyeurs."]
+			id: "7A05B3CD1472C749"
+			tasks: [{
+				id: "1784F0A58ECA3A39"
+				item: "create:brass_tunnel"
+				type: "item"
+			}]
+			title: "Tunnel en laiton"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique un Mechanical Arm. Donne-lui une source, une destination et des filtres : il est parfait pour les assemblages propres."]
+			id: "27C203538092D035"
+			tasks: [{
+				id: "0ED2F2C27A2C60C3"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "Bras mécanique"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			description: ["Construis un Item Vault. Les vaults se fusionnent en multibloc et offrent un tampon fiable pour les usines à gros débit."]
+			id: "49E7475E42FE46AF"
+			tasks: [{
+				id: "653F1E06370B105C"
+				item: "create:item_vault"
+				type: "item"
+			}]
+			title: "Stockage industriel"
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique une Portable Storage Interface. Elle transfère les objets entre une contraption arrêtée et une base fixe."]
+			id: "7FE8369FDDBADC91"
+			tasks: [{
+				id: "154E895B13553D68"
+				item: "create:portable_storage_interface"
+				type: "item"
+			}]
+			title: "Interface de stockage"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique un Chain Conveyor. Utilise ses chaînes pour relier des inventaires sur de longues distances et créer des postes de manutention."]
+			id: "23397920EE8BF202"
+			tasks: [{
+				id: "3A6FC0F12458A3A8"
+				item: "create:chain_conveyor"
+				type: "item"
+			}]
+			title: "Convoyage par chaîne"
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique un Fluid Tank. Assemble plusieurs réservoirs en multibloc afin de constituer un tampon pour tes recettes liquides."]
+			id: "5D044F683BE491FB"
+			tasks: [{
+				id: "57E264FC36FDD0F6"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			title: "Réservoir de fluides"
+			x: -12.0d
+			y: -2.5d
+		}
+		{
+			description: ["Pose des Fluid Pipes. Elles transportent les fluides passivement ; choisis ensuite une pompe pour imposer le sens et le débit."]
+			id: "2261C5144920D96F"
+			tasks: [{
+				id: "46E0BD16DCB180FF"
+				item: "create:fluid_pipe"
+				type: "item"
+			}]
+			title: "Canalisation"
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			description: ["Fabrique une Mechanical Pump. Son débit dépend de la vitesse : évite les boucles de fluide et prévois une sortie pour ne pas la bloquer."]
+			id: "118E09A1A89CFFB1"
+			tasks: [{
+				id: "7629CB2EDDD24FFC"
+				item: "create:mechanical_pump"
+				type: "item"
+			}]
+			title: "Pompage mécanique"
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			description: ["Fabrique une Hose Pulley. Elle permet de pomper ou remplir de grands volumes ; sécurise la zone avant de déplacer lave ou chocolat."]
+			id: "610617167EF97DDA"
+			tasks: [{
+				id: "00A7899F2500C242"
+				item: "create:hose_pulley"
+				type: "item"
+			}]
+			title: "Pompe à tuyau"
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			description: ["Associe Item Drain et Spout : le Drain récupère les fluides d'objets, le Spout les applique aux objets déposés sur un Belt ou Depot."]
+			id: "1DD809BC9E5398A2"
+			tasks: [
+				{
+					id: "4A301CA2D7CCD55E"
+					item: "create:item_drain"
+					type: "item"
+				}
+				{
+					id: "087608397E800FA1"
+					item: "create:spout"
+					type: "item"
+				}
+			]
+			title: "Fluides et objets"
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			description: ["Fabrique une Smart Fluid Pipe et une Fluid Valve. Ces composants contrôlent finement les réseaux de fluides avancés."]
+			id: "3E989CA1CED3E799"
+			tasks: [
+				{
+					id: "46E049C174CD9FBA"
+					item: "create:smart_fluid_pipe"
+					type: "item"
+				}
+				{
+					id: "1F8395A88E2458D3"
+					item: "create:fluid_valve"
+					type: "item"
+				}
+			]
+			title: "Fluide intelligent"
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			description: ["Fabrique une Portable Fluid Interface. Elle est le pendant fluide de l'interface de stockage pour les contraptions mobiles."]
+			id: "2FB3A58EF91FC836"
+			tasks: [{
+				id: "2AC47747524B0696"
+				item: "create:portable_fluid_interface"
+				type: "item"
+			}]
+			title: "Interface de fluides"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			description: ["Fabrique un Mechanical Bearing. Monte des blocs dessus, colle-les à la structure et utilise-le pour créer ta première contraption rotative."]
+			id: "6888152B839D7091"
+			tasks: [{
+				id: "3B506149714C0A98"
+				item: "create:mechanical_bearing"
+				type: "item"
+			}]
+			title: "Contraption rotative"
+			x: -12.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Mechanical Drill. Associe-le à une contraption mobile, puis utilise un stockage portable pour récupérer ce qu'il mine."]
+			id: "72B07963E0101B92"
+			tasks: [{
+				id: "755E5F44575BBB60"
+				item: "create:mechanical_drill"
+				type: "item"
+			}]
+			title: "Forage automatisé"
+			x: -10.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique une Mechanical Harvester et une Mechanical Plough pour créer une ferme mobile complète avec récolte et replantation."]
+			id: "641C35C349358ED6"
+			tasks: [
+				{
+					id: "197F5316A66B8005"
+					item: "create:mechanical_harvester"
+					type: "item"
+				}
+				{
+					id: "534E893F5F8B0243"
+					item: "create:mechanical_plough"
+					type: "item"
+				}
+			]
+			title: "Ferme mobile"
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Deployer. Il peut poser, utiliser et assembler des objets : limite ses filtres pour éviter des interactions non désirées."]
+			id: "1CCC4D37007AA52F"
+			tasks: [{
+				id: "71CE433150407695"
+				item: "create:deployer"
+				type: "item"
+			}]
+			title: "Déployeur"
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Mechanical Piston. Il déplace les contraptions en ligne droite et sert de base à de nombreux ascenseurs et machines mobiles."]
+			id: "114C4D85791D9240"
+			tasks: [{
+				id: "680B2B1485CDA7B5"
+				item: "create:mechanical_piston"
+				type: "item"
+			}]
+			title: "Piston mécanique"
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique une Rope Pulley. Elle déplace les contraptions verticalement ; règle son mouvement avec des Redstone Contacts ou des contrôles."]
+			id: "280CE51EFB4934D3"
+			tasks: [{
+				id: "4E2DEF9D1E76ACE8"
+				item: "create:rope_pulley"
+				type: "item"
+			}]
+			title: "Poulie à corde"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			description: ["Associe Gantry Shaft et Gantry Carriage. Ils permettent un déplacement précis sur un axe, utile pour les fermes et ponts roulants."]
+			id: "71F31F505FEA0AC0"
+			tasks: [
+				{
+					id: "6118251E7D575025"
+					item: "create:gantry_shaft"
+					type: "item"
+				}
+				{
+					id: "6DB3FEE0F2BECB2C"
+					item: "create:gantry_carriage"
+					type: "item"
+				}
+			]
+			title: "Portique linéaire"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Elevator Pulley. Il crée un ascenseur à cabines ; ajoute les contacts et contrôles avant de transporter des joueurs."]
+			id: "36D0BC01A84979E9"
+			tasks: [{
+				id: "1343716E74340055"
+				item: "create:elevator_pulley"
+				type: "item"
+			}]
+			title: "Ascenseur"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Cart Assembler. Il transforme une contraption en minecart mobile : teste-la sur une voie fermée avant de l'utiliser en production."]
+			id: "26FA9AE49550F998"
+			tasks: [{
+				id: "4DBFBEC3B8E727AF"
+				item: "create:cart_assembler"
+				type: "item"
+			}]
+			title: "Contraption sur rail"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Clutch. Il coupe ou rétablit une ligne rotative via redstone, indispensable pour arrêter une usine sans tout démonter."]
+			id: "629693378798CB8A"
+			tasks: [{
+				id: "5ABEAA8077D3D450"
+				item: "create:clutch"
+				type: "item"
+			}]
+			title: "Embrayage"
+			x: -12.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique un Gearshift. Il inverse le sens de rotation sur signal redstone et permet les machines aller-retour."]
+			id: "50DF9DEB7CEDA0BA"
+			tasks: [{
+				id: "0AC83DF5679026E8"
+				item: "create:gearshift"
+				type: "item"
+			}]
+			title: "Inverseur"
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique un Sequenced Gearshift. Programme une séquence de rotation pour fiabiliser les procédés d'assemblage et les mouvements complexes."]
+			id: "7CB989AD674E7348"
+			tasks: [{
+				id: "3BD35752785CC453"
+				item: "create:sequenced_gearshift"
+				type: "item"
+			}]
+			title: "Séquences rotatives"
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique une paire de Redstone Links. Elles transmettent un signal sans câble, utile pour les fermes, trains et machines éloignées."]
+			id: "6A3A80D5FF3943FC"
+			tasks: [{
+				id: "42B43CFC777F2F0E"
+				item: { Count: 2, id: "create:redstone_link" }
+				type: "item"
+			}]
+			title: "Redstone sans fil"
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique un Content Observer. Il détecte le contenu d'un inventaire et rend une automatisation réactive plutôt que temporisée."]
+			id: "41DEF2FBE1250B44"
+			tasks: [{
+				id: "2CCEDDA6AE882D69"
+				item: "create:content_observer"
+				type: "item"
+			}]
+			title: "Détection de contenu"
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			description: ["Relie un Display Link à un Nixie Tube. Affiche la vitesse, le stress ou le contenu d'un stock pour diagnostiquer tes usines."]
+			id: "3327886DC5D88CBB"
+			tasks: [
+				{
+					id: "4DE6759AF0EC47FF"
+					item: "create:display_link"
+					type: "item"
+				}
+				{
+					id: "3B64C85A9D46694C"
+					item: "create:nixie_tube"
+					type: "item"
+				}
+			]
+			title: "Tableau de contrôle"
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique un Mechanical Crafter. Organise ses sorties et utilise les contrôles/bras mécaniques pour automatiser les recettes multiblocs."]
+			id: "2B625228EAA8F628"
+			tasks: [{
+				id: "0019D94FA71294DA"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			title: "Craft mécanique"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique un Railway Casing. C'est le composant de départ du réseau ferroviaire Create."]
+			id: "631D1EEF8E4EA6D8"
+			tasks: [{
+				id: "480FA832A3571258"
+				item: "create:railway_casing"
+				type: "item"
+			}]
+			title: "Casing ferroviaire"
+			x: -12.0d
+			y: 0.5d
+		}
+		{
+			description: ["Pose des rails Create. Les rails peuvent former des courbes et des pentes ; utilise les Goggles pour vérifier la connexion."]
+			id: "7996D2FBC4E97C84"
+			tasks: [{
+				id: "0B5B7B4DD7E45B28"
+				item: { Count: 16, id: "create:track" }
+				type: "item"
+			}]
+			title: "Voie ferrée"
+			x: -10.0d
+			y: 0.5d
+		}
+		{
+			description: ["Fabrique une Track Station. Elle assemble les trains et devient le point de départ des lignes automatiques."]
+			id: "200C42619FD19F53"
+			tasks: [{
+				id: "7B99EBF164333F4F"
+				item: "create:track_station"
+				type: "item"
+			}]
+			title: "Gare"
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			description: ["Ajoute des Controls et une Train Door à ton premier train. Les Controls servent à conduire manuellement avant l'automatisation."]
+			id: "65052DCE30AF3881"
+			tasks: [
+				{
+					id: "4BED14AF56576224"
+					item: "create:controls"
+					type: "item"
+				}
+				{
+					id: "15469A261EC8D721"
+					item: "create:train_door"
+					type: "item"
+				}
+			]
+			title: "Premier train"
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			description: ["Fabrique un Schedule et programme un aller-retour entre deux gares. Vérifie chaque instruction à la main avant de lancer la ligne."]
+			id: "73E622A5D76275F6"
+			tasks: [{
+				id: "7917C1350A64FC3F"
+				item: "create:schedule"
+				type: "item"
+			}]
+			title: "Train automatisé"
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			description: ["Ajoute Track Signal et Track Observer. Les signaux empêchent les collisions ; l'observer permet aux usines de réagir au passage d'un train."]
+			id: "54B677A982DD3333"
+			tasks: [
+				{
+					id: "010CB25C46BFEEFD"
+					item: "create:track_signal"
+					type: "item"
+				}
+				{
+					id: "2B9130177F92656E"
+					item: "create:track_observer"
+					type: "item"
+				}
+			]
+			title: "Réseau ferroviaire"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			description: ["Fabrique un Steam Engine. Associe-le à une chaudière et une source de chaleur pour produire une puissance rotative industrielle."]
+			id: "27682610F49FD0BA"
+			tasks: [{
+				id: "0AD2205E68279AAE"
+				item: "create:steam_engine"
+				type: "item"
+			}]
+			title: "Moteur à vapeur"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			description: ["Fabrique un Steam Whistle. Il marque l'aboutissement d'une infrastructure à vapeur et ferroviaire pleinement fonctionnelle."]
+			id: "0CE5A151C363AFC3"
+			tasks: [{
+				id: "350D0731976C025D"
+				item: "create:steam_whistle"
+				type: "item"
+			}]
+			title: "Réseau à vapeur"
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			description: ["Fabrique un Packager. Il emballe les objets pour leur transport sur réseau logistique et constitue la première étape de la logistique par colis."]
+			id: "6AB3D765BBB56FDD"
+			tasks: [{
+				id: "759A4660121CD2A1"
+				item: "create:packager"
+				type: "item"
+			}]
+			title: "Conditionnement"
+			x: -12.0d
+			y: 1.5d
+		}
+		{
+			description: ["Fabrique un Repackager et un Package Filter. Ils permettent de trier, regrouper et redistribuer les colis selon leur contenu."]
+			id: "0798DAFA905E85A6"
+			tasks: [
+				{
+					id: "204AF7CC86A6777D"
+					item: "create:repackager"
+					type: "item"
+				}
+				{
+					id: "296E0E20A232B9AA"
+					item: "create:package_filter"
+					type: "item"
+				}
+			]
+			title: "Tri des colis"
+			x: -10.0d
+			y: 1.5d
+		}
+		{
+			description: ["Fabrique Stock Ticker, Stock Link et Factory Gauge. Ensemble, ils rendent visibles et pilotables les stocks distribués de l'usine."]
+			id: "4F61DF32B39CFE03"
+			tasks: [
+				{
+					id: "0C8F9ED79656C27F"
+					item: "create:stock_ticker"
+					type: "item"
+				}
+				{
+					id: "66ED5162F73D5C26"
+					item: "create:stock_link"
+					type: "item"
+				}
+				{
+					id: "71FBB8AE9796C5A5"
+					item: "create:factory_gauge"
+					type: "item"
+				}
+			]
+			title: "Logistique de production"
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			description: ["Fabrique un Copper Backtank, un casque et des bottes de plongée. Ils permettent d'explorer sous l'eau en utilisant l'air comprimé stocké."]
+			id: "555BD5E4E68582CA"
+			tasks: [
+				{
+					id: "4D43F34DA2B8A608"
+					item: "create:copper_backtank"
+					type: "item"
+				}
+				{
+					id: "069F8F6DB77F4229"
+					item: {
+						Count: 1
+						id: "create:copper_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F673A38767CA7E7"
+					item: {
+						Count: 1
+						id: "create:copper_diving_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Équipement de plongée"
+			x: -12.0d
+			y: 2.5d
+		}
+		{
+			description: ["Fabrique un Extendo Grip. Il augmente la portée de placement et d'interaction, particulièrement utile pour construire et régler les machines Create."]
+			id: "6D9F97C4F4BC446E"
+			tasks: [{
+				id: "639FCB6EAEC54D56"
+				item: {
+					Count: 1
+					id: "create:extendo_grip"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Portée étendue"
+			x: -10.0d
+			y: 2.5d
+		}
+		{
+			description: ["Fabrique une Schematic Table et un Schematicannon. Utilise-les pour planifier puis reproduire une usine sans construire chaque bloc à la main."]
+			id: "2977735EBCC67F81"
+			tasks: [
+				{
+					id: "3074B8C5EA0BD725"
+					item: "create:schematic_table"
+					type: "item"
+				}
+				{
+					id: "19BD4065360CDC48"
+					item: "create:schematicannon"
+					type: "item"
+				}
+			]
+			title: "Plans industriels"
+			x: -8.0d
+			y: 2.5d
+		}
+		{
+			description: ["Fabrique un Filter, un Attribute Filter et une Smart Chute. Ils sont essentiels pour isoler les sorties, trier par attribut et éviter les bouchons."]
+			id: "0EC7946774CE37E4"
+			tasks: [
+				{
+					id: "28AC07533AF03745"
+					item: "create:filter"
+					type: "item"
+				}
+				{
+					id: "24D4E5D91EEFCEC2"
+					item: "create:attribute_filter"
+					type: "item"
+				}
+				{
+					id: "5D59646B9424CEFA"
+					item: "create:smart_chute"
+					type: "item"
+				}
+			]
+			title: "Tri avancé"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			description: ["Fabrique un Clockwork Bearing. Il alterne rotation et contre-rotation à intervalle réglé : pratique pour les portes, bras et décors animés."]
+			id: "5FBC5388B0915C40"
+			tasks: [{
+				id: "2A2755FAD6B2E0FB"
+				item: "create:clockwork_bearing"
+				type: "item"
+			}]
+			title: "Mouvement programmé"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Mechanical Roller. Monté sur une contraption, il aplanit et pose des blocs pour automatiser routes, plateformes et grands chantiers."]
+			id: "085687F31161EC55"
+			tasks: [{
+				id: "089AE4F8ED946794"
+				item: "create:mechanical_roller"
+				type: "item"
+			}]
+			title: "Terrassement"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			description: ["Fabrique un Adjustable Chain Gearshift et un Pulse Timer. Ils donnent un contrôle temporel fin aux machines qui doivent effectuer des cycles répétés."]
+			id: "3FA9523E3973D8F5"
+			tasks: [
+				{
+					id: "00B3FE97C9CD9F54"
+					item: "create:adjustable_chain_gearshift"
+					type: "item"
+				}
+				{
+					id: "12A4F6BD9AD27108"
+					item: "create:pulse_timer"
+					type: "item"
+				}
+			]
+			title: "Cycles automatisés"
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique un Linked Controller. Il permet de piloter plusieurs Redstone Links depuis un seul contrôleur et simplifie les grands réseaux."]
+			id: "3584A33E7A0C5771"
+			tasks: [{
+				id: "346B86D08C3A1E7B"
+				item: "create:linked_controller"
+				type: "item"
+			}]
+			title: "Commande centralisée"
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			description: ["Fabrique un Controller Rail et un Minecart Coupling. Ils servent à gérer les minecarts/contraptions et à relier des wagons à ton infrastructure ferroviaire."]
+			id: "082CCF5062652AE8"
+			tasks: [
+				{
+					id: "62FE8EDBDB0AA83C"
+					item: "create:controller_rail"
+					type: "item"
+				}
+				{
+					id: "0637500B71EDA977"
+					item: "create:minecart_coupling"
+					type: "item"
+				}
+			]
+			title: "Manœuvres ferroviaires"
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			description: ["Fabrique un Package Frogport. Il constitue une destination claire pour les colis et complète une ligne logistique par packages."]
+			id: "2101DCF02FD39426"
+			tasks: [{
+				id: "1ECEAC6B14A1BA31"
+				item: "create:package_frogport"
+				type: "item"
+			}]
+			title: "Destination de colis"
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			id: "3EB2C7C9B7665ED9"
+			rewards: [{
+				id: "0468FF919DAA611A"
+				item: "hxpack:create_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "1D6100D6D99F4F87"
+				item: "hxpack:create_composite"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+	]
+	title: "Create"
+}

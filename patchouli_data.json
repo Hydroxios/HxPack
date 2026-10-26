@@ -1,0 +1,60 @@
+{
+  "bookGuiScale": 0,
+  "clickedVisualize": true,
+  "bookData": {
+    "simplyswords:runic_grimoire": {
+      "viewedEntries": [
+        "simplyswords:gem_socketing/entry_empowered_remnant"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "bloodmagic:guide": {
+      "viewedEntries": [
+        "bloodmagic:altar/blood_altar",
+        "bloodmagic:rituals/ritual_diviner",
+        "bloodmagic:rituals/activation_crystals"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "divinerpg:divine": {
+      "viewedEntries": [
+        "divinerpg:getting_started/ores",
+        "divinerpg:getting_started/bosses",
+        "divinerpg:getting_started/enchantments",
+        "divinerpg:getting_started/traders",
+        "divinerpg:twilight/twilight_ores",
+        "divinerpg:twilight/twilight_portals",
+        "divinerpg:twilight/twilight_bosses",
+        "divinerpg:iceika/iceika_portal",
+        "divinerpg:iceika/structures",
+        "divinerpg:arcana/arcana_portal",
+        "divinerpg:arcana/arcana_bosses",
+        "divinerpg:arcana/arcana_traders",
+        "divinerpg:vethea/nightmare_bed",
+        "divinerpg:vethea/layer_1",
+        "divinerpg:vethea/layer_2"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "ars_nouveau:worn_notebook": {
+      "viewedEntries": [
+        "ars_nouveau:familiars/summoning_familiars",
+        "ars_nouveau:rituals/ritual_binding",
+        "ars_nouveau:familiars/familiar_bookwyrm",
+        "ars_nouveau:getting_started/world_generation",
+        "ars_nouveau:machines/imbuement_chamber",
+        "ars_nouveau:resources/archwood",
+        "ars_nouveau:source/relay",
+        "ars_nouveau:source/relay_deposit",
+        "ars_nouveau:source/relay_warp",
+        "ars_nouveau:source/relay_collector",
+        "ars_nouveau:source/relay_splitter"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    }
+  }
+}

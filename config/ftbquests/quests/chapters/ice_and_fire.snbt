@@ -1,0 +1,174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ice_and_fire"
+	group: "4BF202E0A1FD8E78"
+	icon: "iceandfire:dragon_stick"
+	id: "3A882C5D396F00A5"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Craft or recover the Bestiary and use it to study dangerous creatures and structures."]
+			id: "2E807C1E21C46CE8"
+			tasks: [{
+				id: "65AE535675D8426E"
+				item: "iceandfire:bestiary"
+				type: "item"
+			}]
+			title: "The Bestiary"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Defeat a mature dragon and recover Dragon Bones."]
+			id: "4C7BE300FC7B7E24"
+			tasks: [{
+				id: "4D2FBD32782085FB"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}]
+			title: "Dragonbone"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Collect Fire Dragon Blood for elemental Dragonbone equipment."]
+			id: "329D4885B27515F8"
+			tasks: [{
+				id: "0BD35EE21C011F81"
+				item: "iceandfire:fire_dragon_blood"
+				type: "item"
+			}]
+			title: "Fire Dragon Blood"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Collect Ice Dragon Blood for elemental Dragonbone equipment."]
+			id: "1FD55C9B398A777B"
+			tasks: [{
+				id: "643B24F7C570CEB6"
+				item: "iceandfire:ice_dragon_blood"
+				type: "item"
+			}]
+			title: "Ice Dragon Blood"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Collect Lightning Dragon Blood for elemental Dragonbone equipment."]
+			id: "112178676E05EE0C"
+			tasks: [{
+				id: "6D9208E27A3D278A"
+				item: "iceandfire:lightning_dragon_blood"
+				type: "item"
+			}]
+			title: "Lightning Dragon Blood"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Hatch and raise a dragon, then control it with a Dragon Command Staff."]
+			id: "77691241EC8260C0"
+			tasks: [{
+				id: "2570D21D21046B77"
+				item: "iceandfire:dragon_stick"
+				type: "item"
+			}]
+			title: "Dragon Command"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Build and operate the Fire Dragon Forge with a matching tamed dragon."]
+			id: "6C14927141219BC5"
+			tasks: [{
+				id: "6E6A6A3EF8D3A507"
+				item: "iceandfire:dragonforge_fire_core"
+				type: "item"
+			}]
+			title: "Fire Dragon Forge"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Build and operate the Ice Dragon Forge with a matching tamed dragon."]
+			id: "0F8F78EA9AF9AF93"
+			tasks: [{
+				id: "6FB3C791E2DA6812"
+				item: "iceandfire:dragonforge_ice_core"
+				type: "item"
+			}]
+			title: "Ice Dragon Forge"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Build and operate the Lightning Dragon Forge with a matching tamed dragon."]
+			id: "68E9CA4CB5F7F7D0"
+			tasks: [{
+				id: "649206AE75F8391A"
+				item: "iceandfire:dragonforge_lightning_core"
+				type: "item"
+			}]
+			title: "Lightning Dragon Forge"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Produce Fire Dragonsteel and begin its equipment set."]
+			id: "622764225802FCE0"
+			tasks: [{
+				id: "4C57FAC62850D4A3"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			title: "Fire Dragonsteel"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Produce Ice Dragonsteel and begin its equipment set."]
+			id: "0B497DF738B48ACA"
+			tasks: [{
+				id: "6ED5610741B54014"
+				item: "iceandfire:dragonsteel_ice_ingot"
+				type: "item"
+			}]
+			title: "Ice Dragonsteel"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Produce Lightning Dragonsteel and complete the elemental forge ladder."]
+			id: "44245B1198069A9D"
+			tasks: [{
+				id: "1E70753140DC535F"
+				item: "iceandfire:dragonsteel_lightning_ingot"
+				type: "item"
+			}]
+			title: "Lightning Dragonsteel"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "177A0A9C36201DC2"
+			rewards: [{
+				id: "0009BDC04F9ED570"
+				item: "hxpack:ice_and_fire_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "09EC6D6CC0DDF287"
+				item: "hxpack:ice_and_fire_composite"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+	]
+	title: "Ice and Fire"
+}

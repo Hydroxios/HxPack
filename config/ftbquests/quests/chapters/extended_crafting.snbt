@@ -1,0 +1,388 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "extended_crafting"
+	group: "30C583B8C092A38B"
+	icon: "extendedcrafting:the_ultimate_ingot"
+	id: "00D2678D74C9B660"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7DBE9B98BD77FE4F"
+			rewards: [{
+				count: 4
+				id: "207F7049BD4E4C7D"
+				item: "extendedcrafting:black_iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "41319086C8F5041E"
+				item: { Count: 8, id: "extendedcrafting:black_iron_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DBE9B98BD77FE4F"]
+			id: "46D0EE1326F7FD87"
+			rewards: [{
+				id: "046151DDC39B2C32"
+				item: "extendedcrafting:basic_component"
+				type: "item"
+			}]
+			tasks: [{
+				id: "37AA48D3DC954E9A"
+				item: "extendedcrafting:basic_component"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7DBE9B98BD77FE4F"]
+			id: "691F7007967BEB5C"
+			rewards: [{
+				id: "7EE5B09F7A857EE4"
+				item: "extendedcrafting:advanced_component"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6990125C3F5DC482"
+				item: "extendedcrafting:advanced_component"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7DBE9B98BD77FE4F"]
+			id: "4AC692B78688318D"
+			rewards: [{
+				id: "40216D9D17A6DE9D"
+				item: "extendedcrafting:elite_component"
+				type: "item"
+			}]
+			tasks: [{
+				id: "662D7896AF0809A8"
+				item: "extendedcrafting:elite_component"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7DBE9B98BD77FE4F"]
+			id: "032AC2766C26CC83"
+			rewards: [{
+				id: "379BDD9FF3C5EFD4"
+				item: "extendedcrafting:ultimate_component"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4ADCC8F9098F0DAC"
+				item: "extendedcrafting:ultimate_component"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["46D0EE1326F7FD87"]
+			id: "1DC759C2301BEC5D"
+			rewards: [{
+				id: "3774837BC66D8A3C"
+				item: "extendedcrafting:basic_table"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D788357FB121A2E"
+				item: "extendedcrafting:basic_table"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1DC759C2301BEC5D"
+				"691F7007967BEB5C"
+			]
+			id: "791456E4F984EA2C"
+			rewards: [{
+				id: "4C0D3BB08B7B6295"
+				item: "extendedcrafting:advanced_table"
+				type: "item"
+			}]
+			tasks: [{
+				id: "30EF314B355928A5"
+				item: "extendedcrafting:advanced_table"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4AC692B78688318D"
+				"791456E4F984EA2C"
+			]
+			id: "0EC70279B915D7F3"
+			rewards: [{
+				id: "6C00E7A97A8FD1AA"
+				item: "extendedcrafting:elite_table"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0FC0E2ADB61C0FC7"
+				item: "extendedcrafting:elite_table"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0EC70279B915D7F3"
+				"032AC2766C26CC83"
+			]
+			id: "0CD2E6226B5B6C1B"
+			rewards: [{
+				id: "2D63EDC184E7AAA0"
+				item: "extendedcrafting:ultimate_table"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C13434F6955B1C1"
+				item: "extendedcrafting:ultimate_table"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B57C2797A597443"]
+			id: "2152CF9E146B966D"
+			rewards: [{
+				id: "618971B9ACBB051D"
+				item: "extendedcrafting:ender_alternator"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "51F2F2A5773C8B37"
+					item: "extendedcrafting:ender_crafter"
+					type: "item"
+				}
+				{
+					id: "1F5C0CF11315A06F"
+					item: "extendedcrafting:ender_alternator"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2152CF9E146B966D"]
+			id: "44BF97800D8A1FDE"
+			rewards: [{
+				count: 2
+				id: "1A1BD5F8A702A351"
+				item: "extendedcrafting:enhanced_ender_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6506AF84FB92DC06"
+				item: "extendedcrafting:enhanced_ender_ingot"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			id: "5B57C2797A597443"
+			rewards: [{
+				count: 4
+				id: "09AD150E4D9AF0FF"
+				item: "extendedcrafting:ender_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A7485CB21AC1FE9"
+				item: "extendedcrafting:ender_ingot"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2B532DC813C3F489"]
+			id: "5D7B7035BBD1FC0F"
+			rewards: [{
+				id: "370D818E0444E10F"
+				item: "extendedcrafting:flux_alternator"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "077B527177C37346"
+					item: "extendedcrafting:flux_crafter"
+					type: "item"
+				}
+				{
+					id: "48792013DFE0D719"
+					item: "extendedcrafting:flux_alternator"
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5D7B7035BBD1FC0F"]
+			id: "7FC27E78F43BD508"
+			rewards: [{
+				count: 2
+				id: "392833C3C8CCD9B4"
+				item: "extendedcrafting:enhanced_redstone_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2880EF24AF2FC48B"
+				item: "extendedcrafting:enhanced_redstone_ingot"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			id: "2B532DC813C3F489"
+			rewards: [{
+				count: 4
+				id: "3694E1B32DBDBE74"
+				item: "extendedcrafting:redstone_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A21DC3DD4427030"
+				item: "extendedcrafting:redstone_ingot"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"0CD2E6226B5B6C1B"
+				"7FC27E78F43BD508"
+				"44BF97800D8A1FDE"
+				"3D8D7C1DF11A3897"
+			]
+			hide_dependency_lines: true
+			icon_scale: 2.0d
+			id: "519F7DA21D290F62"
+			rewards: [{
+				id: "48ABA093D8EA293B"
+				item: "extendedcrafting:the_ultimate_ingot"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "47410EBCC444276F"
+				item: "extendedcrafting:the_ultimate_ingot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["519F7DA21D290F62"]
+			icon: {
+				Count: 1
+				id: "custommachinery:custom_machine_item"
+				tag: {
+					machine: "custommachinery:ultimate_replicator"
+				}
+			}
+			id: "4688EE408AFDCDDC"
+			rewards: [{
+				id: "184DECC7894ACE39"
+				item: "extendedcrafting:the_ultimate_ingot"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1DFF2201F0B5C607"
+					item: {
+						Count: 1
+						id: "custommachinery:custom_machine_item"
+						tag: {
+							machine: "custommachinery:ultimate_replicator"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "536F390D3DCE3C10"
+					item: { Count: 8, id: "hxpack:ultimate_replicator_frame" }
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "11D2C4A4B4D19BC1"
+					item: { Count: 28, id: "extendedcrafting:black_iron_block" }
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "6F2E121E1CF7C4A8"
+					item: { Count: 24, id: "extendedcrafting:crystaltine_block" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "246F1E70EE647FAF"
+					item: { Count: 4, id: "avaritia:neutron" }
+					type: "item"
+				}
+				{
+					count: 35L
+					id: "7A43DFF5E55C2473"
+					item: { Count: 35, id: "minecraft:tinted_glass" }
+					type: "item"
+				}
+				{
+					id: "2D03A13BD692C28F"
+					item: "extendedcrafting:the_ultimate_block"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0EC70279B915D7F3"]
+			id: "3D8D7C1DF11A3897"
+			rewards: [{
+				count: 4
+				id: "19177E8CFEADCA3D"
+				item: "extendedcrafting:crystaltine_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "12C85C27DADC556E"
+				item: "extendedcrafting:crystaltine_ingot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	title: "Extended Crafting"
+}

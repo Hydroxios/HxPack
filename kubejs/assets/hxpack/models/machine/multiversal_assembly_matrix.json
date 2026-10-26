@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "enderio:block/dark_steel_block",
+    "front": "hxpack:block/mam_front",
+    "top": "enderio:block/dark_steel_block",
+    "particle": "enderio:block/dark_steel_block"
+  }
+}

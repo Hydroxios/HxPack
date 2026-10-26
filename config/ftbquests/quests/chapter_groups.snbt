@@ -1,0 +1,8 @@
+{
+	chapter_groups: [
+		{ id: "3EEE1B3E8179FD11", title: "Magic" }
+		{ id: "4BD52290D99DFA72", title: "Tech" }
+		{ id: "4BF202E0A1FD8E78", title: "Exploration" }
+		{ id: "30C583B8C092A38B", title: "Endgame" }
+	]
+}

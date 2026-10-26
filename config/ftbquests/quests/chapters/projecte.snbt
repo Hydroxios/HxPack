@@ -1,0 +1,928 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "projecte"
+	group: "30C583B8C092A38B"
+	icon: {
+		Count: 1
+		id: "projecte:philosophers_stone"
+		tag: { }
+	}
+	id: "4CEB61FCD25BF507"
+	images: [{
+		height: 2.0d
+		image: "kubejs:textures/quests/pe.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "76B8F027165FA4DE"
+			tasks: [{
+				id: "0124C37F8D68A002"
+				item: "projecte:philosophers_stone"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76B8F027165FA4DE"]
+			id: "01994383341FB334"
+			tasks: [{
+				id: "0687537F503306C3"
+				item: "projecte:alchemical_coal"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["01994383341FB334"]
+			id: "175FE13C358B79D2"
+			tasks: [{
+				id: "1E305B9AF6D3CE80"
+				item: "projecte:mobius_fuel"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["175FE13C358B79D2"]
+			id: "30C73D00AF76404D"
+			tasks: [{
+				id: "294F7444901B7B83"
+				item: "projecte:aeternalis_fuel"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["30C73D00AF76404D"]
+			hide_dependency_lines: true
+			id: "1EE2C70B1E495C3A"
+			tasks: [{
+				id: "2DAB63879C8F268A"
+				item: "projecte:dark_matter"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1EE2C70B1E495C3A"]
+			id: "0F721B8B90A7B9FD"
+			tasks: [{
+				id: "65EB661EE4833956"
+				item: "projecte:red_matter"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0F721B8B90A7B9FD"]
+			id: "4F642DCB548C62C3"
+			tasks: [{
+				id: "631D337E3D775F12"
+				item: "projectexpansion:magenta_matter"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F642DCB548C62C3"]
+			id: "7DE6E6D4771622F7"
+			tasks: [{
+				id: "5749F8F4426C1D69"
+				item: "projectexpansion:pink_matter"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7DE6E6D4771622F7"]
+			id: "3BFEFE80C73481D2"
+			tasks: [{
+				id: "714F4982934D63A8"
+				item: "projectexpansion:purple_matter"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3BFEFE80C73481D2"]
+			id: "2688AB37AE7D8A2A"
+			tasks: [{
+				id: "07C730EFC8DD394E"
+				item: "projectexpansion:violet_matter"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2688AB37AE7D8A2A"]
+			id: "19215EDF1462C056"
+			tasks: [{
+				id: "01C0AC38AC6E7B59"
+				item: "projectexpansion:blue_matter"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["19215EDF1462C056"]
+			id: "79A71B1627546FB4"
+			tasks: [{
+				id: "5A52B149E831202E"
+				item: "projectexpansion:cyan_matter"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["79A71B1627546FB4"]
+			id: "5CEEF94C043DD49B"
+			tasks: [{
+				id: "67695B052A932888"
+				item: "projectexpansion:green_matter"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5CEEF94C043DD49B"]
+			id: "528199C2DFEEB350"
+			tasks: [{
+				id: "55BC2E48DF2D862C"
+				item: "projectexpansion:lime_matter"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["528199C2DFEEB350"]
+			id: "6378AE506125A049"
+			tasks: [{
+				id: "1291E590CFA6E6F0"
+				item: "projectexpansion:yellow_matter"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6378AE506125A049"]
+			id: "326F5DFB41662975"
+			tasks: [{
+				id: "2AB1C092365B45B5"
+				item: "projectexpansion:orange_matter"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["326F5DFB41662975"]
+			id: "286E1B07EF561F03"
+			tasks: [{
+				id: "3121D26053D2C15E"
+				item: "projectexpansion:white_matter"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["286E1B07EF561F03"]
+			id: "684BD0C860D708BB"
+			tasks: [{
+				id: "3A9B9D3D6DD3D777"
+				item: "projectexpansion:fading_matter"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1EE2C70B1E495C3A"]
+			id: "6C7D3BB4A668ECC3"
+			tasks: [{
+				id: "025F06E706F8F541"
+				item: "projectexpansion:dark_collector"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0F721B8B90A7B9FD"]
+			id: "1D0B30A4B4C6F73B"
+			tasks: [{
+				id: "5DD126A589C4CFF2"
+				item: "projectexpansion:red_collector"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4F642DCB548C62C3"]
+			id: "454A553530C78671"
+			tasks: [{
+				id: "206D883543DD79C4"
+				item: "projectexpansion:magenta_collector"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7DE6E6D4771622F7"]
+			id: "3D123821FE2DC8E2"
+			tasks: [{
+				id: "63F33022953621D2"
+				item: "projectexpansion:pink_collector"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3BFEFE80C73481D2"]
+			id: "3162C116AAAC9CD8"
+			tasks: [{
+				id: "6B56D3A02677B057"
+				item: "projectexpansion:purple_collector"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2688AB37AE7D8A2A"]
+			id: "2FE7AF35804F86B5"
+			tasks: [{
+				id: "024AABE46A663AFA"
+				item: "projectexpansion:violet_collector"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["19215EDF1462C056"]
+			id: "5FE09BC14FB13CD0"
+			tasks: [{
+				id: "114E5858B637DF2F"
+				item: "projectexpansion:blue_collector"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["79A71B1627546FB4"]
+			id: "4A98980427F9E41C"
+			tasks: [{
+				id: "532964DCF40BE000"
+				item: "projectexpansion:cyan_collector"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5CEEF94C043DD49B"]
+			id: "25FE5FA49760E5FC"
+			tasks: [{
+				id: "4B10EA2D93F50457"
+				item: "projectexpansion:green_collector"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["528199C2DFEEB350"]
+			id: "28316CBE3B016FED"
+			tasks: [{
+				id: "0F109BF1D837BF6E"
+				item: "projectexpansion:lime_collector"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6378AE506125A049"]
+			id: "778F39257B3BAB0F"
+			tasks: [{
+				id: "1C9BB7219F051096"
+				item: "projectexpansion:yellow_collector"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["326F5DFB41662975"]
+			id: "3C3B5F60322EC386"
+			tasks: [{
+				id: "0EE0311D4220DF2A"
+				item: "projectexpansion:orange_collector"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["286E1B07EF561F03"]
+			id: "306CB0FF332430BA"
+			tasks: [{
+				id: "19D118E2D3AEF17F"
+				item: "projectexpansion:white_collector"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["684BD0C860D708BB"]
+			id: "5EB5942D75DA51EF"
+			tasks: [{
+				id: "02D31653A0947618"
+				item: "projectexpansion:fading_collector"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1EE2C70B1E495C3A"]
+			id: "7A8E3F96841D0D91"
+			tasks: [{
+				id: "26BA95149E89963E"
+				item: "projectexpansion:dark_relay"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0F721B8B90A7B9FD"]
+			id: "0D238A6BFB3AE777"
+			tasks: [{
+				id: "5B43512268129E00"
+				item: "projectexpansion:red_relay"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F642DCB548C62C3"]
+			id: "313E8A526D17654D"
+			tasks: [{
+				id: "47A7B4BAC7827D96"
+				item: "projectexpansion:magenta_relay"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7DE6E6D4771622F7"]
+			id: "392A33A0E9B3D773"
+			tasks: [{
+				id: "4805D297DB51C45A"
+				item: "projectexpansion:pink_relay"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3BFEFE80C73481D2"]
+			id: "08B1C4E02E4068CB"
+			tasks: [{
+				id: "6012FF5E34DE8CB1"
+				item: "projectexpansion:purple_relay"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2688AB37AE7D8A2A"]
+			id: "66A0137B68480D8B"
+			tasks: [{
+				id: "4EC68FED007D71F1"
+				item: "projectexpansion:violet_relay"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["19215EDF1462C056"]
+			id: "7130604A8458D832"
+			tasks: [{
+				id: "40AD2D19075A70D2"
+				item: "projectexpansion:blue_relay"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["79A71B1627546FB4"]
+			id: "19C505A708873E3F"
+			tasks: [{
+				id: "79509D0515091E9B"
+				item: "projectexpansion:cyan_relay"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5CEEF94C043DD49B"]
+			id: "096F0578B32D15EF"
+			tasks: [{
+				id: "71E5237B01331719"
+				item: "projectexpansion:green_relay"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["528199C2DFEEB350"]
+			id: "037E5A2D74263032"
+			tasks: [{
+				id: "1F258540E4DE1A57"
+				item: "projectexpansion:lime_relay"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6378AE506125A049"]
+			id: "775508D298CEB9BF"
+			tasks: [{
+				id: "7DB02F78542BAF4E"
+				item: "projectexpansion:yellow_relay"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["326F5DFB41662975"]
+			id: "65BD52E4764D6047"
+			tasks: [{
+				id: "55725BDBEB782085"
+				item: "projectexpansion:orange_relay"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["286E1B07EF561F03"]
+			id: "3F068657432BBDF9"
+			tasks: [{
+				id: "3CB5ACE4A60A703E"
+				item: "projectexpansion:white_relay"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["684BD0C860D708BB"]
+			id: "7CF21CFBF8AF3E9F"
+			tasks: [{
+				id: "27A17118EF5C8915"
+				item: "projectexpansion:fading_relay"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["175FE13C358B79D2"]
+			hide_dependency_lines: true
+			id: "24FD046A4BFB9AAC"
+			tasks: [{
+				id: "588B2A665CC5610D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projecte:klein_star_ein"
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["24FD046A4BFB9AAC"]
+			id: "5ED7CA8662496B99"
+			tasks: [{
+				id: "2B4CD4218296BDB8"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projecte:klein_star_zwei"
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5ED7CA8662496B99"]
+			id: "3809EDA8F3B59FA8"
+			tasks: [{
+				id: "46C3B491DB279B1B"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projecte:klein_star_drei"
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3809EDA8F3B59FA8"]
+			id: "0E124F96E74F053E"
+			tasks: [{
+				id: "52F74B44A3CE3E9E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projecte:klein_star_vier"
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5738B8140A73C1B1"]
+			id: "12E505D9F91693FE"
+			tasks: [{
+				id: "178FC6E252E0396D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projecte:klein_star_omega"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["12E505D9F91693FE"]
+			id: "53287A7992AEE00D"
+			tasks: [{
+				id: "783CD41E524CBB86"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:magnum_star_ein"
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["53287A7992AEE00D"]
+			id: "2395DCD25E88EC42"
+			tasks: [{
+				id: "561DA072DC6E854D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:magnum_star_zwei"
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2395DCD25E88EC42"]
+			id: "1ECED9C10AC5932E"
+			tasks: [{
+				id: "7C4579A7C2ED98FD"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:magnum_star_drei"
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1ECED9C10AC5932E"]
+			id: "71289D130109A982"
+			tasks: [{
+				id: "2942CE26ED2AEBCE"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:magnum_star_vier"
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0E124F96E74F053E"]
+			id: "5738B8140A73C1B1"
+			tasks: [{
+				id: "0EEFAF08765E3229"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projecte:klein_star_sphere"
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["71289D130109A982"]
+			id: "773C485060826C0E"
+			tasks: [{
+				id: "626B34B831BDBDB0"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:magnum_star_sphere"
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["773C485060826C0E"]
+			id: "22E31C652B8E5A29"
+			tasks: [{
+				id: "374A09E0F6A8706D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:magnum_star_omega"
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["22E31C652B8E5A29"]
+			id: "73A4FF6BD524BB43"
+			tasks: [{
+				id: "537C4E050AB8BC21"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:colossal_star_ein"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["73A4FF6BD524BB43"]
+			id: "7716E57DC450BC69"
+			tasks: [{
+				id: "3C8AED4EBA910C5F"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:colossal_star_zwei"
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7716E57DC450BC69"]
+			id: "0F4E94675BD2D6B2"
+			tasks: [{
+				id: "1CFE5C2D4C26BB9D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:colossal_star_drei"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0F4E94675BD2D6B2"]
+			id: "12B97883BC6794E4"
+			tasks: [{
+				id: "4F2672A2D07A6A11"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:colossal_star_vier"
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12B97883BC6794E4"]
+			id: "34A49A0280943DF5"
+			tasks: [{
+				id: "2CC16848BA503E4A"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:colossal_star_sphere"
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["34A49A0280943DF5"]
+			id: "32014E3CE2E68B44"
+			tasks: [{
+				id: "7655CE7F36D91E70"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "projectexpansion:colossal_star_omega"
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["32014E3CE2E68B44"]
+			hide_dependency_lines: true
+			id: "7304A1B85D28FCDA"
+			tasks: [{
+				id: "0A1B9E73E1A95AC1"
+				item: "projectexpansion:final_star_shard"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7304A1B85D28FCDA"]
+			id: "155AD800A115ABDD"
+			tasks: [{
+				id: "2D85A60CD2FFFD5C"
+				item: "projectexpansion:final_collector"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7304A1B85D28FCDA"]
+			id: "158682629131809A"
+			tasks: [{
+				id: "1AF5D2C3CDEBA245"
+				item: "projectexpansion:final_relay"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			id: "24610FFDC877297E"
+			tasks: [{
+				id: "2CEA7BAE117B3A9D"
+				item: "projecte:condenser_mk1"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24610FFDC877297E"]
+			id: "63E619F407419EC5"
+			tasks: [{
+				id: "7E35638D42CD5368"
+				item: "projecte:condenser_mk2"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B5DD6E180AC2D9F"]
+			id: "0703FFFC5EDA6551"
+			tasks: [{
+				id: "54B949116E2118B9"
+				item: "projecte:transmutation_tablet"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			id: "1B5DD6E180AC2D9F"
+			tasks: [{
+				id: "78F5A678D6EAEEB1"
+				item: "projecte:transmutation_table"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"155AD800A115ABDD"
+				"158682629131809A"
+			]
+			id: "43EFB39B46990719"
+			tasks: [{
+				id: "160F718F4D92E05F"
+				item: "projectexpansion:final_star"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+	]
+	title: "ProjectE"
+}

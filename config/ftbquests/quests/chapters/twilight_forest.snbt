@@ -1,0 +1,542 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "twilight_forest"
+	group: "4BF202E0A1FD8E78"
+	icon: "twilightforest:twilight_portal_miniature_structure"
+	id: "13D55932590D752E"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["376DA3B07ABD62F1"]
+			icon: "twilightforest:twilight_portal_miniature_structure"
+			id: "2E2BE3233F16C923"
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "77E8274575CA32F4"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E2BE3233F16C923"]
+			id: "020DA93CC5344A5E"
+			tasks: [{
+				id: "3299A938811D44AD"
+				item: "twilightforest:raven_feather"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"020DA93CC5344A5E"
+				"4BE761152E9358F8"
+			]
+			id: "4BD4EA9D0F086323"
+			tasks: [
+				{
+					id: "17EF49B95E21BD1D"
+					item: "twilightforest:magic_map_focus"
+					type: "item"
+				}
+				{
+					id: "66E9C9E50FB63BED"
+					item: "twilightforest:magic_map"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BD4EA9D0F086323"]
+			icon_scale: 2.0d
+			id: "5C2F2CC5667E9ED9"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:naga"
+				icon: "twilightforest:naga_trophy"
+				id: "515EE388AA761284"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C2F2CC5667E9ED9"]
+			icon_scale: 2.0d
+			id: "5EEF66773B6A80B1"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:lich"
+				icon: "twilightforest:lich_trophy"
+				id: "64519E7A22600AC2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5EEF66773B6A80B1"]
+			icon_scale: 2.0d
+			id: "53385313F103D61E"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				icon: "twilightforest:minoshroom_trophy"
+				id: "1C5FD7B2F1DC0455"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["53385313F103D61E"]
+			icon_scale: 2.0d
+			id: "05C6850CDCC99777"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:hydra"
+				icon: "twilightforest:hydra_trophy"
+				id: "30F03A94E46274DB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["05C6850CDCC99777"]
+			icon_scale: 2.0d
+			id: "06E5EF9A03884CA5"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				icon: "twilightforest:knight_phantom_trophy"
+				id: "08B051BA1405910E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06E5EF9A03884CA5"]
+			icon_scale: 2.0d
+			id: "17462F6BA6A6136F"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				icon: "twilightforest:ur_ghast_trophy"
+				id: "6BE216A78A9481A7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["17462F6BA6A6136F"]
+			icon_scale: 2.0d
+			id: "559FABF234A7C6CD"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				icon: "twilightforest:alpha_yeti_trophy"
+				id: "7D2F2F8EB58B72B7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["559FABF234A7C6CD"]
+			icon_scale: 2.0d
+			id: "2868B2DB45B3272E"
+			shape: "none"
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				icon: "twilightforest:snow_queen_trophy"
+				id: "6D9DCAC3717BB0A8"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2E2BE3233F16C923"]
+			icon_scale: 2.0d
+			id: "3664980802841C14"
+			shape: "none"
+			tasks: [{
+				id: "260051F5B8BDFFE8"
+				item: "twilightforest:quest_ram_trophy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"32669FEBB98B50B7"
+				"32C33DF9762BC706"
+				"3BD71CBDE4D4A815"
+				"04E0073FD52211B1"
+			]
+			hide_dependency_lines: true
+			id: "6703149A886557DB"
+			rewards: [{
+				id: "7B9FE7F73AEABF4D"
+				item: "hxpack:twilight_forest_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "0CD9C1DF178641BF"
+				item: "hxpack:twilight_forest_composite"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			description: ["The &dTwilight Forest&r portal can only be activated in the &dAether&r."]
+			id: "376DA3B07ABD62F1"
+			tasks: [
+				{
+					id: "11EBB530CF1D27D2"
+					item: "rftoolsbase:infused_diamond"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3DA094AE9956C25A"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:flowers)"
+						}
+					}
+					title: "Flowers"
+					type: "item"
+				}
+			]
+			title: "Portal Requirements"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E2BE3233F16C923"]
+			id: "4BE761152E9358F8"
+			tasks: [{
+				id: "5C987330D19DB4FF"
+				item: "twilightforest:torchberries"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5C2F2CC5667E9ED9"]
+			id: "7EA2B5E9048E9737"
+			rewards: [{
+				count: 8
+				id: "4AFED042C388725A"
+				item: "twilightforest:naga_scale"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0D751E20B405C66C"
+				item: "twilightforest:naga_scale"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EEF66773B6A80B1"]
+			id: "1B55B6D41D70FF86"
+			rewards: [{
+				id: "7EEA41EE0E8E9213"
+				item: {
+					Count: 1
+					id: "twilightforest:zombie_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6BF4584B519438E6"
+				item: {
+					Count: 1
+					id: "twilightforest:zombie_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5EEF66773B6A80B1"]
+			id: "370C12461F6A2CDC"
+			rewards: [{
+				id: "572A9CBEF87BB737"
+				item: {
+					Count: 1
+					id: "twilightforest:twilight_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "649BE285A51037F5"
+				item: {
+					Count: 1
+					id: "twilightforest:twilight_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5EEF66773B6A80B1"]
+			id: "17291E339E40209D"
+			rewards: [{
+				id: "6557A76908B65364"
+				item: {
+					Count: 1
+					id: "twilightforest:lifedrain_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5551195E6E312626"
+				item: {
+					Count: 1
+					id: "twilightforest:lifedrain_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5EEF66773B6A80B1"]
+			id: "280149CB6474626F"
+			rewards: [{
+				id: "5B50C490BFCB27F8"
+				item: {
+					Count: 1
+					id: "twilightforest:fortification_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4DE61E329DF8139D"
+				item: {
+					Count: 1
+					id: "twilightforest:fortification_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["53385313F103D61E"]
+			id: "4E650768EBAB3B23"
+			rewards: [{
+				id: "6909D39C4EA387FD"
+				item: "twilightforest:maze_map_focus"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0631E8E4BDB646FB"
+					item: "twilightforest:maze_map_focus"
+					type: "item"
+				}
+				{
+					id: "30A144A9B4824D28"
+					item: "twilightforest:maze_map"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4E650768EBAB3B23"]
+			id: "03DD17D768648AFE"
+			rewards: [{
+				id: "0A48B41FED2CF2D3"
+				item: "twilightforest:charm_of_keeping_2"
+				type: "item"
+			}]
+			tasks: [{
+				id: "35924FBA35851CA2"
+				item: {
+					Count: 1
+					id: "twilightforest:mazebreaker_pickaxe"
+					tag: {
+						Damage: 0
+						Enchantments: [
+							{
+								id: "minecraft:efficiency"
+								lvl: 4s
+							}
+							{
+								id: "minecraft:unbreaking"
+								lvl: 3s
+							}
+							{
+								id: "minecraft:fortune"
+								lvl: 2s
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["05C6850CDCC99777"]
+			id: "32669FEBB98B50B7"
+			rewards: [{
+				count: 4
+				id: "6F396D63F2336834"
+				item: "twilightforest:fiery_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "386F78B18C2D1BEB"
+				item: "twilightforest:fiery_ingot"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["06E5EF9A03884CA5"]
+			id: "32C33DF9762BC706"
+			rewards: [{
+				count: 4
+				id: "4F3DCB414ECD58A9"
+				item: "twilightforest:knightmetal_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "292CA89279D5D15E"
+				item: "twilightforest:knightmetal_ingot"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17462F6BA6A6136F"]
+			id: "3BD71CBDE4D4A815"
+			rewards: [{
+				count: 8
+				id: "15BE629F9F6DADEF"
+				item: "twilightforest:carminite"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6246A785C2C02FBD"
+				item: "twilightforest:carminite"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["559FABF234A7C6CD"]
+			id: "04E0073FD52211B1"
+			rewards: [{
+				count: 4
+				id: "159E43B7E0CC9797"
+				item: "twilightforest:alpha_yeti_fur"
+				type: "item"
+			}]
+			tasks: [{
+				id: "082B948264135186"
+				item: "twilightforest:alpha_yeti_fur"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2868B2DB45B3272E"]
+			id: "4B6D2704D94EA06A"
+			tasks: [{
+				id: "190B211BDDFE2C8C"
+				item: {
+					Count: 1
+					id: "twilightforest:seeker_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2868B2DB45B3272E"]
+			id: "388F9061F6798909"
+			tasks: [{
+				id: "0AC622ED4EAB979D"
+				item: {
+					Count: 1
+					id: "twilightforest:triple_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+	]
+	title: "Twilight Forest"
+}

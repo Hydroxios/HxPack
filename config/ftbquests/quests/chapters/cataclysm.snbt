@@ -1,0 +1,172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: "4BF202E0A1FD8E78"
+	icon: "cataclysm:altar_of_fire"
+	id: "25907FA303EC19CD"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Locate the Soul Blacksmith, defeat the Netherite Monstrosity and recover its signature material."]
+			id: "68EEE3D7840C8BD1"
+			tasks: [
+				{
+					entity: "cataclysm:netherite_monstrosity"
+					id: "3D5809DDC09A7CEC"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "6AE2195AB628EA33"
+					item: "cataclysm:monstrous_horn"
+					type: "item"
+				}
+			]
+			title: "The Netherite Monstrosity"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Use Burning Ash at the Altar of Fire and defeat Ignis."]
+			id: "4CE9E08B268FA83C"
+			tasks: [
+				{
+					id: "3B4827746F53BB70"
+					item: "cataclysm:burning_ash"
+					type: "item"
+				}
+				{
+					entity: "cataclysm:ignis"
+					id: "37B3D8E832AF2585"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Burning Arena"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Turn Ignis's rewards into Ignitium, the core material of the fire boss equipment branch."]
+			id: "2186EA3DC28E8897"
+			tasks: [{
+				id: "50F4D3A2B3BB5CC6"
+				item: "cataclysm:ignitium_ingot"
+				type: "item"
+			}]
+			title: "Ignitium"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Explore the End structure and defeat the Ender Guardian."]
+			id: "6805AFB09D554B3E"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "79896AC423310A19"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ruined Citadel"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Find the Sunken City and defeat the Leviathan beneath the ocean."]
+			id: "51F0D32785B5E4FE"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "1006F6B776EBE59C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sunken City"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Survive the cursed desert encounter and defeat the Ancient Remnant."]
+			id: "5F2C707EE8EBE0F5"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "5D10E7840AC958B9"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ancient Remnant"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Clear the factory encounter and defeat the Harbinger."]
+			id: "1508C1FF35046360"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "03630BFBD4D39E66"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ancient Factory"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Enter the graveyard complex and defeat Maledictus."]
+			id: "133B54804FB31E44"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "11189E715B431733"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Cursed Graveyard"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Reach the Acropolis and defeat Scylla."]
+			id: "40BB7651ADFE607A"
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "176DE1378ED55212"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Acropolis"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Craft a high-tier weapon from Cataclysm boss materials as proof that the boss drops were put to use."]
+			id: "6143CFA05C4B7DF2"
+			tasks: [{
+				id: "20FD86DEEDE855EA"
+				item: "cataclysm:the_incinerator"
+				type: "item"
+			}]
+			title: "Cataclysm Mastery"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "7E621F7D7B63873C"
+			rewards: [{
+				id: "1F1AF3CFB78B35A3"
+				item: "hxpack:cataclysm_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "7F0665794F097E06"
+				item: "hxpack:cataclysm_composite"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Cataclysm"
+}

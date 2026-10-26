@@ -1,0 +1,14 @@
+
+[moddedOres]
+	#Generate installed mods' ores tagged forge:ores and forge:ores_in_ground/stone or deepslate.
+	enabled = true
+	#Total modded vein attempts per chunk, divided among detected ore blocks.
+	#Range: 0 ~ 64
+	attemptsPerChunk = 8
+	#Range: 1 ~ 32
+	veinSize = 6
+	#Extra block IDs to generate, including ores without standard Forge tags. Restart after changing.
+	extraOres = []
+	#Block IDs to exclude from automatic and explicit generation. Restart after changing.
+	excludedOres = []
+

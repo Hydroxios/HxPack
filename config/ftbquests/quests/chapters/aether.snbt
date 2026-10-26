@@ -1,0 +1,885 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aether"
+	group: "4BF202E0A1FD8E78"
+	icon: "aether:aether_portal_frame"
+	id: "184C3104F8A3FBF2"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Craft a Skyroot Pickaxe and establish your first renewable supply of wood before exploring the island edges."]
+			id: "5F81994B10CE2430"
+			rewards: [{
+				count: 8
+				id: "1B47E1480E50FEE8"
+				item: "aether:blue_berry"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3036F6049AECA808"
+				item: {
+					Count: 1
+					id: "aether:skyroot_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Skyroot Beginnings"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F81994B10CE2430"]
+			description: ["Upgrade to a Holystone Pickaxe. Holystone tools can occasionally produce Ambrosium while mining."]
+			id: "377AFE07D065469D"
+			rewards: [{
+				count: 8
+				id: "1DF5CA590BB38D16"
+				item: "aether:ambrosium_shard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "744CFB80C7CA73B9"
+				item: {
+					Count: 1
+					id: "aether:holystone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Holystone Tools"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			description: ["Collect at least 16 Ambrosium Shards for lighting, healing, repairs and Altar processing."]
+			id: "011413C02EACCBE4"
+			rewards: [{
+				count: 16
+				id: "1F7D8D50E3071773"
+				item: "aether:ambrosium_torch"
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "3FA4F23D393F8D6C"
+				item: { Count: 16, id: "aether:ambrosium_shard" }
+				type: "item"
+			}]
+			title: "Ambrosium Reserve"
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5F81994B10CE2430"]
+			description: ["Craft a Skyroot Bed and secure a lit shelter with barriers around exposed island edges."]
+			id: "56C7BDF57E02A738"
+			rewards: [{
+				count: 12
+				id: "3F7525E07046FFD1"
+				item: "aether:blue_berry"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A53755E020206E8"
+				item: "aether:skyroot_bed"
+				type: "item"
+			}]
+			title: "A Safe Place in the Sky"
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			description: ["Build an Altar and use Ambrosium to repair or enchant a piece of Aether equipment."]
+			id: "2DB98B6EAD87DEF9"
+			rewards: [{
+				id: "2E53001B72239CDE"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "46EA913661F979D0"
+				item: "aether:altar"
+				type: "item"
+			}]
+			title: "The Altar"
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			description: ["Build a Freezer and complete one cooling recipe with Icestone as fuel."]
+			id: "660A4ED5BD3C348E"
+			rewards: [{
+				count: 8
+				id: "42BEB311C797399E"
+				item: "aether:icestone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2516BEEC1EE6B7DD"
+				item: "aether:freezer"
+				type: "item"
+			}]
+			title: "The Freezer"
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			description: ["Mine enough Zanite to begin the first serious equipment tier. Its tools become faster as durability falls."]
+			id: "69B148431CC23BB9"
+			rewards: [{
+				id: "42124BF041E32DC7"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 8L
+				id: "41D039AA7D5C9516"
+				item: { Count: 8, id: "aether:zanite_gemstone" }
+				type: "item"
+			}]
+			title: "Zanite Veins"
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			description: ["Craft a Zanite Pickaxe and keep Ambrosium available for repairs."]
+			id: "3633B80635A4E440"
+			rewards: [{
+				count: 4
+				id: "73963D51B06E4CB4"
+				item: "aether:healing_stone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "50C5528B3E07D2B7"
+				item: {
+					Count: 1
+					id: "aether:zanite_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Zanite Tier"
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3633B80635A4E440"]
+			description: ["Complete a full Zanite armor set before committing to dungeon combat."]
+			id: "76D3E6953925B130"
+			rewards: [{
+				id: "41EE9EC3D9EFFB19"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "582775136412745D"
+					item: {
+						Count: 1
+						id: "aether:zanite_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "076D4C3F5114615A"
+					item: {
+						Count: 1
+						id: "aether:zanite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "04DE79CDF2C974E7"
+					item: {
+						Count: 1
+						id: "aether:zanite_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C28F4E425CDF7AC"
+					item: {
+						Count: 1
+						id: "aether:zanite_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Zanite Protection"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			description: ["Use the Altar to transform Gravitite Ore into Enchanted Gravitite. Keep it secured: the block falls upward."]
+			id: "574B50471440E283"
+			rewards: [{
+				count: 16
+				id: "5D361B8EF382F4F0"
+				item: "aether:ambrosium_shard"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "39128A9010BFC5FA"
+				item: { Count: 8, id: "aether:enchanted_gravitite" }
+				type: "item"
+			}]
+			title: "Enchanted Gravitite"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			description: ["Craft the highest native mining tier and use its upward-launch ability carefully."]
+			id: "49C605950CE31D0B"
+			rewards: [{
+				id: "42928039BE1ADC5A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "21DD91BB4AEAA4D9"
+				item: {
+					Count: 1
+					id: "aether:gravitite_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Gravitite Tier"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49C605950CE31D0B"]
+			description: ["Complete the full Gravitite armor set for dungeon and void-survival preparation."]
+			id: "213CEA475B542472"
+			rewards: [{
+				id: "2B5D7A98F70DD474"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "6461C632D3ACAFE3"
+					item: {
+						Count: 1
+						id: "aether:gravitite_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A5AD7B8C7C1CDC6"
+					item: {
+						Count: 1
+						id: "aether:gravitite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0CD3BCD53DCB1F12"
+					item: {
+						Count: 1
+						id: "aether:gravitite_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C09AAD692D4625D"
+					item: {
+						Count: 1
+						id: "aether:gravitite_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Gravitite Armor"
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			description: ["Craft a Cold Parachute and keep it on your hotbar whenever you cross large gaps."]
+			id: "51725AEEDD451716"
+			rewards: [{
+				count: 4
+				id: "77C8F9C5C563112C"
+				item: "aether:cold_aercloud"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4838B8180587373C"
+				item: {
+					Count: 1
+					id: "aether:cold_parachute"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "A Second Chance"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			description: ["Prepare a Poison Dart Shooter and ammunition for Zephyrs, Cockatrices and dungeon encounters."]
+			id: "414486D2C5BC94D0"
+			rewards: [{
+				count: 4
+				id: "57EAE6A0B92928FE"
+				item: "aether:healing_stone"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "501310FC85A92564"
+					item: "aether:poison_dart_shooter"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "45E2BC6B20BB5247"
+					item: { Count: 16, id: "aether:poison_dart" }
+					type: "item"
+				}
+			]
+			title: "Ranged Survival"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			description: ["Search Moa nests and recover a Blue Moa Egg without losing it over the void."]
+			id: "47C063FC1AA09A04"
+			rewards: [{
+				count: 8
+				id: "606D2F7DACEC1EB2"
+				item: "aether:aechor_petal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3ADBD46FB7BB11BC"
+				item: "aether:blue_moa_egg"
+				type: "item"
+			}]
+			title: "A Moa Egg"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			description: ["Build an Incubator, fuel it with Ambrosium and hatch your Moa egg."]
+			id: "0CD7261818C3D29C"
+			rewards: [{
+				id: "77B1EF8CFB8CAA38"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "08E7AE6579F4D653"
+				item: "aether:incubator"
+				type: "item"
+			}]
+			title: "The Incubator"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0CD7261818C3D29C"]
+			description: ["Use the Aether's leather-and-string recipe to craft a normal Saddle for your flying mount."]
+			id: "5C60A8364721A412"
+			rewards: [{
+				count: 8
+				id: "581EC139B3206EB2"
+				item: "aether:blue_berry"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6A5DBDB55D45D3E9"
+				item: "minecraft:saddle"
+				type: "item"
+			}]
+			title: "Aether Saddlecraft"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			description: ["Craft a Book of Lore and use it to identify unfamiliar Aether blocks, creatures and dungeon rewards."]
+			id: "5DCAA5C7F10F2CD2"
+			rewards: [{
+				id: "45AFA8274FCAB075"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "77D71040D496954D"
+				item: "aether:book_of_lore"
+				type: "item"
+			}]
+			title: "Book of Lore"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3633B80635A4E440"]
+			description: ["Craft a Zanite Ring and Pendant, then equip them in the Aether accessory slots."]
+			id: "6F1FE84C750BF1B8"
+			rewards: [{
+				id: "6F65E04CA34FEEBB"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [
+				{
+					id: "6922BCF2350E4DD7"
+					item: {
+						Count: 1
+						id: "aether:zanite_ring"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67AEF472DAA4F035"
+					item: {
+						Count: 1
+						id: "aether:zanite_pendant"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Zanite Jewelry"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49C605950CE31D0B"]
+			description: ["Locate a Slider Labyrinth, defeat the Slider and recover the Bronze Key before opening the treasure room."]
+			id: "77D9B1FCADF193E5"
+			rewards: [{
+				count: 8
+				id: "566A584916D34D60"
+				item: "aether:healing_stone"
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "aether:slider"
+					id: "5CC999F96F7D3732"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "29D63132D4102841"
+					item: "aether:bronze_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "The Bronze Dungeon"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77D9B1FCADF193E5"]
+			description: ["Defeat Valkyries until you hold the ten Victory Medals required to challenge their Queen."]
+			id: "44AF4D570D09CAB4"
+			rewards: [{
+				count: 8
+				id: "28A98507F4D3FF8B"
+				item: "aether:healing_stone"
+				type: "item"
+			}]
+			tasks: [{
+				count: 10L
+				id: "6D042229A8BC7B64"
+				item: { Count: 10, id: "aether:victory_medal" }
+				type: "item"
+			}]
+			title: "Ten Victories"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44AF4D570D09CAB4"]
+			description: ["Present the medals, defeat the Valkyrie Queen and recover the Silver Key before opening her treasury."]
+			id: "7F497A246F36238F"
+			rewards: [{
+				id: "5A78D6D1738CE205"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					entity: "aether:valkyrie_queen"
+					id: "3FC8C9C373BE5CC6"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "29A75427B40698AF"
+					item: "aether:silver_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "The Silver Dungeon"
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F497A246F36238F"]
+			description: ["Bring Snowballs for the Sun Spirit's opening phase and a Golden Parachute for the approach to the Gold Dungeon."]
+			id: "1E5EC244D16D69AF"
+			rewards: [{
+				count: 8
+				id: "3C07BACBEED871C2"
+				item: "aether:healing_stone"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "240B26C7A0DBCE3C"
+					item: { Count: 16, id: "minecraft:snowball" }
+					type: "item"
+				}
+				{
+					id: "1EFEBF10F7669363"
+					item: {
+						Count: 1
+						id: "aether:golden_parachute"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Preparing for the Sun"
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			description: ["Defeat the Sun Spirit through every phase and recover the Gold Key before opening the final treasury."]
+			id: "1EC4B6FC605D2FBB"
+			rewards: [{
+				id: "015805BE59B6BB0A"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					entity: "aether:sun_spirit"
+					id: "65D0EF064D484B7B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "5E08FB143E93B8B3"
+					item: "aether:gold_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "The Gold Dungeon"
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			description: ["Obtain and equip a Golden Feather so ordinary falls no longer threaten your exploration routes."]
+			id: "3DA38144F0CB5EF2"
+			rewards: [{
+				id: "083D9DF8CBF1CD09"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "4AFDF1196558EB0D"
+				item: "aether:golden_feather"
+				type: "item"
+			}]
+			title: "Permanent Fall Safety"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			description: ["The detailed gateway route continues in The Beginning chapter. Build the Glowstone gateway, activate it with water and reach the Nether."]
+			icon: "minecraft:netherrack"
+			id: "31D925D385C0CB9A"
+			rewards: [{
+				count: 8
+				id: "56D6556EB9463E97"
+				item: "minecraft:cooked_porkchop"
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "15E5512DD8E73D0E"
+				type: "dimension"
+			}]
+			title: "The Route Below"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			description: ["Explore Aether Redux biomes and refine Raw Veridium into the addon’s first metal tier."]
+			id: "7246F3016FD81687"
+			rewards: [{
+				id: "4B013DFB78EE730C"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				count: 8L
+				id: "1D13C59992AD106D"
+				item: { Count: 8, id: "aether_redux:veridium_ingot" }
+				type: "item"
+			}]
+			title: "Veridium Deposits"
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			description: ["Craft a Veridium Pickaxe and Dart Shooter to demonstrate both utility and ranged branches."]
+			id: "457E03FB0793E9B3"
+			rewards: [{
+				count: 16
+				id: "3194809562260E9E"
+				item: "aether_redux:veridium_dart"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0C2D1D4242E9BC09"
+					item: {
+						Count: 1
+						id: "aether_redux:veridium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "281CCC6BD1D1B778"
+					item: "aether_redux:veridium_dart_shooter"
+					type: "item"
+				}
+			]
+			title: "Veridium Equipment"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["49C605950CE31D0B"]
+			description: ["Advance the Redux material branch by creating and testing an Infused Veridium Pickaxe."]
+			id: "4638CE7FB26AC932"
+			rewards: [{
+				id: "6792FD6ABC0F80DF"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "2B9442275145D919"
+				item: {
+					Count: 1
+					id: "aether_redux:infused_veridium_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Infused Veridium"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			description: ["Explore Deep Aether regions, collect Skyjade and begin its equipment branch."]
+			id: "2A86CB5680D70A95"
+			rewards: [{
+				id: "7B3A6840E409EF1B"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				count: 8L
+				id: "64CBB96BE9712112"
+				item: { Count: 8, id: "deep_aether:skyjade" }
+				type: "item"
+			}]
+			title: "Skyjade"
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			description: ["Craft a Skyjade Pickaxe and Chestplate before pursuing Deep Aether's rarer materials."]
+			id: "76ACC545A5A35BB4"
+			rewards: [{
+				id: "68E01586C94559A2"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "1A68EAC5F8E4568C"
+					item: {
+						Count: 1
+						id: "deep_aether:skyjade_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "271F3A063E84CA3C"
+					item: {
+						Count: 1
+						id: "deep_aether:skyjade_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Skyjade Equipment"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["49C605950CE31D0B"]
+			description: ["Recover Stratus Scrap, refine Stratus Ingots and reserve enough material for an equipment upgrade."]
+			id: "08392D66859C04A4"
+			rewards: [{
+				id: "011B17E485BE285F"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				count: 4L
+				id: "3F29314A68AA9496"
+				item: { Count: 4, id: "deep_aether:stratus_ingot" }
+				type: "item"
+			}]
+			title: "Stratus Alloy"
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			description: ["Craft a Stratus Chestplate and demonstrate the highest Deep Aether material tier covered by this chapter."]
+			id: "739EF1F986295B9C"
+			rewards: [{
+				id: "2ED43FF4F5ADEADA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7C18FD201C995406"
+				item: {
+					Count: 1
+					id: "deep_aether:stratus_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Stratus Equipment"
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1EC4B6FC605D2FBB"
+				"5C60A8364721A412"
+				"213CEA475B542472"
+				"2DB98B6EAD87DEF9"
+			]
+			description: ["Defeat all three dungeon rulers, complete Gravitite protection and secure reliable aerial travel."]
+			icon: "aether:victory_medal"
+			id: "426807A44FF1EB00"
+			rewards: [{
+				id: "31C74B6E53B838D5"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [
+				{
+					id: "763F1883E79DB4D2"
+					item: "aether:victory_medal"
+					type: "item"
+				}
+				{
+					id: "2E1AF4EF7F96B5DF"
+					item: {
+						Count: 1
+						id: "aether:gravitite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Aether Mastery"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "05598DFEA54ACD99"
+			rewards: [{
+				id: "66C2B638B82F7AD7"
+				item: "hxpack:aether_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "7D2180527ABF9595"
+				item: "hxpack:aether_composite"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.5d
+		}
+	]
+	title: "Aether"
+}

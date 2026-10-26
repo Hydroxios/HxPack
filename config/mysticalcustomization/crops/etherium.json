@@ -1,0 +1,20 @@
+{
+  "name": "Etherium",
+  "type": "mysticalagriculture:resource",
+  "tier": "mystical_extended_tier:8",
+  "ingredient": {
+    "item": "mysticalexpansion:etherium_essence"
+  },
+  "essence": "mysticalexpansion:etherium_essence",
+  "color": "00FFDF",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_ingot",
+    "essence": "mysticalagriculture:item/essence_ingot",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  },
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": false
+  }
+}

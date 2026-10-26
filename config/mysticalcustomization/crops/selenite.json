@@ -1,0 +1,17 @@
+{
+  "name": "Selenite",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:4",
+  "ingredient": {
+    "item": "hxpack:selenite"
+  },
+  "color": "D0C8F8",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  },
+  "recipes": {
+    "infusion": false
+  }
+}

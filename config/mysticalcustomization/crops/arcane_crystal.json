@@ -1,0 +1,17 @@
+{
+  "name": "Arcane Crystal",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:3",
+  "ingredient": {
+    "item": "forbidden_arcanus:arcane_crystal"
+  },
+  "color": "A8DCEB",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  },
+  "recipes": {
+    "infusion": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lumenite",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:4",
+  "ingredient": {
+    "item": "hxpack:lumenite"
+  },
+  "color": "5FE3F0",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  },
+  "recipes": {
+    "infusion": false
+  }
+}

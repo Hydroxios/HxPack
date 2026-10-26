@@ -1,0 +1,17 @@
+{
+  "name": "Aerolite",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:2",
+  "ingredient": {
+    "item": "hxpack:aerolite"
+  },
+  "color": "F0D060",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  },
+  "recipes": {
+    "infusion": false
+  }
+}

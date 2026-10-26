@@ -1,0 +1,174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "industrial_foregoing"
+	group: "4BD52290D99DFA72"
+	icon: "industrialforegoing:pink_slime_ingot"
+	id: "59A897B10B0E13FA"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Extract Latex from logs and process it into Plastic with the Latex Processing Unit."]
+			id: "45571E988CC37BA5"
+			tasks: [{
+				id: "49DD8CFA5FF46BF1"
+				item: "industrialforegoing:latex_processing_unit"
+				type: "item"
+			}]
+			title: "Plastic Production"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Operate a Plant Gatherer with controlled range and automatic output handling."]
+			id: "72C4BD395908524E"
+			tasks: [{
+				id: "58B71799DE0C2685"
+				item: "industrialforegoing:plant_gatherer"
+				type: "item"
+			}]
+			title: "Automated Harvesting"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Use a Mob Crusher to generate drops and Essence safely."]
+			id: "4A1E1C8675713C96"
+			tasks: [{
+				id: "6279116B0F84B227"
+				item: "industrialforegoing:mob_crusher"
+				type: "item"
+			}]
+			title: "Mob Drops"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Operate a Mob Slaughter Factory to produce Liquid Meat and Pink Slime."]
+			id: "1A44A93982A5B87D"
+			tasks: [{
+				id: "7D88561C407D2301"
+				item: "industrialforegoing:mob_slaughter_factory"
+				type: "item"
+			}]
+			title: "Liquid Meat"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Obtain Pink Slime correctly and turn it into a Pink Slime Ingot."]
+			id: "4F3D459004AC6111"
+			tasks: [{
+				id: "038069C2CF5F8FA1"
+				item: "industrialforegoing:pink_slime_ingot"
+				type: "item"
+			}]
+			title: "Pink Slime"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Automate a Dissolution Chamber recipe with item and fluid inputs."]
+			id: "63DEC56525A56E17"
+			tasks: [{
+				id: "4E802654CA1FF4A5"
+				item: "industrialforegoing:dissolution_chamber"
+				type: "item"
+			}]
+			title: "Dissolution Chamber"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Supply Essence to a Mob Duplicator and reproduce a captured mob safely."]
+			id: "67DF17F0FF75BCE1"
+			tasks: [{
+				id: "1DD101CA4338DD4A"
+				item: "industrialforegoing:mob_duplicator"
+				type: "item"
+			}]
+			title: "Mob Duplication"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Build and power a Laser Drill resource setup."]
+			id: "03E41B7FF67B55F0"
+			tasks: [{
+				id: "1333037B17623015"
+				item: "industrialforegoing:laser_drill"
+				type: "item"
+			}]
+			title: "Laser Drilling"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Use the Fluid Laser Base for dimension-specific fluid extraction."]
+			id: "528B26E022B27E96"
+			tasks: [{
+				id: "09A1E8C9B1167E7F"
+				item: "industrialforegoing:fluid_laser_base"
+				type: "item"
+			}]
+			title: "Fluid Laser Base"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Safely contain a Wither and extract Ether Gas."]
+			id: "0A25C445EFEEDF7C"
+			tasks: [{
+				id: "06D9A7B69B26C960"
+				item: "industrialforegoing:ether_gas_bucket"
+				type: "item"
+			}]
+			title: "Ether Gas"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Craft an Infinity Drill and begin charging it through its fluid and power tiers."]
+			id: "7112BA0FF14075D2"
+			tasks: [{
+				id: "686AFF4208FEA019"
+				item: "industrialforegoing:infinity_drill"
+				type: "item"
+			}]
+			title: "Infinity Drill"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Reach a late Infinity equipment tier and connect the chapter's farms, mobs and processing into one factory."]
+			id: "2C9ADB8AE8AC59B0"
+			tasks: [{
+				id: "177B3184FA4B8684"
+				item: "industrialforegoing:infinity_backpack"
+				type: "item"
+			}]
+			title: "Industrial Mastery"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "08C48E788FAD7B7E"
+			rewards: [{
+				id: "601143B6E863AB69"
+				item: "hxpack:industrial_foregoing_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2BEF6D1CDE17D825"
+				item: "hxpack:industrial_foregoing_composite"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+	]
+	title: "Industrial Foregoing"
+}

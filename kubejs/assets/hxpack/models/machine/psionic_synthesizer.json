@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "psi:block/psimetal_block",
+    "front": "hxpack:block/psionic_front",
+    "top": "psi:block/psimetal_block"
+  }
+}

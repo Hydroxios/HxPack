@@ -1,0 +1,104 @@
+{
+  "entries": [
+    {
+      "item": "fluxnetworks:flux_dust",
+      "emc": 256
+    },
+    {
+      "item": "ae2:fluix_crystal",
+      "emc": 576
+    },
+    {
+      "item": "ae2:charged_certus_quartz_crystal",
+      "emc": 256
+    },
+    {
+      "item": "ae2:fluix_dust",
+      "emc": 576
+    },
+    {
+      "item": "hxpack:unstable_creative_matrix",
+      "emc": 0
+    },
+    {
+      "item": "hxpack:creative_composite",
+      "emc": 0
+    },
+    {
+      "item": "hxpack:draconic_composite",
+      "emc": 0
+    },
+    {
+      "item": "refinedstorage:creative_wireless_grid",
+      "emc": 0
+    },
+    {
+      "item": "draconicevolution:creative_capacitor",
+      "emc": 0
+    },
+    {
+      "item": "botania:creative_pool",
+      "emc": 0
+    },
+    {
+      "item": "refinedstorage:creative_storage_disk",
+      "emc": 0
+    },
+    {
+      "item": "functionalstorage:creative_vending_upgrade",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:gold_nugget",
+      "emc": 228
+    },
+    {
+      "item": "create:copper_nugget",
+      "emc": 15
+    },
+    {
+      "item": "tconstruct:copper_nugget",
+      "emc": 15
+    },
+    {
+      "item": "immersiveengineering:nugget_copper",
+      "emc": 15
+    },
+    {
+      "item": "thermal:tin_nugget",
+      "emc": 29
+    },
+    {
+      "item": "mekanism:nugget_tin",
+      "emc": 29
+    },
+    {
+      "item": "thermal:lead_nugget",
+      "emc": 57
+    },
+    {
+      "item": "mekanism:nugget_lead",
+      "emc": 57
+    },
+    {
+      "item": "immersiveengineering:nugget_lead",
+      "emc": 57
+    },
+    {
+      "item": "mekanism:nugget_osmium",
+      "emc": 57
+    },
+    {
+      "item": "thermal:nickel_nugget",
+      "emc": 114
+    },
+    {
+      "item": "immersiveengineering:nugget_nickel",
+      "emc": 114
+    },
+    {
+      "item": "moremekanismprocessing:platinum_nugget",
+      "emc": 456
+    }
+  ]
+}

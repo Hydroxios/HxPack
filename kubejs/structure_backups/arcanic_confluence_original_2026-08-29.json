@@ -1,0 +1,42 @@
+{
+  "description": "Original Arcanic Confluence structure before the 7x7x5 altar redesign.",
+  "keys": {
+    "a": "bloodmagic:largebloodstonebrick",
+    "b": "ars_nouveau:blue_archwood_log[axis=x]",
+    "c": "ars_nouveau:blue_archwood_log[axis=z]",
+    "d": "botania:gaia_pylon[waterlogged=false]",
+    "e": "forbidden_arcanus:arcane_polished_darkstone",
+    "f": "mysticalagradditions:insanium_gemstone_block",
+    "g": "psi:lit_black_psimetal_plate"
+  },
+  "pattern": [
+    [
+      "abbba",
+      "c   c",
+      "c   c",
+      "c   c",
+      "abbba"
+    ],
+    [
+      "d   d",
+      " efe ",
+      " f f ",
+      " efe ",
+      "d   d"
+    ],
+    [
+      "     ",
+      " ggg ",
+      "   g ",
+      " gmg ",
+      "     "
+    ],
+    [
+      "     ",
+      " efe ",
+      " fff ",
+      " efe ",
+      "     "
+    ]
+  ]
+}

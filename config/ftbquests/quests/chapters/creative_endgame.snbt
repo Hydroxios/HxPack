@@ -1,0 +1,183 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "creative_endgame"
+	group: "30C583B8C092A38B"
+	icon: "hxpack:creative_composite"
+	id: "331F2320FE698375"
+	order_index: 5
+	quest_links: [
+		{
+			id: "4419223A3B048BA5"
+			linked_quest: "613FB4E66F6EA117"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			id: "2C9D9FDBCC75EB71"
+			linked_quest: "1DF5866906209B8E"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			id: "5AD13931BCD073E4"
+			linked_quest: "42DCB0286AC7F5D8"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "27F2237D053A3585"
+			linked_quest: "75CA66EE12B4D884"
+			x: -3.0d
+			y: 1.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"613FB4E66F6EA117"
+				"3B51278B220A74F4"
+				"78F738C08867B30C"
+				"2ED8D9F43A351BCE"
+				"1AF70E21A4B6F191"
+				"1812D3AF9E95F603"
+				"3FF93584EFDC319A"
+				"3D7A9F6D3E3333C0"
+				"3EB2C7C9B7665ED9"
+				"4ABEF6AB522A1A22"
+				"08C48E788FAD7B7E"
+				"3EA2D1D820A8112B"
+				"36975634CB99DD57"
+				"47751EA28913026F"
+				"3FAD32DDA361E7CF"
+				"05598DFEA54ACD99"
+				"6703149A886557DB"
+				"7E621F7D7B63873C"
+				"4FA2B69D0CDE2F19"
+				"15F9957A506F76A9"
+				"177A0A9C36201DC2"
+				"45E9677DC469D131"
+				"5494105410E1AB6F"
+			]
+			description: ["Combine all 21 branch composites, 32 neutron ingots, 8 Creative Essences, 4 Infinity Catalysts and 3 Eternal Singularities in an Ultimate Crafting Table."]
+			id: "0C1F80AA0989565C"
+			rewards: [{
+				id: "71CE90E2E9FF0D21"
+				item: "hxpack:unstable_creative_matrix"
+				type: "item"
+			}]
+			tasks: [{
+				id: "586513B25B13E338"
+				item: "hxpack:unstable_creative_matrix"
+				type: "item"
+			}]
+			title: "Unstable Creative Matrix"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0C1F80AA0989565C"
+				"1DF5866906209B8E"
+				"42DCB0286AC7F5D8"
+				"75CA66EE12B4D884"
+			]
+			description: ["Use 10 Chaotic Injectors and 2 billion OP. The matrix and all ingredients are consumed. Creative Composites cannot be replicated or transmuted."]
+			icon_scale: 2.0d
+			id: "669D006282C8C6DA"
+			rewards: [{
+				id: "6977941B2B0C6D7E"
+				item: "hxpack:creative_composite"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "3A158D22203D0061"
+				item: "hxpack:creative_composite"
+				type: "item"
+			}]
+			title: "Stabilize the Matrix"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["669D006282C8C6DA"]
+			description: ["Chaotic fusion: 1 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			id: "5E9AE2342391C996"
+			tasks: [{
+				id: "22B856C9484C25A4"
+				item: "refinedstorage:creative_wireless_grid"
+				type: "item"
+			}]
+			title: "Creative Wireless Grid"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["669D006282C8C6DA"]
+			description: ["Chaotic fusion: 4 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			id: "01B486D2907B31BE"
+			tasks: [{
+				id: "4411E2258194C497"
+				item: "draconicevolution:creative_capacitor"
+				type: "item"
+			}]
+			title: "Creative Capacitor"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["669D006282C8C6DA"]
+			description: ["Chaotic fusion: 4 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			id: "68D603D391EAEF4A"
+			tasks: [{
+				id: "7238888ECF213DF2"
+				item: "botania:creative_pool"
+				type: "item"
+			}]
+			title: "Creative Mana Pool"
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["669D006282C8C6DA"]
+			description: ["Chaotic fusion: 8 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			id: "43417F10A0508E1F"
+			tasks: [{
+				id: "2C5006A0FE3B1D1C"
+				item: "refinedstorage:creative_storage_disk"
+				type: "item"
+			}]
+			title: "Creative Storage Disk"
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["669D006282C8C6DA"]
+			description: ["Chaotic fusion: 16 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			id: "3E029994EDF24E16"
+			tasks: [{
+				id: "0ECD71252DD71976"
+				item: "functionalstorage:creative_vending_upgrade"
+				type: "item"
+			}]
+			title: "Creative Vending Upgrade"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["669D006282C8C6DA"]
+			description: ["Chaotic fusion: a Source Jar, 4 Creative Composites, 2 Ars Nouveau Composites, 1 Infinity Ingot and 400 million OP."]
+			id: "7F7A82A1B2DFF0A3"
+			tasks: [{
+				id: "6DBC06D3B74DB6AD"
+				item: "ars_nouveau:creative_source_jar"
+				type: "item"
+			}]
+			title: "Creative Source Jar"
+			x: -3.0d
+			y: 4.0d
+		}
+	]
+	title: "Creative"
+}

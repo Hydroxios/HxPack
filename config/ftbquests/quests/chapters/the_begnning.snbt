@@ -1,0 +1,263 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_begnning"
+	group: ""
+	icon: "aether:aether_portal_frame"
+	id: "7CCBD94013C587EF"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Your adventure begins in the &bAether&r. Find a Skyroot Tree and gather its wood to craft your first tools."
+				"&7The Overworld is not accessible yet. Your first objective is to prepare the descent into the Nether."
+			]
+			id: "24D3D478A78C9F71"
+			rewards: [{
+				count: 8
+				id: "20CDEF347ECC4AFD"
+				item: "aether:skyroot_log"
+				type: "item"
+			}]
+			tasks: [{
+				id: "40912F073377560B"
+				item: "aether:skyroot_log"
+				type: "item"
+			}]
+			title: "Lost in the Skies"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			description: [
+				"The &bAether&r chapter contains more information about its ores, dungeons, and keys."
+				"&7This quest line focuses on the journey required to reach the Overworld."
+			]
+			icon: "botania:cosmetic_questgiver_mark"
+			id: "7542128B0EF3BA1E"
+			rewards: [{
+				count: 8
+				id: "5DC1345519DFF2F0"
+				item: "aetherdelight:blueberry_pie_slice"
+				type: "item"
+			}]
+			tasks: [{
+				id: "46DE9A4C6150EFAB"
+				type: "checkmark"
+			}]
+			title: "Tips"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["24D3D478A78C9F71"]
+			description: ["Craft a Skyroot Bucket. It will allow you to carry the water required to activate an Aether Portal."]
+			id: "6976BADF91EDAFB8"
+			rewards: [{
+				count: 4
+				id: "1033A2A5DC4EE2DD"
+				item: "aether:skyroot_log"
+				type: "item"
+			}]
+			tasks: [{
+				id: "22DAE39FFDD22870"
+				item: "aether:skyroot_bucket"
+				type: "item"
+			}]
+			title: "A Lightweight Bucket"
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6976BADF91EDAFB8"]
+			description: ["Fill your Skyroot Bucket with water. Keep it safe, as this water will activate the portal leading to the Nether."]
+			id: "161682AE364A7E8A"
+			rewards: [{
+				count: 4
+				id: "597217AD11E46099"
+				item: "aether:skyroot_log"
+				type: "item"
+			}]
+			tasks: [{
+				id: "01CF9017AD66E712"
+				item: "aether:skyroot_water_bucket"
+				type: "item"
+			}]
+			title: "Water in the Clouds"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["161682AE364A7E8A"]
+			description: [
+				"The portal frame requires &dGlowstone&r. The citadels found in Aether Villages are a good place to begin your search."
+				"&7This task only tracks the discovery of the structure. Remember to gather the Glowstone you need."
+			]
+			icon: "aether:aether_portal_frame"
+			id: "6CFE590B05B45D4A"
+			rewards: [{
+				count: 2
+				id: "799132EDB9FFFC53"
+				item: "minecraft:glowstone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "152B4092BCAC1FEC"
+				structure: "aether_villages:olympic_citadel"
+				title: "Aether Citadel"
+				type: "structure"
+			}]
+			title: "A Distant Glow"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6CFE590B05B45D4A"]
+			description: ["Gather at least &e10 Glowstone Blocks&r to build the smallest possible portal frame."]
+			id: "0EE55804D527A1AC"
+			tasks: [{
+				count: 10L
+				id: "1C09825E945B4634"
+				item: { Count: 10, id: "minecraft:glowstone" }
+				type: "item"
+			}]
+			title: "The Gateway Frame"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0EE55804D527A1AC"]
+			description: ["Enter the portal and descend into the &cNether&r. Secure your arrival point immediately so you can always return to the Aether."]
+			icon: "minecraft:netherrack"
+			id: "28C2E4340CC6F0E2"
+			rewards: [{
+				count: 4
+				id: "2F48641A6ED299D0"
+				item: "minecraft:cooked_porkchop"
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "71A8B65B059419C7"
+				type: "dimension"
+			}]
+			title: "Below the Clouds"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["28C2E4340CC6F0E2"]
+			description: ["Chests in &6Nether Fortresses&r and &6Bastions&r can contain Obsidian."]
+			id: "5D589AF9B0B423EF"
+			rewards: [{
+				count: 4
+				id: "117CC138B80E75A0"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			tasks: [{
+				count: 10L
+				id: "7530080B8A22F859"
+				item: { Count: 10, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			title: "Ten Fragments of Night"
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["28C2E4340CC6F0E2"]
+			description: ["Find or craft an Iron Ingot. Resources brought from the Aether and loot found in Nether structures may help you."]
+			id: "2A3F9D6DB477D4E9"
+			rewards: [{
+				count: 4
+				id: "69D22E53D645FDF2"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "743CB78D23468BC4"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "Metal for the Journey"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["28C2E4340CC6F0E2"]
+			description: ["Search for Gravel in the Nether and obtain a piece of Flint. You will need it to ignite your next portal."]
+			id: "1B2A447AEB3B6509"
+			rewards: [{
+				count: 4
+				id: "55BF13ED7E1D46BB"
+				item: "minecraft:flint"
+				type: "item"
+			}]
+			tasks: [{
+				id: "16CE0D5C1F395B72"
+				item: "minecraft:flint"
+				type: "item"
+			}]
+			title: "A Spark"
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"2A3F9D6DB477D4E9"
+				"1B2A447AEB3B6509"
+			]
+			description: ["Combine the Iron Ingot and Flint to craft Flint and Steel."]
+			id: "2F2897CD676E5BD7"
+			rewards: [{
+				count: 2
+				id: "0710E6D96B7EE05D"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "30DF9720EF8B9877"
+				item: {
+					Count: 1
+					id: "minecraft:flint_and_steel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Fire Between Worlds"
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"5D589AF9B0B423EF"
+				"2F2897CD676E5BD7"
+			]
+			description: [
+				"Enter the portal and finally set foot in the &aOverworld&r."
+				"&7Your exile has ended, but the adventure of HxPack has only just begun."
+			]
+			icon: "minecraft:grass_block"
+			id: "16208892193E6884"
+			rewards: [{
+				count: 16
+				id: "13B7E9EEE87EF5E1"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "3176B068CA7F6754"
+				type: "dimension"
+			}]
+			title: "A New World"
+			x: -0.5d
+			y: 5.5d
+		}
+	]
+	title: "The Beginning"
+}

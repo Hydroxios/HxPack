@@ -1,0 +1,99 @@
+
+[items]
+	#Whether AetheriteMod items should be fire resistant. Requires restart.
+	fireResistant = true
+	#Maximum stack size for the AetheriteMod upgrade smithing template. Requires restart.
+	#Range: 1 ~ 64
+	templateMaxStackSize = 64
+
+[template_loot]
+	#Chance for an AetheriteMod upgrade template in Aether bronze dungeon loot.
+	#Range: 0.0 ~ 1.0
+	bronzeDungeonTemplateChance = 0.05
+	#Chance for an AetheriteMod upgrade template in Aether silver dungeon loot.
+	#Range: 0.0 ~ 1.0
+	silverDungeonTemplateChance = 0.15
+
+[tools]
+	#Range: 0 ~ 255
+	miningLevel = 5
+	#Range: > 1
+	durability = 2643
+	#Range: 0.0 ~ 1024.0
+	miningSpeed = 11.0
+	#Range: 0.0 ~ 1024.0
+	attackDamageBonus = 5.0
+	#Range: 0 ~ 255
+	enchantmentValue = 16
+	#Range: -1024.0 ~ 1024.0
+	swordAttackDamageModifier = 3.0
+	#Range: -1024.0 ~ 1024.0
+	swordAttackSpeedModifier = -2.4
+	#Range: -1024.0 ~ 1024.0
+	shovelAttackDamageModifier = 1.5
+	#Range: -1024.0 ~ 1024.0
+	shovelAttackSpeedModifier = -3.0
+	#Range: -1024.0 ~ 1024.0
+	pickaxeAttackDamageModifier = 1.0
+	#Range: -1024.0 ~ 1024.0
+	pickaxeAttackSpeedModifier = -2.8
+	#Range: -1024.0 ~ 1024.0
+	axeAttackDamageModifier = 5.0
+	#Range: -1024.0 ~ 1024.0
+	axeAttackSpeedModifier = -3.0
+	#Range: -1024.0 ~ 1024.0
+	hoeAttackDamageModifier = -4.0
+	#Range: -1024.0 ~ 1024.0
+	hoeAttackSpeedModifier = 0.0
+
+[armor]
+	#Range: > 1
+	durabilityMultiplier = 38
+	#Range: 0 ~ 1024
+	helmetDefense = 4
+	#Range: 0 ~ 1024
+	chestplateDefense = 9
+	#Range: 0 ~ 1024
+	leggingsDefense = 7
+	#Range: 0 ~ 1024
+	bootsDefense = 4
+	#Range: 0 ~ 255
+	enchantmentValue = 16
+	#Range: 0.0 ~ 1024.0
+	toughness = 4.0
+	#Range: 0.0 ~ 1024.0
+	knockbackResistance = 0.2
+
+[blocks]
+	#Requires restart.
+	#Range: 0.0 ~ 3600000.0
+	aetheriteBlockDestroyTime = 50.0
+	#Requires restart.
+	#Range: 0.0 ~ 3600000.0
+	aetheriteBlockExplosionResistance = 1200.0
+	#Requires restart.
+	#Range: 0.0 ~ 3600000.0
+	aetheriteDebrisDestroyTime = 30.0
+	#Requires restart.
+	#Range: 0.0 ~ 3600000.0
+	aetheriteDebrisExplosionResistance = 1200.0
+
+[ore_generation]
+	#Applies to newly generated chunks.
+	#Range: 0 ~ 256
+	veinsPerChunk = 24
+	#Applies to newly generated chunks.
+	#Range: 0 ~ 64
+	veinSize = 3
+	#Applies to newly generated chunks.
+	#Range: 0.0 ~ 1.0
+	discardChanceOnAirExposure = 0.0
+	#Applies to newly generated chunks.
+	#Range: -4096 ~ 4096
+	minHeightAboveBottom = -58
+	#Applies to newly generated chunks.
+	#Range: -4096 ~ 4096
+	maxHeightAboveBottom = 74
+	#Use trapezoid height distribution when true, uniform when false.
+	useTrapezoidHeightDistribution = true
+

@@ -1,0 +1,545 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "blood_magic"
+	group: "3EEE1B3E8179FD11"
+	icon: "bloodmagic:altar"
+	id: "0D39073F5941C6F1"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"10EB528A08FBFDBE"
+				"30F05099B7C8C8C7"
+				"4D81C925EBF1876A"
+			]
+			hide_dependency_lines: true
+			id: "3FF93584EFDC319A"
+			rewards: [{
+				id: "1102A5D9A272A669"
+				item: "hxpack:blood_magic_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "0A3A6DFF1595E144"
+				item: "hxpack:blood_magic_composite"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["30F05099B7C8C8C7"]
+			id: "6065D735BABF5B1E"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "1751766C5F5533B6"
+				item: {
+					Count: 1
+					id: "custommachinery:custom_machine_item"
+					tag: {
+						machine: "custommachinery:hematic_synthesizer"
+					}
+				}
+				type: "item"
+			}]
+			x: 3.75d
+			y: 4.5d
+		}
+		{
+			id: "02292823F3221072"
+			tasks: [{
+				id: "60D00B15C144B8BB"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "bloodmagic:guide"
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"02292823F3221072"
+				"50E391CB0924AE87"
+			]
+			icon_scale: 2.0d
+			id: "174433274602BD36"
+			rewards: [{
+				count: 4
+				id: "69F4C5F2EE182841"
+				item: "naturesaura:tainted_gold"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "7DA0D4B45A7242B5"
+				item: "bloodmagic:altar"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["174433274602BD36"]
+			id: "23F88DEA25C81E84"
+			tasks: [{
+				id: "25204FF81355908C"
+				item: "bloodmagic:weakbloodorb"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["23F88DEA25C81E84"]
+			id: "4A10E02F46AA2A94"
+			rewards: [{
+				id: "3ECA295DBA729694"
+				item: "bloodmagic:blankslate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "60873B0C36C5974A"
+				item: "bloodmagic:blankslate"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C348DF63A79A4FD"]
+			id: "30F05099B7C8C8C7"
+			rewards: [{
+				id: "0B80FE11334D8961"
+				item: "bloodmagic:reinforcedslate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "75D27FD5C842D1C6"
+				item: "bloodmagic:reinforcedslate"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3C2562EB5B86185F"]
+			id: "4D81C925EBF1876A"
+			rewards: [{
+				id: "16DC838C16B91E58"
+				item: "bloodmagic:infusedslate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2AFA2ECEDD7AFBD3"
+				item: "bloodmagic:infusedslate"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2741DB937B0D1D62"]
+			id: "1B71BDD6D001B097"
+			rewards: [{
+				id: "72690EC97143FE84"
+				item: "bloodmagic:demonslate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3CEC9369277EE5C0"
+				item: "bloodmagic:demonslate"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["01741DB303178D14"]
+			id: "10EB528A08FBFDBE"
+			rewards: [{
+				id: "2C7EBF1D2BE250A7"
+				item: "bloodmagic:etherealslate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "615260B2BB6104D8"
+				item: "bloodmagic:etherealslate"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"23F88DEA25C81E84"
+				"565F01ACBE5BA525"
+			]
+			id: "0C348DF63A79A4FD"
+			tasks: [{
+				id: "7EEF5EC31BE29EE0"
+				item: "bloodmagic:apprenticebloodorb"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0C348DF63A79A4FD"]
+			id: "3C2562EB5B86185F"
+			tasks: [{
+				id: "4A8E3E6D84B40020"
+				item: "bloodmagic:magicianbloodorb"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C2562EB5B86185F"]
+			id: "2741DB937B0D1D62"
+			tasks: [{
+				id: "17BF4114E03A25CD"
+				item: "bloodmagic:masterbloodorb"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2741DB937B0D1D62"]
+			id: "01741DB303178D14"
+			tasks: [{
+				id: "22CA09B49A513C1F"
+				item: "bloodmagic:archmagebloodorb"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4A10E02F46AA2A94"]
+			id: "565F01ACBE5BA525"
+			rewards: [{
+				count: 4
+				id: "724BA63E55A8E6B9"
+				item: "bloodmagic:blankrune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "58F868B5EEDE77A5"
+				item: "bloodmagic:blankrune"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["565F01ACBE5BA525"]
+			id: "6A9E455F2ABB7827"
+			rewards: [{
+				id: "71B7B66098E0330C"
+				item: "bloodmagic:speedrune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "650CD8DAF93E0E21"
+				item: "bloodmagic:speedrune"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["30F05099B7C8C8C7"]
+			id: "62ABF5A1D255B34A"
+			rewards: [{
+				id: "70F570A1D33D2654"
+				item: "bloodmagic:sacrificerune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "505C17D31027CE98"
+				item: "bloodmagic:sacrificerune"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["30F05099B7C8C8C7"]
+			id: "1AA57842B03C0C34"
+			rewards: [{
+				id: "1CCD6D76008A8731"
+				item: "bloodmagic:selfsacrificerune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "33D8D5F6B93470BE"
+				item: "bloodmagic:selfsacrificerune"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4D81C925EBF1876A"]
+			id: "62C940B948365479"
+			rewards: [{
+				id: "6917F930131B0A71"
+				item: "bloodmagic:dislocationrune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "644BF051F9B0EFCA"
+				item: "bloodmagic:dislocationrune"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4D81C925EBF1876A"]
+			id: "12EEB4E6027BFA4D"
+			rewards: [{
+				id: "5CB279ED2366F57B"
+				item: "bloodmagic:altarcapacityrune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5BAE98AC57618392"
+				item: "bloodmagic:altarcapacityrune"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1B71BDD6D001B097"]
+			id: "582EDEA788DE7584"
+			rewards: [{
+				id: "7AC2566AF2CC1B2D"
+				item: "bloodmagic:bettercapacityrune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "312F6447392A80BF"
+				item: "bloodmagic:bettercapacityrune"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1B71BDD6D001B097"]
+			id: "357206A288DABD9D"
+			rewards: [{
+				id: "6230E2821726184D"
+				item: "bloodmagic:accelerationrune"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2BF69C6243F54BCE"
+				item: "bloodmagic:accelerationrune"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"3C2562EB5B86185F"
+				"736A0993B9BE2BA6"
+				"2B5628497EC25938"
+				"7B4A1A9855988E7D"
+				"569A0DC5D649D4B8"
+			]
+			hide_dependency_lines: true
+			icon_scale: 2.0d
+			id: "33086B3A564F7E39"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "1BE26BE73AC1464A"
+				item: {
+					Count: 1
+					id: "bloodmagic:ritualdiviner"
+					tag: {
+						activated: 0b
+						current_ritual: "simple_dungeon"
+						direction: 3
+						xCoord: -1475
+						yCoord: 36
+						zCoord: -602
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C2562EB5B86185F"]
+			hide_dependency_lines: true
+			id: "2B5628497EC25938"
+			rewards: [{
+				id: "0A3D55798F64C1EC"
+				item: {
+					Count: 1
+					id: "bloodmagic:airscribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F2940BC070C81FE"
+				item: {
+					Count: 1
+					id: "bloodmagic:airscribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3C2562EB5B86185F"]
+			hide_dependency_lines: true
+			id: "7B4A1A9855988E7D"
+			rewards: [{
+				id: "6CD492EEE94A20FB"
+				item: {
+					Count: 1
+					id: "bloodmagic:firescribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E749980D43BDF1D"
+				item: {
+					Count: 1
+					id: "bloodmagic:firescribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C2562EB5B86185F"]
+			hide_dependency_lines: true
+			id: "736A0993B9BE2BA6"
+			rewards: [{
+				id: "36BB7C366C41800E"
+				item: {
+					Count: 1
+					id: "bloodmagic:waterscribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "78A6C779B7B4913D"
+				item: {
+					Count: 1
+					id: "bloodmagic:waterscribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C2562EB5B86185F"]
+			hide_dependency_lines: true
+			id: "569A0DC5D649D4B8"
+			rewards: [{
+				id: "2199FDBB1F1B685A"
+				item: {
+					Count: 1
+					id: "bloodmagic:earthscribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B45ED095178F01C"
+				item: {
+					Count: 1
+					id: "bloodmagic:earthscribetool"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["30F05099B7C8C8C7"]
+			hide_dependency_lines: true
+			id: "00E7F990310B7EE7"
+			rewards: [{
+				count: 8
+				id: "2210FA9C536640E4"
+				item: "bloodmagic:ritualstone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0337999CF488431D"
+				item: "bloodmagic:ritualstone"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"00E7F990310B7EE7"
+				"3C2562EB5B86185F"
+			]
+			id: "0FE76CAFDCD9E4E6"
+			rewards: [{
+				id: "676588E199782495"
+				item: "bloodmagic:masterritualstone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "51EBBADB241A3295"
+				item: "bloodmagic:masterritualstone"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+	]
+	title: "Blood Magic"
+}

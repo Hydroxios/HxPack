@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "side": "hxpack:block/convergence_nexus_side",
+    "front": "hxpack:block/convergence_nexus_front",
+    "top": "hxpack:block/convergence_nexus_top",
+    "bottom": "hxpack:block/convergence_nexus_top",
+    "particle": "hxpack:block/convergence_nexus_side"
+  }
+}

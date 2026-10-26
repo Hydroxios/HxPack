@@ -1,0 +1,1017 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "convergence"
+	group: "30C583B8C092A38B"
+	icon: {
+		Count: 1
+		id: "custommachinery:custom_machine_item"
+		tag: {
+			machine: "custommachinery:composite_replicator"
+		}
+	}
+	id: "724A9FED28350501"
+	order_index: 3
+	quest_links: [
+		{
+			id: "54F20D7FBA01D70F"
+			linked_quest: "3B51278B220A74F4"
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			id: "5CD6B95A84169A0F"
+			linked_quest: "78F738C08867B30C"
+			x: -7.0d
+			y: -1.5d
+		}
+		{
+			id: "73A69F6A9E0CE524"
+			linked_quest: "2ED8D9F43A351BCE"
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			id: "2482F3FEDEFE6EA0"
+			linked_quest: "1AF70E21A4B6F191"
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			id: "657EDC4B296136E0"
+			linked_quest: "1812D3AF9E95F603"
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			id: "5C05B340A72F8255"
+			linked_quest: "3FF93584EFDC319A"
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			id: "3E7511D10322AC6F"
+			linked_quest: "3D7A9F6D3E3333C0"
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			id: "6E5431F6894484FA"
+			linked_quest: "3EB2C7C9B7665ED9"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			id: "6B9613C6BAE61AE8"
+			linked_quest: "4ABEF6AB522A1A22"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			id: "22DFEF049E8CE225"
+			linked_quest: "08C48E788FAD7B7E"
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			id: "4B6946D7EA4939BD"
+			linked_quest: "3EA2D1D820A8112B"
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			id: "3AE5154C06B17CF1"
+			linked_quest: "36975634CB99DD57"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			id: "5D8D6D7D5582C483"
+			linked_quest: "47751EA28913026F"
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			id: "558D7E4E0884569F"
+			linked_quest: "3FAD32DDA361E7CF"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			id: "0E4613FDB4824229"
+			linked_quest: "05598DFEA54ACD99"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			id: "4804C6DC441DE6F9"
+			linked_quest: "6703149A886557DB"
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			id: "0878D0BACFCB8118"
+			linked_quest: "7E621F7D7B63873C"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			id: "4E6179C319470A09"
+			linked_quest: "4FA2B69D0CDE2F19"
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			id: "027FC8FCCE30DD24"
+			linked_quest: "15F9957A506F76A9"
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			id: "6703CC22B2C7A27E"
+			linked_quest: "177A0A9C36201DC2"
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			id: "17A91010C6F55B5C"
+			linked_quest: "45E9677DC469D131"
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			id: "60A66B6ED06E67F7"
+			linked_quest: "613FB4E66F6EA117"
+			shape: "none"
+			x: 0.0d
+			y: 8.0d
+		}
+	]
+	quests: [
+		{
+			description: ["Build the controller and complete its multiblock. The seven linked composite quests stay in their original chapters. See JEI for the structure and operating requirements."]
+			icon: {
+				Count: 1
+				id: "custommachinery:custom_machine_item"
+				tag: {
+					machine: "custommachinery:arcanic_confluence"
+				}
+			}
+			id: "1BF117A4BB17A56B"
+			shape: "none"
+			size: 3.0d
+			tasks: [
+				{
+					id: "7CCA81E82A54AA0B"
+					item: {
+						Count: 1
+						id: "custommachinery:custom_machine_item"
+						tag: {
+							machine: "custommachinery:arcanic_confluence"
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 63L
+					id: "7F5E3BF2F6F8073A"
+					item: "bloodmagic:largebloodstonebrick"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 96L
+					id: "50EDDBD94D917643"
+					item: "forbidden_arcanus:arcane_polished_darkstone"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 54L
+					id: "2A67CB8BE43AF472"
+					item: "naturesaura:infused_stone"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 23L
+					id: "0CE2E2EEBE69CCF3"
+					item: "psi:lit_black_psimetal_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 6L
+					id: "6C07E517866AADA1"
+					item: "mysticalagradditions:insanium_gemstone_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "2978569D23BB67C8"
+					item: "minecraft:sea_lantern"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "31440E1DDBFF825A"
+					item: "minecraft:purple_stained_glass"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 28L
+					id: "16EA7B3960326A90"
+					item: "ars_nouveau:blue_archwood_log"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "2CA46DF55DC7558F"
+					item: "botania:gaia_pylon"
+					type: "item"
+				}
+			]
+			title: "Magic / Arcanic Confluence"
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1BF117A4BB17A56B"
+				"3B51278B220A74F4"
+				"78F738C08867B30C"
+				"2ED8D9F43A351BCE"
+				"1AF70E21A4B6F191"
+				"1812D3AF9E95F603"
+				"3FF93584EFDC319A"
+				"3D7A9F6D3E3333C0"
+			]
+			description: ["Bring together the seven magic composites in the completed multiblock to produce this endgame component."]
+			hide_dependency_lines: true
+			id: "3C34BAE003468435"
+			shape: "heart"
+			size: 2.0d
+			tasks: [{
+				id: "2CA1D5A45719BE24"
+				item: "hxpack:arcane_heart"
+				type: "item"
+			}]
+			title: "Arcane Heart"
+			x: -7.0d
+			y: 5.5d
+		}
+		{
+			description: ["Build the controller and complete its multiblock. The seven linked composite quests stay in their original chapters. See JEI for the structure and operating requirements."]
+			icon: {
+				Count: 1
+				id: "custommachinery:custom_machine_item"
+				tag: {
+					machine: "custommachinery:multiversal_assembly_matrix"
+				}
+			}
+			id: "609ECE6EFFBE1423"
+			shape: "none"
+			size: 3.0d
+			tasks: [
+				{
+					id: "0E6873359F75107A"
+					item: {
+						Count: 1
+						id: "custommachinery:custom_machine_item"
+						tag: {
+							machine: "custommachinery:multiversal_assembly_matrix"
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 93L
+					id: "26AFB64F3451DB28"
+					item: "enderio:dark_steel_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 69L
+					id: "52A0BDACD948B318"
+					item: "minecraft:polished_deepslate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 41L
+					id: "121E4DE484ECD781"
+					item: "create:brass_casing"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 95L
+					id: "4ADF3679FEE6EEF9"
+					item: "mekanism:steel_casing"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 22L
+					id: "1ACA6B4484C2DCB2"
+					item: "minecraft:sea_lantern"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 18L
+					id: "072799EA1937B4B5"
+					item: "thermal:machine_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4109212C4DC98C16"
+					item: "ae2:controller"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 45L
+					id: "10191B2EC225A192"
+					item: "minecraft:cyan_stained_glass"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "3C53C90CDAD90DDB"
+					item: "industrialforegoing:black_hole_controller"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "520B67049F6645ED"
+					item: "refinedstorage:controller"
+					type: "item"
+				}
+			]
+			title: "Technology / Multiversal Assembly Matrix"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"609ECE6EFFBE1423"
+				"3EB2C7C9B7665ED9"
+				"4ABEF6AB522A1A22"
+				"08C48E788FAD7B7E"
+				"3EA2D1D820A8112B"
+				"36975634CB99DD57"
+				"47751EA28913026F"
+				"3FAD32DDA361E7CF"
+			]
+			description: ["Bring together the seven technology composites in the completed multiblock to produce this endgame component."]
+			hide_dependency_lines: true
+			id: "4E5B745476CD1BB8"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "48FF7ACB2991B23C"
+				item: "hxpack:multiversal_machine_frame"
+				type: "item"
+			}]
+			title: "Multiversal Machine Frame"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			description: ["Build the controller and complete its multiblock. The seven linked composite quests stay in their original chapters. See JEI for the structure and operating requirements."]
+			icon: {
+				Count: 1
+				id: "custommachinery:custom_machine_item"
+				tag: {
+					machine: "custommachinery:universarium"
+				}
+			}
+			id: "6D13B94F2455F75F"
+			shape: "none"
+			size: 3.0d
+			tasks: [
+				{
+					id: "2B0558DC24F636BD"
+					item: {
+						Count: 1
+						id: "custommachinery:custom_machine_item"
+						tag: {
+							machine: "custommachinery:universarium"
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 76L
+					id: "78255A5055563934"
+					item: "minecraft:chiseled_quartz_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 128L
+					id: "56C545BA53B469E7"
+					item: "minecraft:polished_blackstone_bricks"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 66L
+					id: "5164763FF1AFF2D3"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 47L
+					id: "67DCFEC8F2933686"
+					item: "minecraft:crying_obsidian"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "57A9D33B3CA82516"
+					item: "aether:enchanted_gravitite"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "695E8D4AD0795B6A"
+					item: "the_bumblezone:royal_jelly_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "58F6DFACF7A43112"
+					item: "twilightforest:carminite_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "615A6BD4838DC110"
+					item: "iceandfire:dragonsteel_ice_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "52AC9AFA19A7B327"
+					item: "cataclysm:void_infused_end_stone_bricks"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "701CF739F416A093"
+					item: "deeperdarker:chiseled_sculk_stone"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "323BB87ABB7403A2"
+					item: "divinerpg:eden_block"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4406532FEDBB66FE"
+					item: "minecraft:sea_lantern"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 6L
+					id: "40C9F08A07E5917B"
+					item: "minecraft:purple_stained_glass"
+					type: "item"
+				}
+			]
+			title: "Exploration / Universarium"
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6D13B94F2455F75F"
+				"05598DFEA54ACD99"
+				"6703149A886557DB"
+				"7E621F7D7B63873C"
+				"4FA2B69D0CDE2F19"
+				"15F9957A506F76A9"
+				"177A0A9C36201DC2"
+				"45E9677DC469D131"
+			]
+			description: ["Bring together the seven exploration composites in the completed multiblock to produce this endgame component."]
+			hide_dependency_lines: true
+			id: "1F9D56A6997982D6"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "111EBCBFB338715E"
+				item: "hxpack:omniversal_compass"
+				type: "item"
+			}]
+			title: "Omniversal Compass"
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"3B703192E3C3B8B2"
+				"43E85C18A3B14631"
+			]
+			id: "429D30F4999E4393"
+			tasks: [{
+				id: "20E495B915F9FCAA"
+				item: "hxpack:blank_composite_matrix"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			id: "3332F8316807AE79"
+			tasks: [{
+				id: "737B589221BD8D0C"
+				item: {
+					Count: 1
+					id: "custommachinery:custom_machine_item"
+					tag: {
+						machine: "custommachinery:composite_replicator"
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			description: ["Mechanical Crafting (Create): brass sheets, a precision mechanism, manasteel and a mana pearl (Botania)."]
+			id: "75179DEF349A1A2C"
+			rewards: [{
+				id: "023C1FDEBD87FF7E"
+				item: "hxpack:mana_geared_rotor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B246FFFA8E6D041"
+				item: "hxpack:mana_geared_rotor"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			description: ["Imbuement Chamber (Ars Nouveau): a Logic Processor with an Engineering Processor (AE2), Manipulation Essence and Source Gems on the pedestals."]
+			id: "7A07DBCBA14A1A56"
+			rewards: [{
+				id: "5E897352CDBDC050"
+				item: "hxpack:glyph_etched_processor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "52C3F02F9326E8AB"
+				item: "hxpack:glyph_etched_processor"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			description: ["Blood Altar, tier 3 (Blood Magic): a Pink Slime Ingot (Industrial Foregoing), 10,000 LP."]
+			id: "5957CE4308F688FB"
+			rewards: [{
+				id: "12EFD86880D9A67C"
+				item: "hxpack:sanguine_latex_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "53514CE0E890809F"
+				item: "hxpack:sanguine_latex_core"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			description: ["Combiner (Mekanism): a Reinforced Alloy with 4 Imperium Essence (Mystical Agriculture)."]
+			id: "2AB23AAE30A46108"
+			rewards: [{
+				id: "61E2F5B1A1BB16B8"
+				item: "hxpack:essence_enriched_alloy"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4CEF5AA04D7DA244"
+				item: "hxpack:essence_enriched_alloy"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			description: ["Natural Altar (Nature's Aura): an Electrum Gear (Thermal), 30,000 aura."]
+			id: "7B9DCAC780D85AD8"
+			rewards: [{
+				id: "3384D11E85FD6659"
+				item: "hxpack:aura_tempered_gear"
+				type: "item"
+			}]
+			tasks: [{
+				id: "21B3A8855A35949F"
+				item: "hxpack:aura_tempered_gear"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 7.0d
+		}
+		{
+			description: ["Crafting table: psimetal and psigems (Psi) around Refined Storage processors."]
+			id: "42FB726B14F823BF"
+			rewards: [{
+				id: "4755B2056DC522B1"
+				item: "hxpack:psionic_storage_matrix"
+				type: "item"
+			}]
+			tasks: [{
+				id: "427D43DB5095D845"
+				item: "hxpack:psionic_storage_matrix"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			description: ["Alloy Smelter (Ender IO): soularium, arcane crystal dust and a soul (Forbidden Arcanus)."]
+			id: "62F19296DC181AD2"
+			rewards: [{
+				id: "1CCAE1953A632493"
+				item: "hxpack:arcane_soul_conduit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "573508C68556D1C2"
+				item: "hxpack:arcane_soul_conduit"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"7A07DBCBA14A1A56"
+				"5957CE4308F688FB"
+				"2AB23AAE30A46108"
+				"42FB726B14F823BF"
+				"7B9DCAC780D85AD8"
+				"62F19296DC181AD2"
+				"75179DEF349A1A2C"
+			]
+			description: ["Advanced Table (Extended Crafting): the seven Magic-Tech catalysts and 4 Crystal Matrix Ingots are consumed. The fourteen magic and tech composites are returned after the craft."]
+			id: "0953DC883FEC2AA0"
+			rewards: [{
+				id: "7A867A072DE66F3A"
+				item: "hxpack:convergence_core_magic_tech"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "7E50F1FBF83B69C3"
+				item: "hxpack:convergence_core_magic_tech"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 9.5d
+		}
+		{
+			description: ["Sequenced Assembly (Create): a brass sheet, deploy enchanted gravitite and zanite (Aether), then press. Three loops."]
+			id: "19634930651E55C1"
+			rewards: [{
+				id: "687B23F8112BE664"
+				item: "hxpack:skyforged_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6097A077DFDAB0EE"
+				item: "hxpack:skyforged_plate"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			description: ["Combiner (Mekanism): 2 Infused Alloys with 4 dragonbones (Ice and Fire)."]
+			id: "66B97699F6A28D77"
+			rewards: [{
+				id: "6A694C3ACB580E92"
+				item: "hxpack:dragonbone_reactor_plating"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3166DE2D38247C4B"
+				item: "hxpack:dragonbone_reactor_plating"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			description: ["Inscriber (AE2): a Calculation Processor between a soul crystal and a sculk bone (Deeper and Darker)."]
+			id: "0E3B41352D8D1F61"
+			rewards: [{
+				id: "6E5842D048AB55FE"
+				item: "hxpack:sculk_entangled_processor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2EE255B423407051"
+				item: "hxpack:sculk_entangled_processor"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			description: ["Induction Smelter (Thermal): an Invar Gear, a Witherite Ingot (Cataclysm) and blaze powder."]
+			id: "22D400F83A3D9A11"
+			rewards: [{
+				id: "323A53A722CB6EB7"
+				item: "hxpack:cataclysmic_thermal_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "742999835C07FAC2"
+				item: "hxpack:cataclysmic_thermal_core"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			description: ["Dissolution Chamber (Industrial Foregoing): royal jelly, honey crystal shards, a pollen puff and bee bread (Bumblezone) with plastic, in latex."]
+			id: "0426F3DA0FDB886D"
+			rewards: [{
+				id: "1172F4BFC7804FF7"
+				item: "hxpack:hive_bred_culture"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B8915F9889EE93A"
+				item: "hxpack:hive_bred_culture"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 7.0d
+		}
+		{
+			description: ["Crafting table: carminite and knightmetal (Twilight Forest) around Refined Storage processors."]
+			id: "6E38C06695E4425B"
+			rewards: [{
+				id: "717F381A2A335B81"
+				item: "hxpack:carminite_storage_lattice"
+				type: "item"
+			}]
+			tasks: [{
+				id: "286E7170E4A9DDEB"
+				item: "hxpack:carminite_storage_lattice"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			description: ["Slice'N'Splice (Ender IO): a Double-Layer Capacitor with arlemite, rupee, realmite and an Eden gem (DivineRPG)."]
+			id: "6C0004D5A318CC64"
+			rewards: [{
+				id: "04056D2440AAF220"
+				item: "hxpack:divine_capacitor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "64036A1A82565758"
+				item: "hxpack:divine_capacitor"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"6E38C06695E4425B"
+				"22D400F83A3D9A11"
+				"0E3B41352D8D1F61"
+				"66B97699F6A28D77"
+				"6C0004D5A318CC64"
+				"0426F3DA0FDB886D"
+				"19634930651E55C1"
+			]
+			description: ["Advanced Table (Extended Crafting): the seven Tech-Exploration catalysts and 4 Crystal Matrix Ingots are consumed. The fourteen tech and exploration composites are returned after the craft."]
+			id: "343567C08901D0B0"
+			rewards: [{
+				id: "50648D7C5F775C74"
+				item: "hxpack:convergence_core_tech_exploration"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "2D5090FC7F78E03C"
+				item: "hxpack:convergence_core_tech_exploration"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.5d
+		}
+		{
+			description: ["Runic Altar (Botania): air and mana runes with enchanted gravitite, zanite, golden amber and ambrosium (Aether)."]
+			id: "726F6EE9EEE116BA"
+			rewards: [{
+				id: "387525CF51C84CC8"
+				item: "hxpack:skyborne_petal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E024F1EDF7EC533"
+				item: "hxpack:skyborne_petal"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 15.0d
+		}
+		{
+			description: ["Enchanting Apparatus (Ars Nouveau): a Naga Scale with liveroot and torchberries (Twilight Forest), essences and Source Gems."]
+			id: "3C57595B6691AFB9"
+			rewards: [{
+				id: "3D903F4B04891717"
+				item: "hxpack:twilit_spellbound_shard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1F81BA70F99265E6"
+				item: "hxpack:twilit_spellbound_shard"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 15.0d
+		}
+		{
+			description: ["Blood Altar, tier 4 (Blood Magic): an Ignitium Ingot (Cataclysm), 25,000 LP."]
+			id: "4359E3351F4FA456"
+			rewards: [{
+				id: "1B38EB0259610E02"
+				item: "hxpack:ignis_blood_sigil"
+				type: "item"
+			}]
+			tasks: [{
+				id: "122B9BC8E29A2FE3"
+				item: "hxpack:ignis_blood_sigil"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 15.0d
+		}
+		{
+			description: ["Infusion Altar (Mystical Agriculture): a Royal Jelly Bottle with prudentium essence, honey crystal shards, a pollen puff and bee bread (Bumblezone)."]
+			id: "42274853DC64C0AE"
+			rewards: [{
+				id: "35578871B95CB877"
+				item: "hxpack:royal_essence_comb"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B0D9411C6A24A4E"
+				item: "hxpack:royal_essence_comb"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			description: ["Ritual of the Forest (Nature's Aura): an oak sapling with arcanium and Eden gems (DivineRPG) and a gold leaf."]
+			id: "503D6E68762D581E"
+			rewards: [{
+				id: "4A35F3FDE07CAE8E"
+				item: "hxpack:arcanium_aura_vessel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B3AD4B65E8B66E2"
+				item: "hxpack:arcanium_aura_vessel"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 15.0d
+		}
+		{
+			description: ["Infusion trick (Psi) on a Resonarium Plate (Deeper and Darker), psimetal CAD or better. Also in the Psionic Synthesizer."]
+			id: "28A5A68BE5B46292"
+			rewards: [{
+				id: "2D53298192B62FFC"
+				item: "hxpack:echo_resonant_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "45023EA78EE4879F"
+				item: "hxpack:echo_resonant_plate"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			description: ["Hephaestus Forge, tier 2 (Forbidden Arcanus): dragonbone, dragon scales and dragon blood (Ice and Fire) with arcane crystals. Also in the Hephaestus Simulator."]
+			id: "596ABD3636DAAEF3"
+			rewards: [{
+				id: "606987B0FB33DF7F"
+				item: "hxpack:draconic_arcane_scale"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4A13B7D678817B80"
+				item: "hxpack:draconic_arcane_scale"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"726F6EE9EEE116BA"
+				"3C57595B6691AFB9"
+				"503D6E68762D581E"
+				"596ABD3636DAAEF3"
+				"4359E3351F4FA456"
+				"28A5A68BE5B46292"
+				"42274853DC64C0AE"
+			]
+			description: ["Advanced Table (Extended Crafting): the seven Magic-Exploration catalysts and 4 Crystal Matrix Ingots are consumed. The fourteen magic and exploration composites are returned after the craft."]
+			id: "6D72D0A586A08416"
+			rewards: [{
+				id: "7BDF88A64EC9AF94"
+				item: "hxpack:convergence_core_magic_exploration"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "7D48E4A4A27671A2"
+				item: "hxpack:convergence_core_magic_exploration"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"343567C08901D0B0"
+				"6D72D0A586A08416"
+				"613FB4E66F6EA117"
+				"0953DC883FEC2AA0"
+			]
+			description: ["Place the three Convergence Cores in their slots: they are never consumed. With Liquid Antimatter and power, the Nexus makes an Infinity Catalyst from an Eternal Singularity, 4 neutron and 4 crystal matrix ingots, or an Infinity Ingot from 2 Infinity Catalysts, 8 neutron and 8 crystal matrix ingots and an Ultimate Ingot."]
+			icon: {
+				Count: 1
+				id: "custommachinery:custom_machine_item"
+				tag: {
+					machine: "custommachinery:convergence_nexus"
+				}
+			}
+			id: "59D1F1FFE9A14A55"
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				id: "7B14A2D46B42B0B8"
+				item: {
+					Count: 1
+					id: "custommachinery:custom_machine_item"
+					tag: {
+						machine: "custommachinery:convergence_nexus"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "Convergence Nexus"
+			x: 0.0d
+			y: 11.5d
+		}
+	]
+	title: "Convergence"
+}

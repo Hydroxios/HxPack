@@ -1,0 +1,174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "divine_rpg"
+	group: "4BF202E0A1FD8E78"
+	icon: "divinerpg:twilight_clock"
+	id: "15D2219E4E6081ED"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Collect Realmite and begin DivineRPG's Overworld equipment ladder."]
+			id: "57F8FE2BBADC2555"
+			tasks: [{
+				id: "68D4D87D20473F0F"
+				item: "divinerpg:realmite_ingot"
+				type: "item"
+			}]
+			title: "Realmite Foundations"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Craft the Snow Globe used to open the first dimensional route."]
+			id: "53A146BD75421BD8"
+			tasks: [{
+				id: "4049A3FDF25116E8"
+				item: "divinerpg:snow_globe"
+				type: "item"
+			}]
+			title: "The Snow Globe"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Enter Iceika and complete its early trading and dungeon preparation."]
+			id: "6A157F70CAF062A2"
+			tasks: [{
+				dimension: "divinerpg:iceika"
+				id: "50FA7A60202D9A12"
+				type: "dimension"
+			}]
+			title: "Iceika"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Craft the Twilight Clock that begins the connected Twilight dimension sequence."]
+			id: "52EB6B9DAF0EA2E6"
+			tasks: [{
+				id: "6E32A1880B0AAD08"
+				item: "divinerpg:twilight_clock"
+				type: "item"
+			}]
+			title: "Twilight Clock"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Enter Eden and secure its native fragments and equipment before continuing."]
+			id: "6C0CD32673A799E4"
+			tasks: [{
+				dimension: "divinerpg:eden"
+				id: "78EA78D37FA98626"
+				type: "dimension"
+			}]
+			title: "Eden"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Advance into Wildwood and complete its native material tier."]
+			id: "766EFBBD8B9209AA"
+			tasks: [{
+				dimension: "divinerpg:wildwood"
+				id: "1664DB1597077D48"
+				type: "dimension"
+			}]
+			title: "Wildwood"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Advance into Apalachia and complete its native material tier."]
+			id: "6AC85C487BC2BF40"
+			tasks: [{
+				dimension: "divinerpg:apalachia"
+				id: "1A6C521D9DA6620B"
+				type: "dimension"
+			}]
+			title: "Apalachia"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Advance into Skythern and complete its native material tier."]
+			id: "60FF56102A66B068"
+			tasks: [{
+				dimension: "divinerpg:skythern"
+				id: "291F690679B1F28B"
+				type: "dimension"
+			}]
+			title: "Skythern"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Reach Mortum and overcome the final Twilight-dimension material tier."]
+			id: "1C4F1B087CA43734"
+			tasks: [{
+				dimension: "divinerpg:mortum"
+				id: "7C1EEDA81B2E3144"
+				type: "dimension"
+			}]
+			title: "Mortum"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Unlock Arcana, learn its resource system and clear its dungeon progression."]
+			id: "53DC7BA475F7C895"
+			tasks: [{
+				dimension: "divinerpg:arcana"
+				id: "2319B1B452B1CD38"
+				type: "dimension"
+			}]
+			title: "Arcana"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Enter Vethea and follow its local equipment and structure ladder through the end."]
+			id: "51FC6FF51DFE1567"
+			tasks: [{
+				dimension: "divinerpg:vethea"
+				id: "13217EBB78608B55"
+				type: "dimension"
+			}]
+			title: "Vethea"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Obtain the Divine Sapling as proof of complete dimensional progression."]
+			id: "6F94FF9995A34193"
+			tasks: [{
+				id: "5D1EA1FC8CA44816"
+				item: "divinerpg:divine_sapling"
+				type: "item"
+			}]
+			title: "Divine Reward"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "4FA2B69D0CDE2F19"
+			rewards: [{
+				id: "7523DCB48A0237DE"
+				item: "hxpack:divine_rpg_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "08C4248F66476D80"
+				item: "hxpack:divine_rpg_composite"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+	]
+	title: "Divine RPG"
+}

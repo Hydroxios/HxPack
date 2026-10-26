@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "deep_and_darker"
+	group: "4BF202E0A1FD8E78"
+	icon: "deeperdarker:heart_of_the_deep"
+	id: "4EF6EE73A960B894"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Explore an Ancient City and obtain the Heart of the Deep needed for portal progression."]
+			id: "6315D26E1824BE36"
+			tasks: [{
+				id: "5C2D1DD24E5A8826"
+				item: "deeperdarker:heart_of_the_deep"
+				type: "item"
+			}]
+			title: "Heart of the Deep"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Activate the Ancient City portal and enter the Otherside."]
+			id: "1469CB8D6AC117F3"
+			tasks: [{
+				dimension: "deeperdarker:otherside"
+				id: "48426620239035B3"
+				type: "dimension"
+			}]
+			title: "The Otherside"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Establish a foothold and collect the dimension's foundational stone material."]
+			id: "57DB1713DA5042E0"
+			tasks: [{
+				id: "09E35C1DD47EF0C2"
+				item: "deeperdarker:gloomslate"
+				type: "item"
+			}]
+			title: "Gloomslate"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Find and process Resonarium, the Otherside's primary equipment material."]
+			id: "4AA7C2D1592230B6"
+			tasks: [{
+				id: "67A8323FA8301BA8"
+				item: "deeperdarker:resonarium"
+				type: "item"
+			}]
+			title: "Resonarium"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Craft a piece of Resonarium armor before tackling the dimension's most dangerous structures."]
+			id: "17082C8E1225A3E3"
+			tasks: [{
+				id: "74B54EBE1BDE0AE4"
+				item: {
+					Count: 1
+					id: "deeperdarker:resonarium_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Resonarium Equipment"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Craft a Sculk Transmitter and use vibration mechanics as a functional redstone system."]
+			id: "1F4CB3ACE582F0A6"
+			tasks: [{
+				id: "671FFE77F0B0EBEE"
+				item: "deeperdarker:sculk_transmitter"
+				type: "item"
+			}]
+			title: "Sculk Technology"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Recover a Warden Carapace from the dimension's late exploration content."]
+			id: "64C09A9DB8D3280B"
+			tasks: [{
+				id: "2B3A83AE894CCDFB"
+				item: "deeperdarker:warden_carapace"
+				type: "item"
+			}]
+			title: "Otherside Mastery"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			id: "15F9957A506F76A9"
+			rewards: [{
+				id: "154E3F4BD39C72F6"
+				item: "hxpack:deep_and_darker_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "3FD29537629B1C8F"
+				item: "hxpack:deep_and_darker_composite"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+	]
+	title: "Deep and Darker"
+}

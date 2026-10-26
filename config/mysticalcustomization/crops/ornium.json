@@ -1,0 +1,20 @@
+{
+  "name": "Ornium",
+  "type": "mysticalagriculture:resource",
+  "tier": "mystical_extended_tier:7",
+  "ingredient": {
+    "item": "mystical_extended_tier:ornium_essence"
+  },
+  "essence": "mystical_extended_tier:ornium_essence",
+  "color": "C762FF",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_ingot",
+    "essence": "mysticalagriculture:item/essence_ingot",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  },
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": false
+  }
+}

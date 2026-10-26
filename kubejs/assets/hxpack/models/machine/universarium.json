@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "minecraft:block/crying_obsidian",
+    "front": "hxpack:block/universarium_front",
+    "top": "minecraft:block/crying_obsidian",
+    "particle": "minecraft:block/crying_obsidian"
+  }
+}

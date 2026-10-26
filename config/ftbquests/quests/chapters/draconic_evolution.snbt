@@ -1,0 +1,189 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "draconic_evolution"
+	group: "30C583B8C092A38B"
+	icon: "draconicevolution:dragon_heart"
+	id: "18D5972EFD71E9CE"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Mine and process Draconium, the foundation of every Draconic Evolution tier."]
+			id: "23CEB487FD0FA9D2"
+			tasks: [{
+				id: "46313C7B2FA4C568"
+				item: "draconicevolution:draconium_ingot"
+				type: "item"
+			}]
+			title: "Draconium"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Build the Fusion Crafting Core and Basic Crafting Injectors, then complete the first fusion recipe."]
+			id: "4DA5F95D1DABC25D"
+			tasks: [{
+				id: "5006A5D59F48D9EE"
+				item: "draconicevolution:basic_crafting_injector"
+				type: "item"
+			}]
+			title: "Fusion Crafting"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Defeat the Ender Dragon and recover the heart required for Wyvern progression."]
+			id: "4E2BCD56F024C809"
+			tasks: [{
+				id: "4D937EED2278F575"
+				item: "draconicevolution:dragon_heart"
+				type: "item"
+			}]
+			title: "Dragon Heart"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Craft a Wyvern Core and unlock the first major equipment and machine upgrades."]
+			id: "719A70CEED7DAE89"
+			tasks: [{
+				id: "462A536A4FA1C638"
+				item: "draconicevolution:wyvern_core"
+				type: "item"
+			}]
+			title: "Wyvern Core"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Upgrade the fusion setup to Wyvern Crafting Injectors."]
+			id: "499CABCAB5115ADB"
+			tasks: [{
+				id: "4AB42BE6BDB9AC20"
+				item: "draconicevolution:wyvern_crafting_injector"
+				type: "item"
+			}]
+			title: "Wyvern Injectors"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Construct a valid Energy Core with stabilizers and energy pylons."]
+			id: "6146419A37305784"
+			tasks: [
+				{
+					id: "0C2EEDB20E6DEFAE"
+					item: "draconicevolution:energy_core"
+					type: "item"
+				}
+				{
+					id: "4D86FD0DCC33DCD9"
+					item: "draconicevolution:energy_core_stabilizer"
+					type: "item"
+				}
+			]
+			title: "Energy Core"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Perform the awakening process and produce Awakened Draconium."]
+			id: "68A091EAE60FF4D8"
+			tasks: [{
+				id: "7ACF0EB9EDAAEDCD"
+				item: "draconicevolution:awakened_draconium_ingot"
+				type: "item"
+			}]
+			title: "Awakened Draconium"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Upgrade the fusion setup for awakened-tier recipes."]
+			id: "06AF46E4FA23D7F5"
+			tasks: [{
+				id: "03FC92BD94A60D2B"
+				item: "draconicevolution:awakened_crafting_injector"
+				type: "item"
+			}]
+			title: "Awakened Injectors"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Build a reactor only after preparing containment, shutdown controls and a large energy buffer."]
+			id: "3E726E7DBBFFD3E9"
+			tasks: [{
+				id: "3FD0AAC877BD0F4E"
+				item: "draconicevolution:reactor_core"
+				type: "item"
+			}]
+			title: "Draconic Reactor"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Travel to a Chaos Island and defeat the Draconic Guardian."]
+			id: "7FA3BFC44BF1F5FE"
+			tasks: [{
+				entity: "draconicevolution:draconic_guardian"
+				id: "4C821287456ED3B5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Chaos Guardian"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Harvest a Chaos Crystal safely and recover its Chaos Shards."]
+			id: "43DECD53C9803157"
+			tasks: [{
+				id: "0EBF108892417722"
+				item: "draconicevolution:chaos_shard"
+				type: "item"
+			}]
+			title: "Chaos Shard"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Craft Chaotic components and upgrade the fusion setup to Chaotic Injectors."]
+			id: "42DCB0286AC7F5D8"
+			tasks: [
+				{
+					id: "6FCD3DAE13BA1DEB"
+					item: "draconicevolution:chaotic_core"
+					type: "item"
+				}
+				{
+					id: "4B3CD588E1575A3C"
+					item: "draconicevolution:chaotic_crafting_injector"
+					type: "item"
+				}
+			]
+			title: "Chaotic Tier"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "1DF5866906209B8E"
+			rewards: [{
+				id: "64E8B7589E7551FF"
+				item: "hxpack:draconic_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "00D3BA761F78B628"
+				item: "hxpack:draconic_composite"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+	]
+	title: "Draconic Evolution"
+}

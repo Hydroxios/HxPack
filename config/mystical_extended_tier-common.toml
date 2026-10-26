@@ -1,0 +1,6 @@
+
+[general]
+	#The duration of each Essence Apples effects in seconds.
+	#Range: > 1
+	essenceAppleDuration = 180
+

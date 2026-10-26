@@ -1,0 +1,600 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_nouveau"
+	group: "3EEE1B3E8179FD11"
+	icon: "ars_nouveau:novice_spell_book"
+	id: "6114436C19EBE46B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1D77DEFA50BCBF05"]
+			id: "518DC23F18BABF68"
+			rewards: [{
+				count: 16
+				id: "0C4BCFF9DC707577"
+				item: "ars_nouveau:blue_archwood_log"
+				type: "item"
+			}]
+			tasks: [{
+				id: "34D57A6F7DF5892B"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "item_tag(forge:logs/archwood)"
+					}
+				}
+				title: "Archwood"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["518DC23F18BABF68"]
+			id: "5FFD47F4989242FB"
+			rewards: [{
+				count: 2
+				id: "37A912B1453C4E8A"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "51599760FB621453"
+				item: "ars_nouveau:imbuement_chamber"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5FFD47F4989242FB"]
+			id: "39F8592F530D34AC"
+			rewards: [{
+				count: 8
+				id: "1F0CA120643D1A6A"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5C0F51BBE3AE75EA"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "50E391CB0924AE87"
+			rewards: [{
+				count: 8
+				id: "2CB911798D983F15"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7B2353C007D71FBF"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2DE19090969BB36B"
+					item: { Count: 8, id: "ars_nouveau:arcane_pedestal" }
+					type: "item"
+				}
+				{
+					id: "203354ABBF6DBED9"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"5FFD47F4989242FB"
+			]
+			hide_dependency_lines: true
+			id: "0118EB9AE6FE39ED"
+			rewards: [{
+				count: 4
+				id: "5431B3B36ADACE04"
+				item: "ars_nouveau:abjuration_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "60CCAE6E4A95FAB4"
+				item: "ars_nouveau:abjuration_essence"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"5FFD47F4989242FB"
+			]
+			hide_dependency_lines: true
+			id: "4694ACB2925B4149"
+			rewards: [{
+				count: 4
+				id: "4D61AE570ECE012E"
+				item: "ars_nouveau:conjuration_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3795005F9F6FDCC1"
+				item: "ars_nouveau:conjuration_essence"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"5FFD47F4989242FB"
+			]
+			hide_dependency_lines: true
+			id: "58258F74AEA8492A"
+			rewards: [{
+				count: 4
+				id: "51EB17B8F09E7F66"
+				item: "ars_nouveau:air_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3ADC04188F65119D"
+				item: "ars_nouveau:air_essence"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"5FFD47F4989242FB"
+			]
+			hide_dependency_lines: true
+			id: "7AD259A88768FDCA"
+			rewards: [{
+				count: 4
+				id: "211D2543F24AA229"
+				item: "ars_nouveau:earth_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1397CFA92CDBA27A"
+				item: "ars_nouveau:earth_essence"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"5FFD47F4989242FB"
+			]
+			hide_dependency_lines: true
+			id: "684F4674692C9686"
+			rewards: [{
+				count: 4
+				id: "020658ED6CD70AB4"
+				item: "ars_nouveau:fire_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "753E45882A4038B1"
+				item: "ars_nouveau:fire_essence"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"5FFD47F4989242FB"
+			]
+			hide_dependency_lines: true
+			id: "2A8A4501B2B08928"
+			rewards: [{
+				count: 4
+				id: "59FD7DC5EFC4E046"
+				item: "ars_nouveau:manipulation_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "68B1B61BBCDCF69B"
+				item: "ars_nouveau:manipulation_essence"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"39F8592F530D34AC"
+				"5FFD47F4989242FB"
+			]
+			hide_dependency_lines: true
+			id: "17D8B09AFA761DB1"
+			rewards: [{
+				count: 4
+				id: "4CA87F7287D9D23E"
+				item: "ars_nouveau:water_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2ECEDCAA1B1465B1"
+				item: "ars_nouveau:water_essence"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "4C9503D8A17A2D6B"
+			rewards: [{
+				count: 4
+				id: "2A2534E62C409B33"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "378144BEE3CBCED4"
+				item: "ars_nouveau:agronomic_sourcelink"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "7CF126C3583823DF"
+			rewards: [{
+				count: 4
+				id: "3E71BF5517E4CA0D"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E297CAFCB0C1599"
+				item: "ars_nouveau:volcanic_sourcelink"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "4D2F6186E3A40D6E"
+			rewards: [{
+				count: 4
+				id: "2E77214330212533"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "06F767551D6E0131"
+				item: "ars_nouveau:alchemical_sourcelink"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "57401E9B22C62112"
+			rewards: [{
+				count: 4
+				id: "6887726E7301780E"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "56ECD61558E3DC39"
+				item: "ars_nouveau:alchemical_sourcelink"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "1B9D34D5C7AA2925"
+			rewards: [{
+				count: 4
+				id: "70F02AF1F053DD5D"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "167DBAE568956DEC"
+				item: "ars_nouveau:vitalic_sourcelink"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "5F816D7C11F6A1FD"
+			rewards: [{
+				count: 4
+				id: "25C8E531B1E3EE29"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "70BDE7888B32B9FE"
+				item: "ars_nouveau:mycelial_sourcelink"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["518DC23F18BABF68"]
+			id: "2A2AD8696091FEB9"
+			tasks: [{
+				id: "5842974757522256"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "1D77DEFA50BCBF05"
+			tasks: [{
+				id: "00B868DCE5C20E34"
+				item: "ars_nouveau:worn_notebook"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0118EB9AE6FE39ED"
+				"2A8A4501B2B08928"
+				"4694ACB2925B4149"
+				"39F8592F530D34AC"
+				"384EE66768D49358"
+				"52BDD8E64927523E"
+			]
+			hide_dependency_lines: true
+			id: "3B51278B220A74F4"
+			rewards: [{
+				id: "3F4AE5C49A0850D4"
+				item: "hxpack:ars_nouveau_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "597B478A864F9EE7"
+				item: "hxpack:ars_nouveau_composite"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1D77DEFA50BCBF05"]
+			id: "06854475A483016D"
+			tasks: [{
+				id: "19B5E7E1294071FA"
+				item: "ars_nouveau:novice_spell_book"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["06854475A483016D"]
+			id: "7C344710F4DC8BFD"
+			tasks: [{
+				id: "11D9F498B2904880"
+				item: "ars_nouveau:apprentice_spell_book"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C344710F4DC8BFD"]
+			id: "384EE66768D49358"
+			tasks: [{
+				id: "6362017E2AE28981"
+				item: "ars_nouveau:archmage_spell_book"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["39F8592F530D34AC"]
+			id: "74A34E16CCEB9D78"
+			tasks: [{
+				id: "034E4945AA4C99EC"
+				item: "ars_nouveau:ritual_brazier"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["74A34E16CCEB9D78"]
+			id: "52BDD8E64927523E"
+			rewards: [{
+				id: "17EE00ED2E90B8AE"
+				item: "ars_nouveau:wilden_tribute"
+				type: "item"
+			}]
+			tasks: [{
+				id: "22299CE8D1307C36"
+				item: "ars_nouveau:ritual_wilden_summon"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50E391CB0924AE87"]
+			id: "7D5129D7F0B5C313"
+			tasks: [{
+				id: "2B1CB782B35A65CE"
+				item: "ars_nouveau:relay"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7D5129D7F0B5C313"]
+			id: "401A95117D01E973"
+			tasks: [{
+				id: "1DA60D2FDA7C90C1"
+				item: "ars_nouveau:relay_splitter"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7D5129D7F0B5C313"]
+			id: "6A6C8060317DA951"
+			tasks: [{
+				id: "79B2E858D71C66DD"
+				item: "ars_nouveau:relay_deposit"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7D5129D7F0B5C313"]
+			id: "74E9B098ABAA0E01"
+			tasks: [{
+				id: "26660DD5B1FFF65A"
+				item: "ars_nouveau:relay_collector"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7D5129D7F0B5C313"]
+			id: "0FA3BFDFA10806D1"
+			tasks: [{
+				id: "376CE02C03BBAFDD"
+				item: "ars_nouveau:relay_warp"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5E05C178095E9F1A"]
+			icon_scale: 2.0d
+			id: "4A4EFF5D71CAF16E"
+			shape: "none"
+			tasks: [{
+				id: "243189C979F822A9"
+				item: {
+					Count: 1
+					id: "ars_nouveau:arcanist_hood"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5E05C178095E9F1A"]
+			icon_scale: 2.0d
+			id: "07939F9C1F714DCA"
+			shape: "none"
+			tasks: [{
+				id: "20E112F13719DA10"
+				item: {
+					Count: 1
+					id: "ars_nouveau:arcanist_robes"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5E05C178095E9F1A"]
+			icon_scale: 2.0d
+			id: "2D1AD13FA3C09A59"
+			shape: "none"
+			tasks: [{
+				id: "70BAFCE7EFF1D09D"
+				item: {
+					Count: 1
+					id: "ars_nouveau:arcanist_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["50E391CB0924AE87"]
+			hide_dependent_lines: true
+			id: "5E05C178095E9F1A"
+			tasks: [{
+				id: "0560F00BFD9799DE"
+				item: "ars_nouveau:magebloom_crop"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5E05C178095E9F1A"]
+			icon_scale: 2.0d
+			id: "405911FCCEB92D73"
+			shape: "none"
+			tasks: [{
+				id: "3C7F2E701EBEAB69"
+				item: {
+					Count: 1
+					id: "ars_nouveau:arcanist_leggings"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+	]
+	title: "Ars Nouveau"
+}

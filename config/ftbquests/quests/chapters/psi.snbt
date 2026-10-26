@@ -1,0 +1,593 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "psi"
+	group: "3EEE1B3E8179FD11"
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			Parent: {
+				Battery: 0
+				Memory: [ ]
+				Time: 0
+			}
+		}
+		id: "psi:cad"
+		tag: {
+			CapabilityData: {
+				Battery: 0
+				Memory: [ ]
+				Time: 0
+			}
+			componentASSEMBLY: {
+				Count: 1b
+				id: "psi:cad_assembly_psimetal"
+			}
+			componentBATTERY: {
+				Count: 1b
+				id: "psi:cad_battery_extended"
+			}
+			componentCORE: {
+				Count: 1b
+				id: "psi:cad_core_overclocked"
+			}
+			componentSOCKET: {
+				Count: 1b
+				id: "psi:cad_socket_signaling"
+			}
+		}
+	}
+	id: "2ADCF598790F65A2"
+	images: [
+		{
+			height: 5.0d
+			image: "psi:textures/logo.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			height: 2.0d
+			image: "psi:spell/trick_infusion"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			height: 2.0d
+			image: "psi:spell/trick_ebony_ivory"
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 7.0d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2A1B5D7D31EB174F"
+				"083BF488196309C3"
+				"44AB7973BE207245"
+				"07F5D4AC37222CD4"
+			]
+			hide_dependency_lines: true
+			id: "3D7A9F6D3E3333C0"
+			rewards: [{
+				id: "1508857C5D3435CA"
+				item: "hxpack:psi_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "02EB1F60ABD8B960"
+				item: "hxpack:psi_composite"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			id: "0464DF170DB85D83"
+			tasks: [{
+				id: "4B4ECC1B45948633"
+				item: "psi:cad_assembly_iron"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0464DF170DB85D83"]
+			id: "625DDE4EDDDEA801"
+			tasks: [{
+				id: "0E9A8BBF041FD2FA"
+				item: "psi:cad_assembler"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["625DDE4EDDDEA801"]
+			id: "0850576962CF4CA3"
+			tasks: [{
+				id: "7DB0B31F689C2596"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Battery: 0
+							Memory: [ ]
+							Time: 0
+						}
+					}
+					id: "psi:cad"
+					tag: {
+						componentASSEMBLY: {
+							Count: 1b
+							id: "psi:cad_assembly_iron"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0850576962CF4CA3"]
+			id: "1194F059D78E18E9"
+			tasks: [{
+				id: "1071FE7FC356D533"
+				item: "psi:psidust"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22CC28378E794FE6"]
+			hide_dependent_lines: true
+			id: "1115C000C47BC42C"
+			tasks: [{
+				id: "11C88972A3149428"
+				title: "Infusion"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["22CC28378E794FE6"]
+			hide_dependent_lines: true
+			id: "6616A0898944B74A"
+			tasks: [{
+				id: "62A4BA3ADEC094F7"
+				title: "Ebony & Ivory"
+				type: "checkmark"
+			}]
+			title: "Ebony \\& Ivory"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1115C000C47BC42C"]
+			id: "44AB7973BE207245"
+			tasks: [{
+				id: "19191CD89B51197F"
+				item: "psi:psigem"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1115C000C47BC42C"]
+			id: "083BF488196309C3"
+			tasks: [{
+				id: "0C6BE24D16371914"
+				item: "psi:psimetal"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1115C000C47BC42C"]
+			id: "1FD47720ADEF580B"
+			tasks: [{
+				id: "1587C4A1814986B0"
+				item: "psi:cad_assembly_psimetal"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["6616A0898944B74A"]
+			id: "2A1B5D7D31EB174F"
+			tasks: [{
+				id: "52186848F0156A24"
+				item: "psi:ivory_substance"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6616A0898944B74A"]
+			id: "07F5D4AC37222CD4"
+			tasks: [{
+				id: "1208246AD104D195"
+				item: "psi:ebony_substance"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "2FF8873A1D7504FF"
+			shape: "none"
+			tasks: [{
+				id: "13964E8748EC1662"
+				item: {
+					Count: 1
+					id: "psi:psimetal_exosuit_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			icon_scale: 2.0d
+			id: "25D826A09E9DD9FF"
+			shape: "none"
+			tasks: [{
+				id: "5240CB2492746658"
+				item: {
+					Count: 1
+					id: "psi:psimetal_exosuit_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			icon_scale: 2.0d
+			id: "31F7FDEF272502BD"
+			shape: "none"
+			tasks: [{
+				id: "2360505A37636DC3"
+				item: {
+					Count: 1
+					id: "psi:psimetal_exosuit_leggings"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			icon_scale: 2.0d
+			id: "251B3A8E3E903BD4"
+			shape: "none"
+			tasks: [{
+				id: "7F3D2EC634B9A9C6"
+				item: {
+					Count: 1
+					id: "psi:psimetal_exosuit_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1FD47720ADEF580B"
+				"2A1B5D7D31EB174F"
+				"083BF488196309C3"
+				"44AB7973BE207245"
+				"07F5D4AC37222CD4"
+			]
+			icon_scale: 2.0d
+			id: "65E25B570E04F3FC"
+			shape: "none"
+			tasks: [{
+				id: "3B8AB31F8CBDFDEC"
+				item: {
+					Count: 1
+					id: "custommachinery:custom_machine_item"
+					tag: {
+						machine: "custommachinery:psionic_synthesizer"
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1194F059D78E18E9"]
+			id: "3468E84096A4F5A5"
+			shape: "diamond"
+			tasks: [{
+				id: "0A4E591B664AD913"
+				item: {
+					Count: 1
+					id: "psi:spell_bullet"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3468E84096A4F5A5"]
+			id: "35C3E84FA7D3C394"
+			shape: "diamond"
+			tasks: [{
+				id: "0EF8DFAAB528AEC6"
+				item: {
+					Count: 1
+					id: "psi:spell_bullet_projectile"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["35C3E84FA7D3C394"]
+			id: "18D4D3F7138123BD"
+			shape: "diamond"
+			tasks: [{
+				id: "27C3BE36B5ADF529"
+				item: {
+					Count: 1
+					id: "psi:spell_bullet_loop"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["18D4D3F7138123BD"]
+			id: "7AEDC60C1BED3978"
+			shape: "diamond"
+			tasks: [{
+				id: "504439235D8D0943"
+				item: {
+					Count: 1
+					id: "psi:spell_bullet_circle"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7AEDC60C1BED3978"]
+			id: "3242A0555EC7B6D8"
+			shape: "diamond"
+			tasks: [{
+				id: "335C77D886A0EB3B"
+				item: {
+					Count: 1
+					id: "psi:spell_bullet_grenade"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3242A0555EC7B6D8"]
+			id: "03278EADA6815CC0"
+			shape: "diamond"
+			tasks: [{
+				id: "283AB196CBF7351E"
+				item: {
+					Count: 1
+					id: "psi:spell_bullet_charge"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["03278EADA6815CC0"]
+			id: "5F4375A5726127FD"
+			shape: "diamond"
+			tasks: [{
+				id: "2787EC2EA26333EC"
+				item: {
+					Count: 1
+					id: "psi:spell_bullet_mine"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1194F059D78E18E9"]
+			id: "2D40551B1EFCD086"
+			shape: "diamond"
+			tasks: [{
+				id: "2D8E26ED73A52D51"
+				item: "psi:cad_core_basic"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2D40551B1EFCD086"]
+			id: "2322069754259E8A"
+			shape: "diamond"
+			tasks: [{
+				id: "160A25F068546241"
+				item: "psi:cad_core_overclocked"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2322069754259E8A"]
+			id: "47B33F67751DF4C7"
+			shape: "diamond"
+			tasks: [{
+				id: "2590F7D90C658580"
+				item: "psi:cad_core_conductive"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["47B33F67751DF4C7"]
+			id: "3693EEB762185816"
+			shape: "diamond"
+			tasks: [{
+				id: "1D8871B464EC9B2D"
+				item: "psi:cad_core_hyperclocked"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3693EEB762185816"]
+			id: "5C6F1FE01F9F605D"
+			shape: "diamond"
+			tasks: [{
+				id: "01C193962AECF031"
+				item: "psi:cad_core_radiative"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1194F059D78E18E9"]
+			id: "4EABE4DD1E6314F2"
+			shape: "diamond"
+			tasks: [{
+				id: "43B81954C6C2A250"
+				item: "psi:cad_socket_basic"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4EABE4DD1E6314F2"]
+			id: "3A11F5C250A60B7A"
+			shape: "diamond"
+			tasks: [{
+				id: "7CD0DB0B21B11CF1"
+				item: "psi:cad_socket_signaling"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A11F5C250A60B7A"]
+			id: "4C8F1F4A885F1EC7"
+			shape: "diamond"
+			tasks: [{
+				id: "2B9C3948B7B916AD"
+				item: "psi:cad_socket_large"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4C8F1F4A885F1EC7"]
+			id: "50873E30E49FA8E1"
+			shape: "diamond"
+			tasks: [{
+				id: "69B9911BD7F55B99"
+				item: "psi:cad_socket_transmissive"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["50873E30E49FA8E1"]
+			id: "1F4869CEE4CAB37D"
+			shape: "diamond"
+			tasks: [{
+				id: "7B4C73C172E67054"
+				item: "psi:cad_socket_huge"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1194F059D78E18E9"]
+			id: "22CC28378E794FE6"
+			tasks: [{
+				id: "323BE1D886F62631"
+				item: "psi:programmer"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			id: "6C0D4BC9D1C25093"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "65684291C1E2A74C"
+				item: {
+					Count: 1
+					id: "psi:psimetal_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+	]
+	title: "PSI"
+}

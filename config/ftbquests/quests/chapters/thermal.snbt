@@ -1,0 +1,608 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thermal"
+	group: "4BD52290D99DFA72"
+	icon: "thermal:upgrade_augment_3"
+	id: "6C8DE6DBCA58D500"
+	images: [{
+		height: 3.0d
+		image: "kubejs:textures/quests/thermal_series.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 2.0d
+		y: -4.0d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5D6FFC31A56FA55E"
+			rewards: [{
+				id: "0E781CA0876C0E15"
+				item: "thermal:rf_coil"
+				type: "item"
+			}]
+			tasks: [{
+				id: "344FE2C5A0CA79E9"
+				item: {
+					Count: 1
+					id: "thermal:wrench"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "0A47C66B8DACD420"
+			rewards: [{
+				id: "10CEFD95042D7F24"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3160F93F5E231B10"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0A47C66B8DACD420"]
+			id: "0D7EFF39017EE03F"
+			rewards: [{
+				id: "53AC7E8D7D55971C"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "63C4394D02E97FF9"
+				item: "thermal:machine_pulverizer"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A47C66B8DACD420"]
+			id: "2DCF2C48B4E2BAF1"
+			rewards: [{
+				id: "665DB346AC260654"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "04C743DBC52D19EC"
+				item: "thermal:machine_furnace"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A47C66B8DACD420"]
+			id: "22BF78106F8791E3"
+			rewards: [{
+				id: "2BDA148BFA4E7285"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "474B925F51273B67"
+				item: "thermal:machine_crucible"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A47C66B8DACD420"]
+			hide_dependent_lines: true
+			id: "750055F6E0405F9D"
+			rewards: [{
+				id: "39AEBAF362FD5324"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "09CE942A3D57A3E2"
+				item: "thermal:machine_smelter"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A47C66B8DACD420"]
+			id: "33A88037F82FC1CC"
+			rewards: [{
+				id: "2E9CFB75DDFCB8B6"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5372E723821085C2"
+				item: "thermal:machine_press"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A47C66B8DACD420"]
+			id: "4FFE88C5ED5AC372"
+			rewards: [{
+				id: "6893B469E7DB105D"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "698FD5636A2849AA"
+				item: "thermal:machine_bottler"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A47C66B8DACD420"]
+			id: "6ED05F3EEEF41DEF"
+			rewards: [{
+				id: "0E3E5DCC21B35CF7"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6A5389C771DB4D4F"
+				item: "thermal:machine_chiller"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "72EE09334EC5AD79"
+			rewards: [{
+				count: 16
+				id: "6F823C49A4CA4471"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "33F80FE8592A6DD8"
+				item: "thermal:dynamo_stirling"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "77129E51AA77D315"
+			rewards: [{
+				count: 8
+				id: "44068CF9966FBF24"
+				item: "thermal:bronze_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "622B88C02737280E"
+				item: "thermal:dynamo_compression"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "0169AA484F32FCB6"
+			rewards: [{
+				id: "4F0F44CD4AD8FED7"
+				item: "minecraft:lava_bucket"
+				type: "item"
+			}]
+			tasks: [{
+				id: "14B66207BC799A7E"
+				item: "thermal:dynamo_magmatic"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "19866059E8F39136"
+			rewards: [{
+				count: 16
+				id: "4B15D093811B393A"
+				item: "thermal:iron_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6D5E4121F83C0F98"
+				item: "thermal:dynamo_numismatic"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "4A7D80BE33FEDB3E"
+			rewards: [{
+				count: 4
+				id: "6145B2D10156F229"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				id: "34E9EB73EDE07C7D"
+				item: "thermal:dynamo_lapidary"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "3478895855D2693B"
+			rewards: [{
+				count: 4
+				id: "4B4EEBFDB9FFB97C"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "425693C39FABE27E"
+				item: "thermal:dynamo_disenchantment"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "51D08E8F9B380B0E"
+			rewards: [{
+				count: 8
+				id: "67DFB096B98BEA5F"
+				item: "minecraft:golden_carrot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C9C2741DBB3CB7B"
+				item: "thermal:dynamo_gourmand"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			id: "71DFBA10EFB3818B"
+			rewards: [{
+				count: 16
+				id: "61CC7F8F428291B5"
+				item: "minecraft:snowball"
+				type: "item"
+			}]
+			tasks: [{
+				id: "496F0487071BFAD2"
+				item: "thermal_extra:dynamo_frost"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "76D183FBECFDD8C3"
+			rewards: [{
+				id: "4EE4F277C13DD022"
+				item: "thermal:upgrade_augment_1"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2F096AE4D0ED46E1"
+				item: "thermal:upgrade_augment_1"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["76D183FBECFDD8C3"]
+			id: "4C67B44BE1FA3996"
+			rewards: [{
+				id: "5E55630B6DCDDF9E"
+				item: "thermal:upgrade_augment_2"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B615EF28799E2C7"
+				item: "thermal:upgrade_augment_2"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4C67B44BE1FA3996"]
+			id: "6C3A57653E35E204"
+			rewards: [{
+				id: "1EFBA383C39DB68A"
+				item: "thermal:upgrade_augment_3"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3D4D5C8536DA14DB"
+				item: "thermal:upgrade_augment_3"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6843C5689D575C7B"]
+			id: "0C0A2189870491BF"
+			rewards: [{
+				id: "310951CD33CB59C3"
+				item: "thermal_extra:abyssal_upgrade_augment"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6FBBA088BF135384"
+				item: "thermal_extra:abyssal_upgrade_augment"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6C3A57653E35E204"]
+			id: "6843C5689D575C7B"
+			rewards: [{
+				id: "3D5F3AAE3DEDF983"
+				item: "thermal_extra:upgrade_augment"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0B9EF5E9D37FDD6B"
+				item: "thermal_extra:upgrade_augment"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "24DC8C74093C91B6"
+			tasks: [{
+				id: "452579C9966A846E"
+				item: "thermal:rf_coil_augment"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "01E8D04AC2CE05B3"
+			tasks: [{
+				id: "66C14514B85D335F"
+				item: "thermal:rf_coil_storage_augment"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "553396600E86F235"
+			tasks: [{
+				id: "3806CBF54A86236B"
+				item: "thermal:rf_coil_xfer_augment"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "087C147DA1766A10"
+			tasks: [{
+				id: "0C9034174DF72668"
+				item: "thermal:fluid_tank_augment"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "7B0C3397FDB42F0E"
+			tasks: [{
+				id: "2AFD39CE2A617668"
+				item: "thermal:potion_duration_augment"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "0E682C0206A94EF1"
+			tasks: [{
+				id: "26A46750F007CE74"
+				item: "thermal:machine_speed_augment"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "706381B876FB9C6E"
+			tasks: [{
+				id: "4612066A2CB513BB"
+				item: "thermal:machine_efficiency_augment"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "7D1D9AC5DEDF7DDA"
+			tasks: [{
+				id: "0A82EE931C34F9C5"
+				item: "thermal:machine_output_augment"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "4F7290088AF63208"
+			tasks: [{
+				id: "648A879772E334E7"
+				item: "thermal:machine_catalyst_augment"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "5AAB7EA5B488B78C"
+			tasks: [{
+				id: "3E5A81DB8C63A3A0"
+				item: "thermal:dynamo_output_augment"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "23608AC7627EF727"
+			tasks: [{
+				id: "474C72C85CB42444"
+				item: "thermal:dynamo_fuel_augment"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "15249F53EC43B7A8"
+			tasks: [{
+				id: "5728D227D77EB271"
+				item: "thermal:area_radius_augment"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "2DA6C34706AEFF62"
+			tasks: [{
+				id: "6CFB526D2BCFFC83"
+				item: "thermal:potion_amplifier_augment"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5D6FFC31A56FA55E"]
+			hide_dependency_lines: true
+			id: "205B48AC97FCB3E0"
+			tasks: [{
+				id: "777372863ACC3A17"
+				item: "thermal:dynamo_throttle_augment"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"43E85C18A3B14631"
+				"47036282DF24EED7"
+				"45974A755653A0AE"
+			]
+			id: "4ABEF6AB522A1A22"
+			rewards: [{
+				id: "61F38FC1A05C2FCD"
+				item: "hxpack:thermal_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "5B38E2294102138A"
+				item: "hxpack:thermal_composite"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["750055F6E0405F9D"]
+			id: "47036282DF24EED7"
+			tasks: [{
+				id: "6FE99B27EC05C9EA"
+				item: "thermal:lumium_ingot"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["750055F6E0405F9D"]
+			id: "45974A755653A0AE"
+			tasks: [{
+				id: "6F56D12D41CD939C"
+				item: "thermal:signalum_ingot"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["750055F6E0405F9D"]
+			id: "43E85C18A3B14631"
+			tasks: [{
+				id: "537C06E877B7C2CC"
+				item: "thermal:enderium_ingot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+	]
+	title: "Thermal"
+}

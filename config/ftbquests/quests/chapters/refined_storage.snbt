@@ -1,0 +1,229 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "refined_storage"
+	group: "4BD52290D99DFA72"
+	icon: "refinedstorage:wrench"
+	id: "347D57B481B2D307"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Produce the first raw processor used throughout Refined Storage."]
+			id: "0419DEAC4647F913"
+			tasks: [{
+				id: "6AF3F9BEA7C286FB"
+				item: "refinedstorage:raw_basic_processor"
+				type: "item"
+			}]
+			title: "Basic Processor"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Automate the Improved Processor tier."]
+			id: "009036DBEC9CDD75"
+			tasks: [{
+				id: "5F5BB3DB704F51F9"
+				item: "refinedstorage:raw_improved_processor"
+				type: "item"
+			}]
+			title: "Improved Processor"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Automate the Advanced Processor tier."]
+			id: "3CDAD25C92089B70"
+			tasks: [{
+				id: "7B1D288B9DCDCF8E"
+				item: "refinedstorage:raw_advanced_processor"
+				type: "item"
+			}]
+			title: "Advanced Processor"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Power a Controller and begin the digital storage network."]
+			id: "6387D752F80E183B"
+			tasks: [{
+				id: "136D02A964879261"
+				item: "refinedstorage:controller"
+				type: "item"
+			}]
+			title: "Network Controller"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Connect a Disk Drive to the network."]
+			id: "5D179F9F3CD53F18"
+			tasks: [{
+				id: "18299180724D4F42"
+				item: "refinedstorage:disk_drive"
+				type: "item"
+			}]
+			title: "Disk Drive"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Install the first storage disk."]
+			id: "1EB3EE2F0FE35DE2"
+			tasks: [{
+				id: "0FFA2571FBE6F447"
+				item: "refinedstorage:1k_storage_disk"
+				type: "item"
+			}]
+			title: "1k Storage"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Upgrade the network to 4k storage."]
+			id: "422FA8576FB33790"
+			tasks: [{
+				id: "40753CE2C1FF85B2"
+				item: "refinedstorage:4k_storage_disk"
+				type: "item"
+			}]
+			title: "4k Storage"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Upgrade the network to 16k storage."]
+			id: "7EC6F8D99FB5ABB1"
+			tasks: [{
+				id: "15F7E334C905A129"
+				item: "refinedstorage:16k_storage_disk"
+				type: "item"
+			}]
+			title: "16k Storage"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Reach the highest standard item storage disk."]
+			id: "11D85E125B2218B7"
+			tasks: [{
+				id: "51FD3F1F7EDB235A"
+				item: "refinedstorage:64k_storage_disk"
+				type: "item"
+			}]
+			title: "64k Storage"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Use a Crafting Grid as the primary network interface."]
+			id: "5D780035D573E77E"
+			tasks: [{
+				id: "23847A8BCEFD048D"
+				item: "refinedstorage:crafting_grid"
+				type: "item"
+			}]
+			title: "Crafting Grid"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Connect a drawer, barrel or other external inventory with correct priority."]
+			id: "4B49380E3048C1A2"
+			tasks: [{
+				id: "7E6AE83CB9760F08"
+				item: "refinedstorage:external_storage"
+				type: "item"
+			}]
+			title: "External Storage"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Store and access fluids through a Fluid Grid."]
+			id: "605D616FF14A5480"
+			tasks: [{
+				id: "582F0B38DA566DAE"
+				item: "refinedstorage:fluid_grid"
+				type: "item"
+			}]
+			title: "Fluid Network"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			description: ["Encode crafting and processing patterns."]
+			id: "007188659B9A678E"
+			tasks: [{
+				id: "63675EFFB2D9A15B"
+				item: "refinedstorage:pattern_grid"
+				type: "item"
+			}]
+			title: "Pattern Grid"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			description: ["Use a Crafter to complete a machine-processing recipe automatically."]
+			id: "69F59055FFCDD8A9"
+			tasks: [{
+				id: "769316E5CE2AFF98"
+				item: "refinedstorage:crafter"
+				type: "item"
+			}]
+			title: "Autocrafting"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			description: ["Configure a Wireless Grid for remote access."]
+			id: "7BE1AD1115BEA4A0"
+			tasks: [{
+				id: "2C7D42D46A7E5434"
+				item: "refinedstorage:wireless_grid"
+				type: "item"
+			}]
+			title: "Wireless Access"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			description: ["Link a Network Transmitter and Receiver to extend the storage network."]
+			id: "67B5408435D854A3"
+			tasks: [
+				{
+					id: "15D32AE368330AAA"
+					item: "refinedstorage:network_transmitter"
+					type: "item"
+				}
+				{
+					id: "63A2AA96111A7AA2"
+					item: "refinedstorage:network_receiver"
+					type: "item"
+				}
+			]
+			title: "Remote Network"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "47751EA28913026F"
+			rewards: [{
+				id: "602AFE367B2715AC"
+				item: "hxpack:refined_storage_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "3BBBBFAE0666B064"
+				item: "hxpack:refined_storage_composite"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+	]
+	title: "Refined Storage"
+}

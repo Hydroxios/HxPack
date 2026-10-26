@@ -1,0 +1,81 @@
+# ============================================================
+#  HxPack - .gitignore
+#  On versionne : config/, defaultconfigs/, kubejs/, datapacks/,
+#  docs, tools/, progression-site/ (sources), patchouli_books/...
+# ============================================================
+
+# --- Mods (jars lourds, gérés via CurseForge / minecraftinstance.json)
+mods/*.jar
+mods/*.jar.disabled
+mods/.index/
+
+# --- Mondes, sauvegardes et backups
+saves/
+backups/
+quest_backups/
+ESM/
+schematics/
+screenshots/
+
+# --- Logs, crashs, téléchargements
+logs/
+crash-reports/
+downloads/
+command_history.txt
+*.log
+
+# --- Caches générés par les mods
+.cache/
+.lightspeed/
+lightspeed-cache/
+.mixin.out/
+modernfix/
+particular_cache/
+journeymap/
+moonlight-global-datapacks/
+data/
+local/
+kubejs/exported/
+kubejs/.cache/
+
+# --- Fichiers spécifiques au client / joueur
+options.txt
+usercache.json
+usernamecache.json
+rhino.local.properties
+.curseclient
+minecraftinstance.json
+servers.dat
+servers.dat_old
+
+# --- Shaders et resource packs téléchargés (retirer si custom)
+shaderpacks/*.zip
+resourcepacks/*.zip
+
+# --- progression-site (Next.js / Vite)
+progression-site/node_modules/
+progression-site/.next/
+progression-site/dist/
+progression-site/out/
+progression-site/tsconfig.tsbuildinfo
+node_modules/
+
+# --- tools/ : scripts versionnés, sorties de build ignorées
+tools
+
+docs
+
+# --- Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Éditeurs / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak

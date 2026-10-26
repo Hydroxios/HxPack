@@ -1,0 +1,174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "enderio"
+	group: "4BD52290D99DFA72"
+	icon: "enderio:ender_resonator"
+	id: "555020675E171291"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Build the Alloy Smelter and produce Ender IO's foundational alloys."]
+			id: "2FD8FAE8442A3842"
+			tasks: [{
+				id: "0804E2C361F2BFA2"
+				item: "enderio:alloy_smelter"
+				type: "item"
+			}]
+			title: "Alloy Smelting"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Build a SAG Mill and improve its output with suitable Grinding Balls."]
+			id: "4264E2B5DCE59191"
+			tasks: [{
+				id: "6111781A7645972F"
+				item: "enderio:sag_mill"
+				type: "item"
+			}]
+			title: "SAG Milling"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Create the first capacitor tier and install it in a powered machine."]
+			id: "20241A14B50AFB1E"
+			tasks: [{
+				id: "7BC3E9687BA4D66B"
+				item: "enderio:basic_capacitor"
+				type: "item"
+			}]
+			title: "Basic Capacitor"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Upgrade machine speed and capacity with the second capacitor tier."]
+			id: "285314101BE9ED8B"
+			tasks: [{
+				id: "2E27AFD1543F7F25"
+				item: "enderio:double_layer_capacitor"
+				type: "item"
+			}]
+			title: "Double-Layer Capacitor"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Reach the highest standard capacitor tier."]
+			id: "6A8B8A76C20DE597"
+			tasks: [{
+				id: "16453DAA7EEC5A9F"
+				item: "enderio:octadic_capacitor"
+				type: "item"
+			}]
+			title: "Octadic Capacitor"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Build a filtered item route using Ender IO conduits."]
+			id: "783566A483E31A9F"
+			tasks: [{
+				id: "049B2BEDFB8D0603"
+				item: "enderio:item_conduit"
+				type: "item"
+			}]
+			title: "Item Conduits"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["Move a fluid through a conduit sharing space with another conduit type."]
+			id: "5A8877608D545EB0"
+			tasks: [{
+				id: "333059837F01ACE5"
+				item: "enderio:fluid_conduit"
+				type: "item"
+			}]
+			title: "Fluid Conduits"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["Power machines through an Ender IO energy conduit network."]
+			id: "7D8DA9A8952CA863"
+			tasks: [{
+				id: "116D8851C5827C52"
+				item: "enderio:energy_conduit"
+				type: "item"
+			}]
+			title: "Energy Conduits"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["Produce Dark Steel and begin its equipment upgrade branch."]
+			id: "2371316B23087BA5"
+			tasks: [{
+				id: "46B367AFA2BE603B"
+				item: "enderio:dark_steel_ingot"
+				type: "item"
+			}]
+			title: "Dark Steel"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["Produce End Steel for the late material and equipment tier."]
+			id: "5D6B38E502F73827"
+			tasks: [{
+				id: "369E1A99BBEC4669"
+				item: "enderio:end_steel_ingot"
+				type: "item"
+			}]
+			title: "End Steel"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Capture a mob soul and use a Soul Binder to create an advanced component."]
+			id: "0AEA3E144E8A6389"
+			tasks: [{
+				id: "77FBA1BDC746E352"
+				item: "enderio:soul_binder"
+				type: "item"
+			}]
+			title: "Soul Binding"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Configure and safely operate a Powered Spawner."]
+			id: "088A89F94E889A5E"
+			tasks: [{
+				id: "3A1BEB364EA501A4"
+				item: "enderio:powered_spawner"
+				type: "item"
+			}]
+			title: "Powered Spawner"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "3FAD32DDA361E7CF"
+			rewards: [{
+				id: "7FF8521DA8665AE3"
+				item: "hxpack:ender_io_composite"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "79633C67BF71A3CB"
+				item: "hxpack:ender_io_composite"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+	]
+	title: "EnderIO"
+}

@@ -12,10 +12,10 @@ ServerEvents.recipes(e => {
                 "tag": "forge:andesite"
             },
             {
-                "tag": "forge:andesite"
+                "tag": "forge:nuggets/iron"
             },
             {
-                "tag": "forge:nuggets/iron"
+                "tag": "forge:andesite"
             },
             {
                 "tag": "forge:nuggets/iron"
@@ -23,7 +23,7 @@ ServerEvents.recipes(e => {
         ],
         "reagent": [
             {
-                "tag": "forge:stone"
+                "item": 'ars_nouveau:manipulation_essence'
             }
         ],
         "sourceCost": 0

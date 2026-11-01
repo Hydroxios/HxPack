@@ -5,7 +5,7 @@
 	group: "4BD52290D99DFA72"
 	icon: "industrialforegoing:pink_slime_ingot"
 	id: "59A897B10B0E13FA"
-	order_index: 2
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

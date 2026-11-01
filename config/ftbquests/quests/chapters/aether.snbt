@@ -5,6 +5,14 @@
 	group: "4BF202E0A1FD8E78"
 	icon: "aether:aether_portal_frame"
 	id: "184C3104F8A3FBF2"
+	images: [{
+		height: 3.0d
+		image: "aether:textures/gui/title/aether.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 8.0d
+		y: -5.5d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [

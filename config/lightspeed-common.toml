@@ -10,8 +10,6 @@
 	dedicatedResourceReloadExecutor = true
 	#Do not show Lightspeed's bootstrap Agent recommendation on startup.
 	suppressStartupRecommendations = true
-	#Explicitly install bootstrap Agent JVM arguments for the next launch. Disabled by default to keep exported modpacks free of machine-specific startup paths. Restart after changing this option.
-	installBootstrapAgent = false
 	#Validate persisted per-mod resource caches with the full JAR SHA-256 instead of the default file identity. Reads each JAR once per launch; changing this option requires a restart and rebuilds these caches.
 	verifyJarHash = false
 

@@ -108,7 +108,10 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["0A47C66B8DACD420"]
+			dependencies: [
+				"0A47C66B8DACD420"
+				"09081CEB692FDBF0"
+			]
 			hide_dependent_lines: true
 			id: "750055F6E0405F9D"
 			rewards: [{

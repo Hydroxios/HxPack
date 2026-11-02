@@ -101,7 +101,10 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["0FF8C80F29A4852B"]
+			dependencies: [
+				"0FF8C80F29A4852B"
+				"437B0590F6D9FCBE"
+			]
 			id: "6D574B90E331D5C9"
 			rewards: [{
 				count: 4

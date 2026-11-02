@@ -1,0 +1,172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ores"
+	group: ""
+	icon: "hxpack:lumenite"
+	id: "7DE6B4A2DD522BE1"
+	order_index: 2
+	quest_links: [
+		{
+			id: "3D4C661AAF1EB30F"
+			linked_quest: "5FFD47F4989242FB"
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			id: "4F01E01F9B139588"
+			linked_quest: "50E391CB0924AE87"
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			id: "406B32F597D2B0CD"
+			linked_quest: "750055F6E0405F9D"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			id: "686A52D6D5D9E571"
+			linked_quest: "391E80E2847C8610"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			id: "2AAB0210C43853AD"
+			linked_quest: "6D574B90E331D5C9"
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "4658B727EAF6D2DC"
+			linked_quest: "67E04BB72C0C407F"
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"Se trouve partout dans l'&bAether&r, dans la holystone (pioche en pierre)."
+				""
+				"Sert à fabriquer l'&dImbuement Chamber&r d'&bArs Nouveau&r, à la place de l'or."
+			]
+			id: "1AADB59883E750DC"
+			tasks: [{
+				id: "53345903749B9FBB"
+				item: "hxpack:aerolite"
+				type: "item"
+			}]
+			title: "Aerolite"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"Se trouve dans l'&bAether&r, dans les biomes du &bDeep Aether&r, dans l'aseterite et la holystone (pioche en fer)."
+				""
+				"Sert à fabriquer l'&dEnchanting Apparatus&r d'&bArs Nouveau&r, à la place du diamant."
+			]
+			id: "1B3723DB5D336675"
+			tasks: [{
+				id: "5F458E784775F2DA"
+				item: "hxpack:astralite"
+				type: "item"
+			}]
+			title: "Astralite"
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"Se trouve dans le &cNether&r, dans le basalte des basalt deltas (pioche en fer)."
+				""
+				"Sert à fabriquer l'&dInduction Smelter&r de &bThermal&r, à la place du haut fourneau."
+			]
+			id: "09081CEB692FDBF0"
+			tasks: [{
+				id: "5467F9BF6B8D76BE"
+				item: "hxpack:cindrite"
+				type: "item"
+			}]
+			title: "Cindrite"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"Se trouve dans le &cNether&r, dans la blackstone des basalt deltas et des bastions (pioche en fer)."
+				""
+				"Sert à fabriquer le premier &dSolar Panel&r de &bSolar Flux&r, à la place de la redstone."
+			]
+			id: "57F265F87B1B9A8D"
+			tasks: [{
+				id: "250E153822AE2EF9"
+				item: "hxpack:solarite"
+				type: "item"
+			}]
+			title: "Solarite"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"Se trouve dans l'&aOverworld&r, dans la deepslate entre y -64 et -30, et dans la Crystal Cave (pioche en diamant)."
+				""
+				"Sert à fabriquer le &dBasic Control Circuit&r de &bMekanism&r au Metallurgic Infuser, à la place de l'osmium."
+			]
+			id: "6242B14D34D5F605"
+			tasks: [{
+				id: "187C9E36CC639B92"
+				item: "hxpack:lumenite"
+				type: "item"
+			}]
+			title: "Lumenite"
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"Se trouve dans l'&aOverworld&r, dans les poches de calcite entre y -58 et 30, et dans la Crystal Cave (pioche en diamant)."
+				""
+				"Remplace le quartz pour transformer le &dFluix Crystal&r d'&bAE2&r : Charged Certus + redstone + Selenite dans l'eau."
+			]
+			id: "437B0590F6D9FCBE"
+			tasks: [{
+				id: "34B78BE70B4351BA"
+				item: "hxpack:selenite"
+				type: "item"
+			}]
+			title: "Selenite"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1AADB59883E750DC"
+				"1B3723DB5D336675"
+				"09081CEB692FDBF0"
+				"57F265F87B1B9A8D"
+				"6242B14D34D5F605"
+				"437B0590F6D9FCBE"
+			]
+			description: [
+				"Fabrique le &dGemstone Gauntlet&r avec du &dNeutronium&r et un &dCrystal Matrix Ingot&r d'&bAvaritia&r, puis pose les 6 gemmes une à une à l'établi, dans l'ordre que tu veux."
+				""
+				"Le gant complet entre dans la recette de l'&dInfinity Catalyst&r. Il revient vide après le craft : les gemmes sont consommées."
+			]
+			id: "486B197CAF9E0DEA"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6893A8E3629103BD"
+				item: "hxpack:gemstone_gauntlet"
+				type: "item"
+			}]
+			title: "Gemstone Gauntlet"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "Ores"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hxpack:item/gauntlet/gemstone_gauntlet_21"
+  }
+}

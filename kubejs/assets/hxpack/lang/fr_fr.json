@@ -61,5 +61,6 @@
   "infuse_type.hxpack.ironwood": "Bois de fer",
   "infuse_type.hxpack.dragonsteel": "Acier draconique",
   "item.hxpack.enriched_ironwood": "Bois de fer enrichi",
-  "item.hxpack.enriched_dragonsteel": "Acier draconique enrichi"
+  "item.hxpack.enriched_dragonsteel": "Acier draconique enrichi",
+  "item.hxpack.gemstone_gauntlet": "Gantelet des gemmes"
 }

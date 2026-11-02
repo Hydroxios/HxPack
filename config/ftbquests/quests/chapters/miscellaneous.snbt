@@ -1629,6 +1629,7 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["57F265F87B1B9A8D"]
 			id: "67E04BB72C0C407F"
 			rewards: [{
 				id: "59602487AF2F256F"

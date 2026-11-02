@@ -7,6 +7,15 @@ ServerEvents.recipes(e => {
         F: 'industrialforegoing:machine_frame_pity'
     })
 
+    //Induction Smelter (Cindrite à la place du haut fourneau)
+    e.shaped('thermal:machine_smelter', [" X ", "YCY", "IPI"], {
+        X: 'hxpack:cindrite',
+        Y: "#forge:sand",
+        C: 'thermal:machine_frame',
+        I: "#forge:gears/invar",
+        P: 'thermal:rf_coil'
+    })
+
     //RF Coil (brass à la place de l'or)
     e.shaped('thermal:rf_coil', ["  R", " I ", "R  "], {
         I: "#forge:ingots/brass",

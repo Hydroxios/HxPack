@@ -33,7 +33,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["518DC23F18BABF68"]
+			dependencies: [
+				"518DC23F18BABF68"
+				"1AADB59883E750DC"
+			]
 			id: "5FFD47F4989242FB"
 			rewards: [{
 				count: 2
@@ -67,7 +70,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["39F8592F530D34AC"]
+			dependencies: [
+				"39F8592F530D34AC"
+				"1B3723DB5D336675"
+			]
 			id: "50E391CB0924AE87"
 			rewards: [{
 				count: 8

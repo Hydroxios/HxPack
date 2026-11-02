@@ -22,4 +22,49 @@ ServerEvents.recipes(e => {
         c: 'ae2:fluix_glass_cable'
     })
 
+    //Fluix Crystal (Selenite à la place du quartz, aussi au mixer Create et à la Reaction Chamber)
+    e.custom({
+        "type": "ae2:transform",
+        "circumstance": {
+            "type": "fluid",
+            "tag": "minecraft:water"
+        },
+        "ingredients": [
+            { "item": "ae2:charged_certus_quartz_crystal" },
+            { "item": "minecraft:redstone" },
+            { "item": "hxpack:selenite" }
+        ],
+        "result": {
+            "count": 2,
+            "item": "ae2:fluix_crystal"
+        }
+    })
+
+    e.custom({
+        "type": "create:mixing",
+        "ingredients": [
+            { "tag": "forge:dusts/redstone" },
+            { "item": "ae2:charged_certus_quartz_crystal" },
+            { "item": "hxpack:selenite" },
+            { "amount": 250, "fluid": "minecraft:water" }
+        ],
+        "results": [
+            { "count": 2, "item": "ae2:fluix_crystal" }
+        ]
+    })
+
+    e.custom({
+        "type": "advanced_ae:reaction",
+        "energy": 200000,
+        "fluid": {
+            "fluidStack": { "Amount": 500, "FluidName": "minecraft:water" }
+        },
+        "input_items": [
+            { "amount": 16, "ingredient": { "item": "ae2:charged_certus_quartz_crystal" } },
+            { "amount": 16, "ingredient": { "item": "minecraft:redstone" } },
+            { "amount": 16, "ingredient": { "item": "hxpack:selenite" } }
+        ],
+        "output": { "#": 64, "#c": "ae2:i", "id": "ae2:fluix_crystal" }
+    })
+
 })

@@ -586,6 +586,7 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["6242B14D34D5F605"]
 			id: "391E80E2847C8610"
 			rewards: [{
 				count: 8
@@ -1122,6 +1123,13 @@
 			y: -1.5d
 		}
 		{
+			dependencies: [
+				"101BEBCF6A54B992"
+				"6320418B472BD8E5"
+				"48CDA8704F125732"
+				"1930ECC1EA84C79B"
+			]
+			hide_dependency_lines: true
 			id: "3EA2D1D820A8112B"
 			rewards: [{
 				id: "217732A69C89EFE0"

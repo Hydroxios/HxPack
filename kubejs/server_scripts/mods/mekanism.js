@@ -25,6 +25,23 @@ ServerEvents.recipes(e => {
         }
     })
 
+    //Basic Control Circuit (Lumenite à la place de l'osmium)
+    e.custom({
+        "type": "mekanism:metallurgic_infusing",
+        "chemicalInput": {
+            "amount": 20,
+            "tag": "mekanism:redstone"
+        },
+        "itemInput": {
+            "ingredient": {
+                "item": "hxpack:lumenite"
+            }
+        },
+        "output": {
+            "item": "mekanism:basic_control_circuit"
+        }
+    })
+
     //Infusions Ironwood et Dragonsteel (types déclarés dans startup_scripts/mekanism.js)
     const conversions = [
         { item: 'twilightforest:ironwood_ingot', type: 'hxpack:ironwood', amount: 10 },

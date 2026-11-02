@@ -74,6 +74,26 @@ StartupEvents.registry('item', e => {
         .texture('hxpack:item/unstable_creative_matrix')
         .rarity('epic')
 
+    //Gemstone Gauntlet : gemmes en NBT, texture selon CustomModelData (voir server_scripts/gauntlet.js)
+    //Textures et modèles des 64 états : tools/build_gemstone_gauntlet.py
+    const gauntletOverrides = []
+    for (let state = 1; state < 64; state++) {
+        gauntletOverrides.push({
+            predicate: { custom_model_data: state },
+            model: `hxpack:item/gauntlet/gemstone_gauntlet_${state}`
+        })
+    }
+    e.create('hxpack:gemstone_gauntlet')
+        .displayName('Gemstone Gauntlet')
+        .maxStackSize(1)
+        .rarity('epic')
+        .containerItem('hxpack:gemstone_gauntlet')
+        .modelJson({
+            parent: 'minecraft:item/generated',
+            textures: { layer0: 'hxpack:item/gauntlet/gemstone_gauntlet_0' },
+            overrides: gauntletOverrides
+        })
+
     //Infusions Mekanism enrichies (voir server_scripts/mods/mekanism.js)
     e.create('hxpack:enriched_ironwood')
         .displayName('Enriched Ironwood')

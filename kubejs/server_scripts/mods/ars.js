@@ -1,5 +1,19 @@
 ServerEvents.recipes(e => {
 
+    //Imbuement Chamber (Aerolite à la place de l'or)
+    e.shaped('ars_nouveau:imbuement_chamber', ["xyx", "x x", "xyx"], {
+        x: 'ars_nouveau:archwood_planks',
+        y: 'hxpack:aerolite'
+    })
+
+    //Enchanting Apparatus (Astralite à la place du diamant)
+    e.shaped('ars_nouveau:enchanting_apparatus', ["nsn", "gdg", "nsn"], {
+        n: "#forge:nuggets/gold",
+        s: 'ars_nouveau:sourcestone',
+        g: "#forge:ingots/gold",
+        d: 'hxpack:astralite'
+    })
+
     //Andesite alloy (démarrage de Create, voir create.js pour le mixer)
     e.custom({
         "type": "ars_nouveau:enchanting_apparatus",

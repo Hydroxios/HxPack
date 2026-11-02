@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "deeperdarker:reinforced_echo_shard"
+    },
+    "B": {
+      "item": "minecraft:echo_shard"
+    },
+    "C": {
+      "item": "minecraft:sculk"
+    },
+    "D": {
+      "item": "deeperdarker:sculk_stone"
+    },
+    "E": {
+      "item": "deeperdarker:heart_of_the_deep"
+    }
+  },
+  "result": {
+    "item": "hxpack:deep_and_darker_composite",
+    "count": 1
+  }
+}

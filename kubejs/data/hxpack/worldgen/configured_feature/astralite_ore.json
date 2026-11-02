@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 8,
+    "discard_chance_on_air_exposure": 0.3,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "deep_aether:aseterite"
+        },
+        "state": {
+          "Name": "hxpack:astralite_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "aether:holystone"
+        },
+        "state": {
+          "Name": "hxpack:astralite_ore"
+        }
+      }
+    ]
+  }
+}

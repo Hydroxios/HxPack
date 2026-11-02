@@ -1,0 +1,205 @@
+{
+  "name": {
+    "text": "Ultimate Replicator"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/ultimate_replicator"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "filter": [
+        "extendedcrafting:the_ultimate_ingot",
+        "extendedcrafting:the_ultimate_block"
+      ],
+      "whitelist": true,
+      "capacity": 1,
+      "id": "model",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "filter": [
+        "hxpack:blank_composite_matrix"
+      ],
+      "whitelist": true,
+      "id": "matrix",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output",
+      "filter": [
+        "extendedcrafting:the_ultimate_ingot",
+        "extendedcrafting:the_ultimate_block"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "variant": "custommachinery:upgrade",
+      "filter": [
+        "avaritia:infinity_clock"
+      ],
+      "whitelist": true,
+      "capacity": 1,
+      "id": "upgrade",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 200000000,
+      "max_input": 1000000,
+      "max_output": 0
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "filter": [
+        "hxpack:liquid_antimatter"
+      ],
+      "whitelist": true,
+      "id": "antimatter",
+      "capacity": 10000,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/composite_rgb_gui_background.png",
+      "width": 256,
+      "height": 240
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 211
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 10,
+      "text": {
+        "text": "Ultimate Replicator",
+        "color": "#EEEEEE"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 17,
+      "y": 35,
+      "text": {
+        "text": "FE",
+        "color": "#FF5353"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 54,
+      "y": 35,
+      "text": {
+        "text": "Model",
+        "color": "#FFD453"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 51,
+      "y": 81,
+      "text": {
+        "text": "Matrix",
+        "color": "#53FF86"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 141,
+      "y": 48,
+      "text": {
+        "text": "Output",
+        "color": "#53D4FF"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 117,
+      "y": 100,
+      "text": {
+        "text": "Boost",
+        "color": "#DA83FF"
+      }
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "antimatter",
+      "texture": "hxpack:textures/gui/composite_rgb_gui_tank.png",
+      "x": 209,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "model",
+      "texture": "hxpack:textures/gui/composite_rgb_gui_model.png",
+      "x": 62,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "matrix",
+      "texture": "hxpack:textures/gui/composite_rgb_gui_slot.png",
+      "x": 62,
+      "y": 97
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "texture": "hxpack:textures/gui/composite_rgb_gui_output.png",
+      "x": 159,
+      "y": 69
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "upgrade",
+      "texture": "hxpack:textures/gui/composite_rgb_gui_slot.png",
+      "x": 123,
+      "y": 115
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 14,
+      "y": 53,
+      "texture_empty": "hxpack:textures/gui/composite_rgb_gui_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/composite_rgb_gui_energy_full.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 102,
+      "y": 74,
+      "texture_empty": "hxpack:textures/gui/composite_rgb_gui_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/composite_rgb_gui_progress_full.png"
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 159,
+      "y": 116
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/composite_rgb_gui_inventory.png",
+      "x": 47,
+      "y": 156
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 195,
+      "y": 35,
+      "text": {
+        "text": "Antimatter",
+        "color": "#FF83DA"
+      }
+    }
+  ]
+}

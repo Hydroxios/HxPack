@@ -1,0 +1,36 @@
+{
+  "entity": "deeperdarker:stalker",
+  "variants": [],
+  "name": "entity.deeperdarker.stalker",
+  "name_color": "#0F3A40",
+  "gui_scale": 0.55,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:end_prediction"
+  },
+  "trivia": "hxpack.hnn.deeperdarker.stalker",
+  "fabricator_drops": [
+    {
+      "item": "deeperdarker:soul_crystal",
+      "count": 1
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

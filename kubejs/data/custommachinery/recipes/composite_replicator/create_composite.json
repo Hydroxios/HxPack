@@ -1,0 +1,40 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:composite_replicator",
+  "time": 200,
+  "requirements": [
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:create_composite",
+      "amount": 1,
+      "slot": "model",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:blank_composite_matrix",
+      "amount": 1,
+      "slot": "matrix"
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 50000
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "hxpack:create_composite",
+      "amount": 1,
+      "slot": "output"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "hxpack:liquid_antimatter",
+      "amount": 100
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CEC",
+    "STS",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    "E": {
+      "item": "thermal:enderium_ingot"
+    },
+    "S": {
+      "item": "ars_nouveau:source_gem"
+    },
+    "T": {
+      "item": "botania:terrasteel_ingot"
+    }
+  },
+  "result": {
+    "item": "hxpack:blank_composite_matrix",
+    "count": 4
+  }
+}

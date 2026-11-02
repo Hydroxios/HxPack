@@ -1,0 +1,31 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "draconicevolution:chaotic_capacitor"
+  },
+  "ingredients": [
+    {
+      "type": "draconicevolution:ingredient_stack",
+      "count": 4,
+      "items": [
+        {
+          "item": "hxpack:creative_composite"
+        }
+      ]
+    },
+    {
+      "item": "hxpack:draconic_composite"
+    },
+    {
+      "item": "hxpack:draconic_composite"
+    },
+    {
+      "item": "avaritia:infinity_ingot"
+    }
+  ],
+  "tier": "CHAOTIC",
+  "total_energy": 400000000,
+  "result": {
+    "item": "draconicevolution:creative_capacitor"
+  }
+}

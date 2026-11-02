@@ -1,0 +1,36 @@
+{
+  "entity": "deeperdarker:shattered",
+  "variants": [],
+  "name": "entity.deeperdarker.shattered",
+  "name_color": "#1B5E63",
+  "gui_scale": 0.7,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:end_prediction"
+  },
+  "trivia": "hxpack.hnn.deeperdarker.shattered",
+  "fabricator_drops": [
+    {
+      "item": "deeperdarker:sculk_bone",
+      "count": 2
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

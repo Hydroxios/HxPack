@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "iceandfire:dragonsteel_fire_ingot"
+    },
+    "B": {
+      "item": "iceandfire:dragonsteel_ice_ingot"
+    },
+    "C": {
+      "item": "iceandfire:dragonsteel_lightning_ingot"
+    },
+    "D": {
+      "item": "iceandfire:dragonbone"
+    },
+    "E": {
+      "item": "iceandfire:dragon_skull_fire"
+    }
+  },
+  "result": {
+    "item": "hxpack:ice_and_fire_composite",
+    "count": 1
+  }
+}

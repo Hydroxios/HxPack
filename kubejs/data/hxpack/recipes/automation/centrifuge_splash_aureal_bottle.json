@@ -1,0 +1,16 @@
+{
+  "type": "thermal:centrifuge",
+  "ingredient": {
+    "item": "forbidden_arcanus:splash_aureal_bottle"
+  },
+  "result": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "fluid": "hxpack:liquid_aureal",
+      "amount": 300
+    }
+  ],
+  "energy": 400
+}

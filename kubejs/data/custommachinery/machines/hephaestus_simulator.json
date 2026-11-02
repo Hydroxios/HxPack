@@ -1,0 +1,348 @@
+{
+  "name": {
+    "text": "Hephaestus Simulator"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/hephaestus_simulator"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "input0",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input2",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input3",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input4",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input5",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input6",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input7",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input8",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "filter": [
+        "bloodmagic:blankslate",
+        "bloodmagic:reinforcedslate",
+        "bloodmagic:infusedslate",
+        "bloodmagic:demonslate",
+        "bloodmagic:etherealslate"
+      ],
+      "whitelist": true,
+      "capacity": 1,
+      "id": "core",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "filter": [
+        "forbidden_arcanus:elementarium"
+      ],
+      "whitelist": true,
+      "capacity": 1,
+      "id": "enhancer",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "filter": [
+        "hxpack:liquid_aureal"
+      ],
+      "whitelist": true,
+      "id": "aureal",
+      "capacity": 100000,
+      "max_output": 0
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "filter": [
+        "bloodmagic:life_essence_fluid"
+      ],
+      "whitelist": true,
+      "id": "blood",
+      "capacity": 64000,
+      "max_output": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output"
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 10000000,
+      "max_input": 100000,
+      "max_output": 0
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "filter": [
+        "#forge:experience"
+      ],
+      "whitelist": true,
+      "id": "xp",
+      "capacity": 64000,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/hephaestus_gold_background.png",
+      "width": 360,
+      "height": 240
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 211
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 10,
+      "text": {
+        "text": "Hephaestus Simulator",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 17,
+      "y": 35,
+      "text": {
+        "text": "FE",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 52,
+      "y": 35,
+      "text": {
+        "text": "Inputs",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input0",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 52,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input1",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 74,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input2",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 96,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input3",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 52,
+      "y": 75
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input4",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 74,
+      "y": 75
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input5",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 96,
+      "y": 75
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input6",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 52,
+      "y": 97
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input7",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 74,
+      "y": 97
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input8",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 96,
+      "y": 97
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "core",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 140,
+      "y": 116
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "enhancer",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 184,
+      "y": 116
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "aureal",
+      "texture": "hxpack:textures/gui/hephaestus_gold_tank.png",
+      "x": 290,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "blood",
+      "texture": "hxpack:textures/gui/hephaestus_gold_tank.png",
+      "x": 330,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 280,
+      "y": 35,
+      "text": {
+        "text": "Aureal",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 323,
+      "y": 35,
+      "text": {
+        "text": "Blood",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "texture": "hxpack:textures/gui/hephaestus_gold_slot.png",
+      "x": 190,
+      "y": 69
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 181,
+      "y": 48,
+      "text": {
+        "text": "Output",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 14,
+      "y": 53,
+      "texture_empty": "hxpack:textures/gui/hephaestus_gold_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/hephaestus_gold_energy_full.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 128,
+      "y": 74,
+      "texture_empty": "hxpack:textures/gui/hephaestus_gold_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/hephaestus_gold_progress_full.png"
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/hephaestus_gold_inventory.png",
+      "x": 99,
+      "y": 156
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 212,
+      "y": 117
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "xp",
+      "texture": "hxpack:textures/gui/hephaestus_gold_tank.png",
+      "x": 250,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 252,
+      "y": 35,
+      "text": {
+        "text": "XP",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 181,
+      "y": 101,
+      "text": {
+        "text": "Relic",
+        "color": "#FFD97E"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 137,
+      "y": 101,
+      "text": {
+        "text": "Slate",
+        "color": "#FFD97E"
+      }
+    }
+  ]
+}

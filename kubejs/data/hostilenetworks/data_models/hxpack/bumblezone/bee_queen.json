@@ -1,0 +1,40 @@
+{
+  "entity": "the_bumblezone:bee_queen",
+  "variants": [],
+  "name": "entity.the_bumblezone.bee_queen",
+  "name_color": "#E8AD36",
+  "gui_scale": 0.4,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 4096,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.bumblezone.bee_queen",
+  "fabricator_drops": [
+    {
+      "item": "the_bumblezone:royal_jelly_bottle",
+      "count": 4
+    },
+    {
+      "item": "the_bumblezone:pollen_puff",
+      "count": 16
+    }
+  ],
+  "tier_data": [
+    1,
+    49,
+    349,
+    1249
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

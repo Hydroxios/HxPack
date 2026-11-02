@@ -1,0 +1,59 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "draconicevolution"
+        }
+      ],
+      "recipe": {
+        "type": "avaritia:shaped_table",
+        "category": "equipment",
+        "key": {
+          "A": {
+            "item": "avaritia:infinity_ingot"
+          },
+          "B": {
+            "item": "draconicevolution:chaotic_crafting_injector"
+          },
+          "C": {
+            "item": "draconicevolution:reactor_stabilizer"
+          },
+          "D": {
+            "item": "draconicevolution:reactor_core"
+          },
+          "E": {
+            "item": "draconicevolution:chaotic_core"
+          },
+          "F": {
+            "item": "draconicevolution:chaotic_capacitor"
+          },
+          "v": {
+            "item": "hxpack:creative_composite"
+          },
+          "w": {
+            "item": "hxpack:draconic_composite"
+          }
+        },
+        "pattern": [
+          "AvAACAAvA",
+          "AEEBCBEEA",
+          "AEBFCFBEA",
+          "ABFFCFFBA",
+          "CCCCDCCCC",
+          "ABFFCFFBA",
+          "AEBFCFBEA",
+          "AEEBCBEEA",
+          "AwAACAAwA"
+        ],
+        "result": {
+          "item": "draconicevolution:creative_capacitor"
+        },
+        "show_notification": true,
+        "tier": 4
+      }
+    }
+  ]
+}

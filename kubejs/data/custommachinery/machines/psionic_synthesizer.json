@@ -1,0 +1,145 @@
+{
+  "name": {
+    "text": "Psionic Synthesizer"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/psionic_synthesizer"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "input0",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "filter": [
+        "psi:cad_assembly_iron",
+        "psi:cad_assembly_gold",
+        "psi:cad_assembly_psimetal",
+        "psi:cad_assembly_ebony_psimetal",
+        "psi:cad_assembly_ivory_psimetal"
+      ],
+      "whitelist": true,
+      "capacity": 1,
+      "id": "core",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output"
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 10000000,
+      "max_input": 100000,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/psionic_synthesizer_background.png",
+      "width": 256,
+      "height": 240
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 211
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 10,
+      "text": {
+        "text": "Psionic Synthesizer",
+        "color": "#B598D1"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 17,
+      "y": 35,
+      "text": {
+        "text": "FE",
+        "color": "#B598D1"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input0",
+      "texture": "hxpack:textures/gui/replicator_slot.png",
+      "x": 68,
+      "y": 69
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "core",
+      "texture": "hxpack:textures/gui/replicator_slot.png",
+      "x": 68,
+      "y": 115
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 62,
+      "y": 48,
+      "text": {
+        "text": "Input",
+        "color": "#B598D1"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 68,
+      "y": 101,
+      "text": {
+        "text": "CAD",
+        "color": "#B598D1"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "texture": "hxpack:textures/gui/replicator_slot.png",
+      "x": 190,
+      "y": 69
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 181,
+      "y": 48,
+      "text": {
+        "text": "Output",
+        "color": "#B598D1"
+      }
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 14,
+      "y": 53,
+      "texture_empty": "hxpack:textures/gui/replicator_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/replicator_energy_full.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 110,
+      "y": 74,
+      "texture_empty": "hxpack:textures/gui/replicator_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/replicator_progress_full.png"
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/replicator_inventory.png",
+      "x": 47,
+      "y": 156
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 191,
+      "y": 115
+    }
+  ]
+}

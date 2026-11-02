@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "naturesaura:infused_iron"
+    },
+    "B": {
+      "item": "naturesaura:tainted_gold"
+    },
+    "C": {
+      "item": "naturesaura:sky_ingot"
+    },
+    "D": {
+      "item": "naturesaura:calling_spirit"
+    },
+    "E": {
+      "item": "naturesaura:sky_ingot_block"
+    }
+  },
+  "result": {
+    "item": "hxpack:natures_aura_composite",
+    "count": 1
+  }
+}

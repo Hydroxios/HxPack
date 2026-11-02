@@ -1,0 +1,230 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:arcanic_confluence",
+  "time": 1200,
+  "requirements": [
+    {
+      "type": "custommachinery:structure",
+      "action": "check",
+      "keys": {
+        "a": "bloodmagic:largebloodstonebrick",
+        "b": "ars_nouveau:blue_archwood_log[axis=x]",
+        "c": "ars_nouveau:blue_archwood_log[axis=z]",
+        "d": "botania:gaia_pylon[waterlogged=false]",
+        "e": "forbidden_arcanus:arcane_polished_darkstone",
+        "f": "mysticalagradditions:insanium_gemstone_block",
+        "g": "psi:lit_black_psimetal_plate",
+        "n": "naturesaura:infused_stone",
+        "v": "minecraft:purple_stained_glass",
+        "l": "minecraft:sea_lantern"
+      },
+      "pattern": [
+        [
+          "   aaaaaaa   ",
+          "  aeeeneeea  ",
+          " aneeeneeena ",
+          "aeeneeneeneea",
+          "aeeeneneneeea",
+          "aeeeennneeeea",
+          "annnnnnnnnnna",
+          "aeeeennneeeea",
+          "aeeeneneneeea",
+          "aeeneeneeneea",
+          " aneeeneeena ",
+          "  aeeeneeea  ",
+          "   aaaaaaa   "
+        ],
+        [
+          "             ",
+          "  a       a  ",
+          " aaa  a  aaa ",
+          "  a       a  ",
+          "      n      ",
+          "     nnn     ",
+          "  a nnnnn a  ",
+          "     nnn     ",
+          "      n      ",
+          "  a       a  ",
+          " aaa     aaa ",
+          "  a       a  ",
+          "      m      "
+        ],
+        [
+          "             ",
+          "             ",
+          "  e   g   e  ",
+          "             ",
+          "             ",
+          "             ",
+          "  g   f   g  ",
+          "             ",
+          "             ",
+          "             ",
+          "  e       e  ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "  e   l   e  ",
+          "             ",
+          "             ",
+          "      v      ",
+          "  l  vlv  l  ",
+          "      v      ",
+          "             ",
+          "             ",
+          "  e       e  ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "  n       n  ",
+          "             ",
+          "             ",
+          "             ",
+          "      f      ",
+          "             ",
+          "             ",
+          "             ",
+          "  n       n  ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "  ebbbbbbbe  ",
+          "  c       c  ",
+          "  c       c  ",
+          "  c       c  ",
+          "  c       c  ",
+          "  c       c  ",
+          "  c       c  ",
+          "  c       c  ",
+          "  ebbbbbbbe  ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "  ae     ea  ",
+          "   e     e   ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "   e     e   ",
+          "  ae     ea  ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "  d       d  ",
+          "   eggggge   ",
+          "   g     g   ",
+          "   g     g   ",
+          "   g     g   ",
+          "   g     g   ",
+          "   g     g   ",
+          "   eggggge   ",
+          "  d       d  ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "             ",
+          "      v      ",
+          "             ",
+          "             ",
+          "   v     v   ",
+          "             ",
+          "             ",
+          "      v      ",
+          "             ",
+          "             ",
+          "             "
+        ],
+        [
+          "             ",
+          "             ",
+          "             ",
+          "      f      ",
+          "             ",
+          "             ",
+          "   f     f   ",
+          "             ",
+          "             ",
+          "      f      ",
+          "             ",
+          "             ",
+          "             "
+        ]
+      ]
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:ars_nouveau_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:mystical_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:forbidden_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:botania_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:natures_aura_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:blood_magic_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:psi_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "hxpack:arcane_heart",
+      "amount": 1,
+      "slot": "output"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "hxpack:source",
+      "amount": 10000
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:convergence_nexus",
+  "time": 2400,
+  "requirements": [
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:convergence_core_magic_tech",
+      "amount": 1,
+      "slot": "core_magic_tech",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:convergence_core_magic_exploration",
+      "amount": 1,
+      "slot": "core_magic_exploration",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:convergence_core_tech_exploration",
+      "amount": 1,
+      "slot": "core_tech_exploration",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "avaritia:infinity_catalyst",
+      "amount": 2,
+      "slot": "in0"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "avaritia:neutron_ingot",
+      "amount": 8,
+      "slot": "in1"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "avaritia:crystal_matrix_ingot",
+      "amount": 8,
+      "slot": "in2"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "extendedcrafting:the_ultimate_ingot",
+      "amount": 1,
+      "slot": "in3"
+    },
+    {
+      "type": "custommachinery:structure",
+      "action": "check",
+      "keys": {
+        "A": "minecraft:amethyst_block",
+        "C": "avaritia:crystal_matrix",
+        "N": "avaritia:neutron",
+        "G": "minecraft:tinted_glass",
+        "M": "ars_nouveau:source_gem_block",
+        "T": "thermal:enderium_block",
+        "X": "aether:enchanted_gravitite",
+        "L": "minecraft:sea_lantern"
+      },
+      "pattern": [
+        [
+          "AAAAA",
+          "ACCCA",
+          "ACNCA",
+          "ACCCA",
+          "AAAAA"
+        ],
+        [
+          "  M  ",
+          "     ",
+          "  G  ",
+          "     ",
+          "T m X"
+        ],
+        [
+          "  M  ",
+          "     ",
+          "  N  ",
+          "     ",
+          "T   X"
+        ],
+        [
+          "  M  ",
+          "     ",
+          "  G  ",
+          "     ",
+          "T   X"
+        ],
+        [
+          "  L  ",
+          "     ",
+          "  C  ",
+          "     ",
+          "L   L"
+        ]
+      ]
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "hxpack:liquid_antimatter",
+      "amount": 4000,
+      "tank": "antimatter"
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 400000
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "avaritia:infinity_ingot",
+      "amount": 1,
+      "slot": "output"
+    }
+  ]
+}

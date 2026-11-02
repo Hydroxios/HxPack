@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    "EEE",
+    " E "
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:honey_essence"
+    }
+  },
+  "result": {
+    "item": "the_bumblezone:honey_crystal_shards",
+    "count": 4
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "the_bumblezone:royal_jelly_bottle"
+    },
+    "B": {
+      "item": "the_bumblezone:pollen_puff"
+    },
+    "C": {
+      "item": "minecraft:honeycomb_block"
+    },
+    "D": {
+      "item": "minecraft:honey_block"
+    },
+    "E": {
+      "item": "the_bumblezone:royal_jelly_block"
+    }
+  },
+  "result": {
+    "item": "hxpack:bumblezone_composite",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "entity": "divinerpg:apalachia_cadillion",
+  "variants": [],
+  "name": "entity.divinerpg.apalachia_cadillion",
+  "name_color": "#B45DD5",
+  "gui_scale": 0.7,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 2048,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.divinerpg.apalachia",
+  "fabricator_drops": [
+    {
+      "item": "divinerpg:apalachia_soul",
+      "count": 6
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

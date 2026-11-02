@@ -1,0 +1,34 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:psionic_synthesizer",
+  "time": 200,
+  "requirements": [
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "psi:cad_assembly_gold",
+      "amount": 1,
+      "slot": "input0"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "#hxpack:cad_iron_or_better",
+      "amount": 1,
+      "slot": "core",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "psi:cad_assembly_psimetal",
+      "amount": 1,
+      "slot": "output"
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 1024
+    }
+  ]
+}

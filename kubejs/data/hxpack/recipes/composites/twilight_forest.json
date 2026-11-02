@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "twilightforest:fiery_ingot"
+    },
+    "B": {
+      "item": "twilightforest:knightmetal_ingot"
+    },
+    "C": {
+      "item": "twilightforest:carminite"
+    },
+    "D": {
+      "item": "twilightforest:alpha_yeti_fur"
+    },
+    "E": {
+      "item": "twilightforest:carminite_block"
+    }
+  },
+  "result": {
+    "item": "hxpack:twilight_forest_composite",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "entity": "cataclysm:ender_golem",
+  "variants": [],
+  "name": "entity.cataclysm.ender_golem",
+  "name_color": "#A545E6",
+  "gui_scale": 0.4,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 4096,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.cataclysm.ender_golem",
+  "fabricator_drops": [
+    {
+      "item": "cataclysm:void_core",
+      "count": 1
+    }
+  ],
+  "tier_data": [
+    1,
+    49,
+    349,
+    1249
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

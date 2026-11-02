@@ -1,0 +1,13 @@
+{
+  "type": "psi:trick_crafting",
+  "cad": {
+    "item": "psi:cad_assembly_psimetal"
+  },
+  "trick": "psi:trick_infusion",
+  "input": {
+    "item": "deeperdarker:resonarium_plate"
+  },
+  "output": {
+    "item": "hxpack:echo_resonant_plate"
+  }
+}

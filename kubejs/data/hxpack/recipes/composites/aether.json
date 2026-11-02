@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "aether:enchanted_gravitite"
+    },
+    "B": {
+      "item": "aether:ambrosium_block"
+    },
+    "C": {
+      "item": "aether:zanite_block"
+    },
+    "D": {
+      "item": "aether:golden_amber"
+    },
+    "E": {
+      "item": "aether:victory_medal"
+    }
+  },
+  "result": {
+    "item": "hxpack:aether_composite",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#crystalcave:cave_biomes",
+  "features": "hxpack:lumenite_ore_crystal_cave",
+  "step": "underground_ores"
+}

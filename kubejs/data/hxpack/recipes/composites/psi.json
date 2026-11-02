@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "psi:psimetal"
+    },
+    "B": {
+      "item": "psi:psigem"
+    },
+    "C": {
+      "item": "psi:ebony_psimetal"
+    },
+    "D": {
+      "item": "psi:ivory_psimetal"
+    },
+    "E": {
+      "item": "psi:cad_core_overclocked"
+    }
+  },
+  "result": {
+    "item": "hxpack:psi_composite",
+    "count": 1
+  }
+}

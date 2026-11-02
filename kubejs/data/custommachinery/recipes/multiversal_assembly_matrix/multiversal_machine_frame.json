@@ -1,0 +1,232 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:multiversal_assembly_matrix",
+  "time": 1200,
+  "requirements": [
+    {
+      "type": "custommachinery:structure",
+      "action": "check",
+      "keys": {
+        "a": "create:brass_casing",
+        "b": "thermal:machine_frame",
+        "c": "industrialforegoing:black_hole_controller",
+        "d": "mekanism:steel_casing",
+        "e": "ae2:controller",
+        "f": "refinedstorage:controller",
+        "g": "enderio:dark_steel_block",
+        "v": "minecraft:cyan_stained_glass",
+        "l": "minecraft:sea_lantern",
+        "p": "minecraft:polished_deepslate"
+      },
+      "pattern": [
+        [
+          " ggggggggg ",
+          "gpapppppapg",
+          "gpapdpdpapg",
+          "gpaplplpapg",
+          "gpapdpdpapg",
+          "gpaplplpapg",
+          "gpapdpdpapg",
+          "gpaplplpapg",
+          "gpapdpdpapg",
+          "gpaplplpapg",
+          "gpapdpdpapg",
+          "gpaplplpapg",
+          "gpapdpdpapg",
+          "gpapppppapg",
+          " ggggggggg "
+        ],
+        [
+          "           ",
+          "           ",
+          " a       a ",
+          "    ddd    ",
+          "  a ddd a  ",
+          "    ddd    ",
+          "    ddd    ",
+          " aa ddd aa ",
+          "    ddd    ",
+          "    ddd    ",
+          "  a ddd a  ",
+          "    ddd    ",
+          " a       a ",
+          "           ",
+          "     m     "
+        ],
+        [
+          "           ",
+          "           ",
+          " b       b ",
+          "    dgd    ",
+          "  e vlv e  ",
+          "    vgv    ",
+          "    vgv    ",
+          " bc dld cb ",
+          "    vgv    ",
+          "    vgv    ",
+          "  f vlv f  ",
+          "    dgd    ",
+          " b       b ",
+          "           ",
+          "           "
+        ],
+        [
+          "           ",
+          "           ",
+          " d       d ",
+          "    dvd    ",
+          "  b vvv b  ",
+          "    vvv    ",
+          "    vvv    ",
+          " db dvd bd ",
+          "    vvv    ",
+          "    vvv    ",
+          "  b vvv b  ",
+          "    dvd    ",
+          " d       d ",
+          "           ",
+          "           "
+        ],
+        [
+          "           ",
+          "           ",
+          " d       d ",
+          "    ggg    ",
+          "  l vvv l  ",
+          "    ggg    ",
+          "    vvv    ",
+          " dl ggg ld ",
+          "    vvv    ",
+          "    ggg    ",
+          "  l vvv l  ",
+          "    ggg    ",
+          " d       d ",
+          "           ",
+          "           "
+        ],
+        [
+          "           ",
+          "           ",
+          " b       b ",
+          "           ",
+          "           ",
+          "           ",
+          "           ",
+          " b       b ",
+          "           ",
+          "           ",
+          "           ",
+          "           ",
+          " b       b ",
+          "           ",
+          "           "
+        ],
+        [
+          "           ",
+          "           ",
+          " dg     gd ",
+          "  g     g  ",
+          "  g     g  ",
+          "  g     g  ",
+          "  g     g  ",
+          " dg     gd ",
+          "  g     g  ",
+          "  g     g  ",
+          "  g     g  ",
+          "  g     g  ",
+          " dg     gd ",
+          "           ",
+          "           "
+        ],
+        [
+          "           ",
+          "           ",
+          " gdddldddg ",
+          "           ",
+          "           ",
+          "           ",
+          "           ",
+          " gdddldddg ",
+          "           ",
+          "           ",
+          "           ",
+          "           ",
+          " gdddldddg ",
+          "           ",
+          "           "
+        ],
+        [
+          "           ",
+          "           ",
+          "     a     ",
+          "     d     ",
+          "     d     ",
+          "     d     ",
+          "     d     ",
+          "     a     ",
+          "     d     ",
+          "     d     ",
+          "     d     ",
+          "     d     ",
+          "     a     ",
+          "           ",
+          "           "
+        ]
+      ]
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:create_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:thermal_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:industrial_foregoing_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:mekanism_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:applied_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:refined_storage_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:ender_io_composite",
+      "amount": 1
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 50000
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "hxpack:multiversal_machine_frame",
+      "amount": 1,
+      "slot": "output"
+    }
+  ]
+}

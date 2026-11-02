@@ -1,0 +1,36 @@
+{
+  "entity": "botania:doppleganger",
+  "variants": [],
+  "name": "entity.botania.doppleganger",
+  "name_color": "#D98BDD",
+  "gui_scale": 0.7,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 8192,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.botania.gaia_guardian",
+  "fabricator_drops": [
+    {
+      "item": "botania:life_essence",
+      "count": 4
+    }
+  ],
+  "tier_data": [
+    1,
+    49,
+    349,
+    1249
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

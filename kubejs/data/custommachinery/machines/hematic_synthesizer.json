@@ -1,0 +1,134 @@
+{
+  "name": {
+    "text": "Hematic Synthesizer"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/hematic_synthesizer"
+  },
+  "components": [
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "filter": [
+        "cofh_core:experience",
+        "cyclic:xpjuice",
+        "enderio:xp_juice",
+        "industrialforegoing:essence",
+        "mob_grinding_utils:fluid_xp",
+        "sophisticatedcore:xp_still"
+      ],
+      "whitelist": true,
+      "id": "xp",
+      "capacity": 16000,
+      "max_input": 4000,
+      "max_output": 0
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "filter": [
+        "bloodmagic:life_essence_fluid"
+      ],
+      "whitelist": true,
+      "id": "blood",
+      "capacity": 64000,
+      "max_input": 0,
+      "max_output": 4000
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 1000000,
+      "max_input": 8192,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/hematic_background.png",
+      "width": 256,
+      "height": 240
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 211
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 14,
+      "y": 53,
+      "texture_empty": "hxpack:textures/gui/hematic_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/hematic_energy_full.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 110,
+      "y": 74,
+      "texture_empty": "hxpack:textures/gui/hematic_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/hematic_progress_full.png"
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/hematic_inventory.png",
+      "x": 47,
+      "y": 156
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 140,
+      "y": 115
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 10,
+      "text": {
+        "text": "Hematic Synthesizer",
+        "color": "#FF5353"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 17,
+      "y": 35,
+      "text": {
+        "text": "FE",
+        "color": "#FF5353"
+      }
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "xp",
+      "texture": "hxpack:textures/gui/hematic_tank.png",
+      "x": 74,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "blood",
+      "texture": "hxpack:textures/gui/hematic_tank.png",
+      "x": 192,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 62,
+      "y": 35,
+      "text": {
+        "text": "Liquid XP",
+        "color": "#FF5353"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 188,
+      "y": 35,
+      "text": {
+        "text": "Blood",
+        "color": "#FF5353"
+      }
+    }
+  ]
+}

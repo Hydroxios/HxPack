@@ -1,0 +1,59 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "refinedstorage"
+        }
+      ],
+      "recipe": {
+        "type": "avaritia:shaped_table",
+        "category": "equipment",
+        "key": {
+          "A": {
+            "item": "avaritia:infinity_catalyst"
+          },
+          "B": {
+            "item": "avaritia:neutron_ingot"
+          },
+          "C": {
+            "item": "refinedstorage:advanced_processor"
+          },
+          "D": {
+            "item": "refinedstorage:4096k_fluid_storage_part"
+          },
+          "E": {
+            "item": "refinedstorage:64k_storage_part"
+          },
+          "F": {
+            "tag": "refinedstorage:controller"
+          },
+          "v": {
+            "item": "hxpack:creative_composite"
+          },
+          "w": {
+            "item": "hxpack:refined_storage_composite"
+          }
+        },
+        "pattern": [
+          "AvBBCBBvA",
+          "BDDDCDDDB",
+          "BDDCCCDDB",
+          "BDCCFCCDB",
+          "CCCFAFCCC",
+          "BECCFCCEB",
+          "BEECCCEEB",
+          "BEEECEEEB",
+          "AwBBCBBwA"
+        ],
+        "result": {
+          "item": "refinedstorage:creative_controller"
+        },
+        "show_notification": true,
+        "tier": 4
+      }
+    }
+  ]
+}

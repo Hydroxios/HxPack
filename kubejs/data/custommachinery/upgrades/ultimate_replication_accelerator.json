@@ -1,0 +1,29 @@
+{
+  "item": "avaritia:infinity_clock",
+  "machines": [
+    "custommachinery:ultimate_replicator"
+  ],
+  "max": 1,
+  "tooltip": [
+    {
+      "text": "Ultimate Replicator only. Maximum: 1."
+    },
+    {
+      "text": "Duration /4, power usage x8."
+    }
+  ],
+  "modifiers": [
+    {
+      "requirement": "custommachinery:speed",
+      "mode": "input",
+      "operation": "exponential",
+      "modifier": 0.25
+    },
+    {
+      "requirement": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "operation": "exponential",
+      "modifier": 2.0
+    }
+  ]
+}

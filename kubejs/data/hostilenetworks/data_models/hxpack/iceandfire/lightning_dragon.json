@@ -1,0 +1,56 @@
+{
+  "entity": "iceandfire:lightning_dragon",
+  "variants": [],
+  "name": "entity.iceandfire.lightning_dragon",
+  "name_color": "#A686E9",
+  "gui_scale": 0.15,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 8192,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.iceandfire.lightning_dragon",
+  "fabricator_drops": [
+    {
+      "item": "iceandfire:dragonbone",
+      "count": 16
+    },
+    {
+      "item": "iceandfire:dragon_skull_lightning",
+      "count": 1
+    },
+    {
+      "item": "iceandfire:lightning_dragon_blood",
+      "count": 4
+    },
+    {
+      "item": "iceandfire:dragonscales_electric",
+      "count": 16
+    },
+    {
+      "item": "iceandfire:dragonegg_electric",
+      "count": 1
+    },
+    {
+      "item": "iceandfire:lightning_dragon_heart",
+      "count": 1
+    }
+  ],
+  "tier_data": [
+    1,
+    49,
+    349,
+    1249
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

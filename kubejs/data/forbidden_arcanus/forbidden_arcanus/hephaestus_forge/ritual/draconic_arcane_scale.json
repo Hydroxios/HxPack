@@ -1,0 +1,47 @@
+{
+  "additional_requirements": {
+    "forge_tier": 2
+  },
+  "essences": {
+    "aureal": 50,
+    "blood": 500,
+    "experience": 0,
+    "souls": 1
+  },
+  "inputs": [
+    {
+      "amount": 2,
+      "ingredient": {
+        "tag": "iceandfire:scales/dragon"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "iceandfire:fire_dragon_blood"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "iceandfire:ice_dragon_blood"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "forbidden_arcanus:arcane_crystal"
+      }
+    }
+  ],
+  "main_ingredient": {
+    "item": "iceandfire:dragonbone"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "Count": 1,
+      "id": "hxpack:draconic_arcane_scale"
+    }
+  }
+}

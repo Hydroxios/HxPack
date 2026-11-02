@@ -1,0 +1,225 @@
+{
+  "name": {
+    "text": "Convergence Nexus"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/convergence_nexus"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "core_magic_tech",
+      "mode": "input",
+      "capacity": 1,
+      "filter": [
+        "hxpack:convergence_core_magic_tech"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "core_magic_exploration",
+      "mode": "input",
+      "capacity": 1,
+      "filter": [
+        "hxpack:convergence_core_magic_exploration"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "core_tech_exploration",
+      "mode": "input",
+      "capacity": 1,
+      "filter": [
+        "hxpack:convergence_core_tech_exploration"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "in0",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "in1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "in2",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "in3",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output",
+      "filter": [
+        "avaritia:infinity_catalyst",
+        "avaritia:infinity_ingot"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "antimatter",
+      "mode": "input",
+      "capacity": 20000,
+      "max_output": 0,
+      "filter": [
+        "hxpack:liquid_antimatter"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 2000000000,
+      "max_input": 4000000,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 236,
+      "height": 208,
+      "texture": "hxpack:textures/gui/nexus_background.png"
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 10,
+      "y": 6,
+      "text": {
+        "text": "CONVERGENCE NEXUS",
+        "color": "#f4efff"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 12,
+      "y": 24,
+      "text": {
+        "text": "FE",
+        "color": "#d8d4f0"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 37,
+      "y": 24,
+      "text": {
+        "text": "Inputs",
+        "color": "#d8d4f0"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 168,
+      "y": 24,
+      "text": {
+        "text": "Antimatter",
+        "color": "#d8d4f0"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "core_magic_tech",
+      "x": 112,
+      "y": 24,
+      "texture": "hxpack:textures/gui/nexus_core_magic_tech.png"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "core_magic_exploration",
+      "x": 88,
+      "y": 84,
+      "texture": "hxpack:textures/gui/nexus_core_magic_exploration.png"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "core_tech_exploration",
+      "x": 136,
+      "y": 84,
+      "texture": "hxpack:textures/gui/nexus_core_tech_exploration.png"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "in0",
+      "x": 37,
+      "y": 40,
+      "texture": "hxpack:textures/gui/nexus_slot.png"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "in1",
+      "x": 57,
+      "y": 40,
+      "texture": "hxpack:textures/gui/nexus_slot.png"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "in2",
+      "x": 37,
+      "y": 60,
+      "texture": "hxpack:textures/gui/nexus_slot.png"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "in3",
+      "x": 57,
+      "y": 60,
+      "texture": "hxpack:textures/gui/nexus_slot.png"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "x": 112,
+      "y": 54,
+      "texture": "hxpack:textures/gui/nexus_output.png"
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 9,
+      "y": 38,
+      "texture_empty": "hxpack:textures/gui/nexus_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/nexus_energy_full.png"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "antimatter",
+      "x": 170,
+      "y": 38,
+      "texture": "hxpack:textures/gui/nexus_tank.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 89,
+      "y": 107,
+      "texture_empty": "hxpack:textures/gui/nexus_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/nexus_progress_full.png"
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 202,
+      "y": 40
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 37,
+      "y": 126,
+      "texture": "hxpack:textures/gui/nexus_inventory.png"
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 12,
+      "y": 188
+    }
+  ]
+}

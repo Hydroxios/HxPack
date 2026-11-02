@@ -1,0 +1,187 @@
+{
+  "name": {
+    "text": "Multiversal Assembly Matrix"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/multiversal_assembly_matrix"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "input1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input2",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input3",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input4",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input5",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input6",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input7",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output"
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 100000000,
+      "max_input": 250000,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/matrix_ui_background.png",
+      "width": 256,
+      "height": 224
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 195
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 10,
+      "text": {
+        "text": "Multiversal Assembly Matrix",
+        "color": "#D3A568"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 16,
+      "y": 33,
+      "text": {
+        "text": "FE",
+        "color": "#D3A568"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 101,
+      "text": {
+        "text": "100",
+        "color": "#8DE0E7"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 114,
+      "text": {
+        "text": "MFE",
+        "color": "#81949D"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input1",
+      "texture": "hxpack:textures/gui/matrix_ui_slot.png",
+      "x": 50,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input2",
+      "texture": "hxpack:textures/gui/matrix_ui_slot.png",
+      "x": 80,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input3",
+      "texture": "hxpack:textures/gui/matrix_ui_slot.png",
+      "x": 110,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input4",
+      "texture": "hxpack:textures/gui/matrix_ui_slot.png",
+      "x": 50,
+      "y": 74
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input5",
+      "texture": "hxpack:textures/gui/matrix_ui_slot.png",
+      "x": 80,
+      "y": 74
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input6",
+      "texture": "hxpack:textures/gui/matrix_ui_slot.png",
+      "x": 110,
+      "y": 74
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input7",
+      "texture": "hxpack:textures/gui/matrix_ui_slot.png",
+      "x": 80,
+      "y": 104
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "texture": "hxpack:textures/gui/matrix_ui_output.png",
+      "x": 190,
+      "y": 65
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 160,
+      "y": 104,
+      "texture_empty": "hxpack:textures/gui/matrix_ui_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/matrix_ui_progress_full.png"
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 224,
+      "y": 66
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/matrix_ui_inventory.png",
+      "x": 47,
+      "y": 140
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 14,
+      "y": 49,
+      "texture_empty": "hxpack:textures/gui/matrix_ui_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/matrix_ui_energy_full.png"
+    }
+  ]
+}

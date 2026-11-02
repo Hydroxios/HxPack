@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:engineering_processor"
+    },
+    "B": {
+      "item": "ae2:logic_processor"
+    },
+    "C": {
+      "item": "ae2:calculation_processor"
+    },
+    "D": {
+      "item": "ae2:fluix_pearl"
+    },
+    "E": {
+      "item": "ae2:singularity"
+    }
+  },
+  "result": {
+    "item": "hxpack:applied_composite",
+    "count": 1
+  }
+}

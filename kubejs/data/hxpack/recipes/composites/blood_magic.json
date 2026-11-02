@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "bloodmagic:reinforcedslate"
+    },
+    "B": {
+      "item": "bloodmagic:infusedslate"
+    },
+    "C": {
+      "item": "bloodmagic:demonslate"
+    },
+    "D": {
+      "item": "bloodmagic:weakbloodshard"
+    },
+    "E": {
+      "item": "bloodmagic:etherealslate"
+    }
+  },
+  "result": {
+    "item": "hxpack:blood_magic_composite",
+    "count": 1
+  }
+}

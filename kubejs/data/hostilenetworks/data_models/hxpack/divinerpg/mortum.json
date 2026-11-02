@@ -1,0 +1,36 @@
+{
+  "entity": "divinerpg:mortum_cadillion",
+  "variants": [],
+  "name": "entity.divinerpg.mortum_cadillion",
+  "name_color": "#787080",
+  "gui_scale": 0.7,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 4096,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.divinerpg.mortum",
+  "fabricator_drops": [
+    {
+      "item": "divinerpg:mortum_soul",
+      "count": 6
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

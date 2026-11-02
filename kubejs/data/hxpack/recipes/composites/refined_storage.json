@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "refinedstorage:advanced_processor"
+    },
+    "B": {
+      "item": "refinedstorage:improved_processor"
+    },
+    "C": {
+      "item": "refinedstorage:basic_processor"
+    },
+    "D": {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    "E": {
+      "item": "refinedstorage:64k_storage_part"
+    }
+  },
+  "result": {
+    "item": "hxpack:refined_storage_composite",
+    "count": 1
+  }
+}

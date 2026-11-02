@@ -1,0 +1,89 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:ultimate_replicator",
+  "time": 1800,
+  "requirements": [
+    {
+      "type": "custommachinery:structure",
+      "action": "check",
+      "keys": {
+        "F": "hxpack:ultimate_replicator_frame",
+        "B": "extendedcrafting:black_iron_block",
+        "C": "extendedcrafting:crystaltine_block",
+        "N": "avaritia:neutron",
+        "G": "minecraft:tinted_glass",
+        "U": "extendedcrafting:the_ultimate_block"
+      },
+      "pattern": [
+        [
+          "FCCCF",
+          "CBBBC",
+          "CBNBC",
+          "CBBBC",
+          "FCCCF"
+        ],
+        [
+          "BGGGB",
+          "G   G",
+          "G N G",
+          "G   G",
+          "BGmGB"
+        ],
+        [
+          "BGGGB",
+          "G   G",
+          "G U G",
+          "G   G",
+          "BGGGB"
+        ],
+        [
+          "BGGGB",
+          "G   G",
+          "G N G",
+          "G   G",
+          "BGGGB"
+        ],
+        [
+          "FCCCF",
+          "CBBBC",
+          "CBNBC",
+          "CBBBC",
+          "FCCCF"
+        ]
+      ]
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "extendedcrafting:the_ultimate_block",
+      "amount": 1,
+      "slot": "model",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "hxpack:blank_composite_matrix",
+      "amount": 9,
+      "slot": "matrix"
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 100000
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "extendedcrafting:the_ultimate_block",
+      "amount": 1,
+      "slot": "output"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "hxpack:liquid_antimatter",
+      "amount": 9000
+    }
+  ]
+}

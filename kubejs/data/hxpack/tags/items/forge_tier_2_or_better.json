@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "bloodmagic:reinforcedslate",
+    "bloodmagic:infusedslate",
+    "bloodmagic:demonslate",
+    "bloodmagic:etherealslate"
+  ]
+}

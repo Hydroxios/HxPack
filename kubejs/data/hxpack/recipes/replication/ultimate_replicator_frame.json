@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["BBB", "BFB", "BBB"],
+  "key": {
+    "B": {"item": "extendedcrafting:black_iron_ingot"},
+    "F": {"item": "hxpack:multiversal_machine_frame"}
+  },
+  "result": {"item": "hxpack:ultimate_replicator_frame", "count": 1}
+}

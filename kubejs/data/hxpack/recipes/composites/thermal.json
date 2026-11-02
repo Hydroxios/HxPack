@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "thermal:enderium_ingot"
+    },
+    "B": {
+      "item": "thermal:signalum_ingot"
+    },
+    "C": {
+      "item": "thermal:lumium_ingot"
+    },
+    "D": {
+      "item": "thermal:enderium_gear"
+    },
+    "E": {
+      "item": "thermal:upgrade_augment_3"
+    }
+  },
+  "result": {
+    "item": "hxpack:thermal_composite",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "ars_nouveau:source_jar"
+  },
+  "ingredients": [
+    {
+      "type": "draconicevolution:ingredient_stack",
+      "count": 4,
+      "items": [
+        {
+          "item": "hxpack:creative_composite"
+        }
+      ]
+    },
+    {
+      "item": "hxpack:ars_nouveau_composite"
+    },
+    {
+      "item": "hxpack:ars_nouveau_composite"
+    },
+    {
+      "item": "avaritia:infinity_ingot"
+    }
+  ],
+  "tier": "CHAOTIC",
+  "total_energy": 400000000,
+  "result": {
+    "item": "ars_nouveau:creative_source_jar"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "entity": "cataclysm:draugr",
+  "variants": [
+    "cataclysm:elite_draugr",
+    "cataclysm:royal_draugr"
+  ],
+  "name": "entity.cataclysm.draugr",
+  "name_color": "#68788F",
+  "gui_scale": 0.8,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.cataclysm.draugr",
+  "fabricator_drops": [
+    {
+      "item": "cataclysm:black_steel_ingot",
+      "count": 2
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

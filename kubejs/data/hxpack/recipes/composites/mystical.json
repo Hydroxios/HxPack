@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "mysticalagriculture:awakened_supremium_essence"
+    },
+    "B": {
+      "item": "mysticalagriculture:awakened_supremium_gemstone"
+    },
+    "C": {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    "D": {
+      "item": "mysticalagradditions:insanium_essence"
+    },
+    "E": {
+      "item": "mysticalagradditions:insanium_gemstone_block"
+    }
+  },
+  "result": {
+    "item": "hxpack:mystical_composite",
+    "count": 1
+  }
+}

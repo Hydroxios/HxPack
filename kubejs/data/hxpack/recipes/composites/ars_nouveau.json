@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "ars_nouveau:abjuration_essence"
+    },
+    "B": {
+      "item": "ars_nouveau:conjuration_essence"
+    },
+    "C": {
+      "item": "ars_nouveau:manipulation_essence"
+    },
+    "D": {
+      "item": "ars_nouveau:source_gem_block"
+    },
+    "E": {
+      "item": "ars_nouveau:archmage_spell_book"
+    }
+  },
+  "result": {
+    "item": "hxpack:ars_nouveau_composite",
+    "count": 1
+  }
+}

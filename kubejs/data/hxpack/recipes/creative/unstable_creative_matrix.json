@@ -1,0 +1,96 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "tier": 4,
+  "pattern": [
+    "NNNNNNNNN",
+    "N       N",
+    "NEECSCEEN",
+    "NabcdefgN",
+    "NhijklmnN",
+    "NopqrstuN",
+    "NEECSCEEN",
+    "N       N",
+    "NNNNNNNNN"
+  ],
+  "key": {
+    "a": {
+      "item": "hxpack:ars_nouveau_composite"
+    },
+    "b": {
+      "item": "hxpack:mystical_composite"
+    },
+    "c": {
+      "item": "hxpack:forbidden_composite"
+    },
+    "d": {
+      "item": "hxpack:botania_composite"
+    },
+    "e": {
+      "item": "hxpack:natures_aura_composite"
+    },
+    "f": {
+      "item": "hxpack:blood_magic_composite"
+    },
+    "g": {
+      "item": "hxpack:psi_composite"
+    },
+    "h": {
+      "item": "hxpack:create_composite"
+    },
+    "i": {
+      "item": "hxpack:thermal_composite"
+    },
+    "j": {
+      "item": "hxpack:industrial_foregoing_composite"
+    },
+    "k": {
+      "item": "hxpack:mekanism_composite"
+    },
+    "l": {
+      "item": "hxpack:applied_composite"
+    },
+    "m": {
+      "item": "hxpack:refined_storage_composite"
+    },
+    "n": {
+      "item": "hxpack:ender_io_composite"
+    },
+    "o": {
+      "item": "hxpack:aether_composite"
+    },
+    "p": {
+      "item": "hxpack:twilight_forest_composite"
+    },
+    "q": {
+      "item": "hxpack:cataclysm_composite"
+    },
+    "r": {
+      "item": "hxpack:divine_rpg_composite"
+    },
+    "s": {
+      "item": "hxpack:deep_and_darker_composite"
+    },
+    "t": {
+      "item": "hxpack:ice_and_fire_composite"
+    },
+    "u": {
+      "item": "hxpack:bumblezone_composite"
+    },
+    "N": {
+      "item": "avaritia:neutron_ingot"
+    },
+    "E": {
+      "item": "mysticalagradditions:creative_essence"
+    },
+    "C": {
+      "item": "avaritia:infinity_catalyst"
+    },
+    "S": {
+      "item": "avaritia:eternal_singularity"
+    }
+  },
+  "result": {
+    "item": "hxpack:unstable_creative_matrix",
+    "count": 1
+  }
+}

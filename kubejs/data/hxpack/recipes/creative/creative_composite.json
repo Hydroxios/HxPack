@@ -1,0 +1,43 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "hxpack:unstable_creative_matrix"
+  },
+  "ingredients": [
+    {
+      "item": "hxpack:draconic_composite"
+    },
+    {
+      "item": "hxpack:draconic_composite"
+    },
+    {
+      "item": "hxpack:draconic_composite"
+    },
+    {
+      "item": "hxpack:draconic_composite"
+    },
+    {
+      "item": "draconicevolution:chaotic_core"
+    },
+    {
+      "item": "draconicevolution:chaotic_core"
+    },
+    {
+      "item": "draconicevolution:chaotic_energy_core"
+    },
+    {
+      "item": "draconicevolution:chaotic_energy_core"
+    },
+    {
+      "item": "avaritia:infinity_ingot"
+    },
+    {
+      "item": "avaritia:infinity_ingot"
+    }
+  ],
+  "tier": "CHAOTIC",
+  "total_energy": 2000000000,
+  "result": {
+    "item": "hxpack:creative_composite"
+  }
+}

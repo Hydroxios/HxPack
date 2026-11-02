@@ -1,0 +1,26 @@
+{
+  "replace": true,
+  "values": [
+    "hxpack:ars_nouveau_composite",
+    "hxpack:mystical_composite",
+    "hxpack:forbidden_composite",
+    "hxpack:botania_composite",
+    "hxpack:natures_aura_composite",
+    "hxpack:blood_magic_composite",
+    "hxpack:psi_composite",
+    "hxpack:create_composite",
+    "hxpack:thermal_composite",
+    "hxpack:industrial_foregoing_composite",
+    "hxpack:mekanism_composite",
+    "hxpack:applied_composite",
+    "hxpack:refined_storage_composite",
+    "hxpack:ender_io_composite",
+    "hxpack:aether_composite",
+    "hxpack:twilight_forest_composite",
+    "hxpack:cataclysm_composite",
+    "hxpack:divine_rpg_composite",
+    "hxpack:deep_and_darker_composite",
+    "hxpack:ice_and_fire_composite",
+    "hxpack:bumblezone_composite"
+  ]
+}

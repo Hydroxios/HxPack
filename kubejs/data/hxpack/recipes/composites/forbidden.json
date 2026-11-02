@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "DFD",
+    "CEC"
+  ],
+  "key": {
+    "A": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    },
+    "B": {
+      "item": "forbidden_arcanus:stellarite_piece"
+    },
+    "C": {
+      "item": "forbidden_arcanus:arcane_crystal"
+    },
+    "D": {
+      "item": "forbidden_arcanus:corrupt_soul"
+    },
+    "E": {
+      "item": "forbidden_arcanus:eternal_stella"
+    },
+    "F": {
+      "item": "forbidden_arcanus:arcane_dragon_egg"
+    }
+  },
+  "result": {
+    "item": "hxpack:forbidden_composite",
+    "count": 1
+  }
+}

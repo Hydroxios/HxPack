@@ -1,0 +1,26 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:hematic_synthesizer",
+  "time": 40,
+  "requirements": [
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "enderio:xp_juice",
+      "amount": 250,
+      "tank": "xp"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "fluid": "bloodmagic:life_essence_fluid",
+      "amount": 1000,
+      "tank": "blood"
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 512
+    }
+  ]
+}

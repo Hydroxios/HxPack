@@ -1,0 +1,29 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:item_exists",
+      "values": "mystical_extended_tier:lightium_farmland"
+    }
+  ],
+  "type": "botanypots:soil",
+  "input": {
+    "item": "mystical_extended_tier:lightium_farmland"
+  },
+  "display": {
+    "block": "mystical_extended_tier:lightium_farmland"
+  },
+  "categories": [
+    "dirt",
+    "farmland",
+    "inferium",
+    "prudentium",
+    "tertium",
+    "imperium",
+    "supremium",
+    "awakened_supremium",
+    "insanium",
+    "ornium",
+    "lightium"
+  ],
+  "growthModifier": 1.45
+}

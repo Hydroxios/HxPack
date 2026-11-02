@@ -1,0 +1,116 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:hephaestus_simulator",
+  "time": 600,
+  "requirements": [
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "minecraft:heart_of_the_sea",
+      "amount": 1,
+      "slot": "input0"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "minecraft:prismarine_shard",
+      "amount": 2,
+      "slot": "input1"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "minecraft:scute",
+      "amount": 2,
+      "slot": "input2"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "minecraft:lapis_lazuli",
+      "amount": 2,
+      "slot": "input3"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "#hxpack:forge_single_soul",
+      "amount": 8,
+      "slot": "input4"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "#hxpack:forge_tier_3_or_better",
+      "amount": 1,
+      "slot": "core",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "forbidden_arcanus:elementarium",
+      "amount": 1,
+      "slot": "enhancer",
+      "chance": 0
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "hxpack:liquid_aureal",
+      "amount": 10000,
+      "tank": "aureal"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "bloodmagic:life_essence_fluid",
+      "amount": 2000,
+      "tank": "blood"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "fluid": "#forge:experience",
+      "amount": 4000,
+      "tank": "xp"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "forbidden_arcanus:sea_prism",
+      "amount": 1,
+      "slot": "output"
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 6144
+    },
+    {
+      "type": "custommachinery:structure",
+      "action": "check",
+      "keys": {
+        "a": "forbidden_arcanus:arcane_polished_darkstone_slab[type=bottom,waterlogged=false]",
+        "b": "forbidden_arcanus:polished_darkstone",
+        "c": "forbidden_arcanus:arcane_polished_darkstone"
+      },
+      "pattern": [
+        [
+          " aaa ",
+          "abcba",
+          "acbca",
+          "abcba",
+          " aaa "
+        ],
+        [
+          "     ",
+          "     ",
+          "  m  ",
+          "     ",
+          "     "
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    "B": {
+      "item": "cataclysm:cursium_ingot"
+    },
+    "C": {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    "D": {
+      "item": "cataclysm:black_steel_ingot"
+    },
+    "E": {
+      "item": "cataclysm:void_core"
+    }
+  },
+  "result": {
+    "item": "hxpack:cataclysm_composite",
+    "count": 1
+  }
+}

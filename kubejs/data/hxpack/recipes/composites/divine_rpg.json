@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "divinerpg:eden_gem"
+    },
+    "B": {
+      "item": "divinerpg:wildwood_gem"
+    },
+    "C": {
+      "item": "divinerpg:apalachia_gem"
+    },
+    "D": {
+      "item": "divinerpg:skythern_gem"
+    },
+    "E": {
+      "item": "divinerpg:mortum_gem"
+    }
+  },
+  "result": {
+    "item": "hxpack:divine_rpg_composite",
+    "count": 1
+  }
+}

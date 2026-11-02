@@ -1,0 +1,156 @@
+{
+  "name": {
+    "text": "Universarium"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/universarium"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "input1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input2",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input3",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input4",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input5",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input6",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input7",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/universarium_background.png",
+      "width": 256,
+      "height": 224
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 195
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 14,
+      "y": 10,
+      "text": {
+        "text": "Universarium",
+        "color": "#EAD3A1"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 159,
+      "y": 91,
+      "text": {
+        "text": "Progression",
+        "color": "#B4C0D8"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input1",
+      "texture": "hxpack:textures/gui/universarium_slot.png",
+      "x": 74,
+      "y": 27
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input2",
+      "texture": "hxpack:textures/gui/universarium_slot.png",
+      "x": 107,
+      "y": 43
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input3",
+      "texture": "hxpack:textures/gui/universarium_slot.png",
+      "x": 115,
+      "y": 78
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input4",
+      "texture": "hxpack:textures/gui/universarium_slot.png",
+      "x": 92,
+      "y": 107
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input5",
+      "texture": "hxpack:textures/gui/universarium_slot.png",
+      "x": 56,
+      "y": 107
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input6",
+      "texture": "hxpack:textures/gui/universarium_slot.png",
+      "x": 33,
+      "y": 78
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input7",
+      "texture": "hxpack:textures/gui/universarium_slot.png",
+      "x": 41,
+      "y": 43
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "texture": "hxpack:textures/gui/universarium_output.png",
+      "x": 182,
+      "y": 64
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 159,
+      "y": 102,
+      "texture_empty": "hxpack:textures/gui/universarium_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/universarium_progress_full.png"
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 222,
+      "y": 66
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/universarium_inventory.png",
+      "x": 47,
+      "y": 140
+    }
+  ]
+}

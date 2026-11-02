@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "enderio:vibrant_alloy_ingot"
+    },
+    "B": {
+      "item": "enderio:end_steel_ingot"
+    },
+    "C": {
+      "item": "enderio:energetic_alloy_ingot"
+    },
+    "D": {
+      "item": "enderio:soularium_ingot"
+    },
+    "E": {
+      "item": "enderio:z_logic_controller"
+    }
+  },
+  "result": {
+    "item": "hxpack:ender_io_composite",
+    "count": 1
+  }
+}

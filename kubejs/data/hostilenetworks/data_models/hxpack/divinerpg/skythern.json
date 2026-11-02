@@ -1,0 +1,36 @@
+{
+  "entity": "divinerpg:skythern_golem",
+  "variants": [],
+  "name": "entity.divinerpg.skythern_golem",
+  "name_color": "#C3BDD3",
+  "gui_scale": 0.7,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 3072,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.divinerpg.skythern",
+  "fabricator_drops": [
+    {
+      "item": "divinerpg:skythern_soul",
+      "count": 6
+    }
+  ],
+  "tier_data": [
+    6,
+    54,
+    354,
+    1254
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

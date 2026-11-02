@@ -1,0 +1,56 @@
+{
+  "entity": "iceandfire:ice_dragon",
+  "variants": [],
+  "name": "entity.iceandfire.ice_dragon",
+  "name_color": "#93D9F4",
+  "gui_scale": 0.15,
+  "gui_x_offset": 0,
+  "gui_y_offset": 0,
+  "gui_z_offset": 0,
+  "sim_cost": 8192,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "item": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hxpack.hnn.iceandfire.ice_dragon",
+  "fabricator_drops": [
+    {
+      "item": "iceandfire:dragonbone",
+      "count": 16
+    },
+    {
+      "item": "iceandfire:dragon_skull_ice",
+      "count": 1
+    },
+    {
+      "item": "iceandfire:ice_dragon_blood",
+      "count": 4
+    },
+    {
+      "item": "iceandfire:dragonscales_blue",
+      "count": 16
+    },
+    {
+      "item": "iceandfire:dragonegg_blue",
+      "count": 1
+    },
+    {
+      "item": "iceandfire:ice_dragon_heart",
+      "count": 1
+    }
+  ],
+  "tier_data": [
+    1,
+    49,
+    349,
+    1249
+  ],
+  "data_per_kill": [
+    1,
+    4,
+    10,
+    18
+  ]
+}

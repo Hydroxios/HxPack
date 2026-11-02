@@ -33,7 +33,7 @@ modernfix/
 particular_cache/
 journeymap/
 moonlight-global-datapacks/
-data/
+/data/
 local/
 kubejs/exported/
 kubejs/.cache/

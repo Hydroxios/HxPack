@@ -1,0 +1,43 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "hxpack:blank_composite_matrix"
+  },
+  "ingredients": [
+    {
+      "item": "draconicevolution:awakened_core"
+    },
+    {
+      "item": "draconicevolution:awakened_core"
+    },
+    {
+      "item": "draconicevolution:awakened_core"
+    },
+    {
+      "item": "draconicevolution:awakened_core"
+    },
+    {
+      "item": "draconicevolution:awakened_draconium_block"
+    },
+    {
+      "item": "draconicevolution:awakened_draconium_block"
+    },
+    {
+      "item": "draconicevolution:awakened_draconium_block"
+    },
+    {
+      "item": "draconicevolution:awakened_draconium_block"
+    },
+    {
+      "item": "draconicevolution:chaotic_core"
+    },
+    {
+      "item": "draconicevolution:chaotic_energy_core"
+    }
+  ],
+  "tier": "DRACONIC",
+  "total_energy": 256000000,
+  "result": {
+    "item": "hxpack:draconic_composite"
+  }
+}

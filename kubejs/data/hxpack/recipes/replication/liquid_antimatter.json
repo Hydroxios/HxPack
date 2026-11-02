@@ -1,0 +1,13 @@
+{
+  "type": "thermal:crucible",
+  "ingredient": {
+    "item": "mekanism:pellet_antimatter"
+  },
+  "result": [
+    {
+      "fluid": "hxpack:liquid_antimatter",
+      "amount": 1000
+    }
+  ],
+  "energy": 100000
+}

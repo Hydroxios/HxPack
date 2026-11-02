@@ -1,5 +1,13 @@
 ServerEvents.recipes(e => {
 
+    //Metallurgic Infuser (Redstone Furnace Thermal à la place des fours)
+    e.shaped('mekanism:metallurgic_infuser', ["I#I", "ROR", "I#I"], {
+        I: "#forge:ingots/iron",
+        "#": 'thermal:machine_furnace',
+        R: "#forge:dusts/redstone",
+        O: "#forge:ingots/osmium"
+    })
+
     //Steel Casing
     e.custom({
         "type": "mekanism:combining",

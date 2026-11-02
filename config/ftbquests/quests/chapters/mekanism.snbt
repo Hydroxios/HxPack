@@ -44,7 +44,11 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["388B289231071E71"]
+			dependencies: [
+				"388B289231071E71"
+				"2DCF2C48B4E2BAF1"
+			]
+			description: ["Le &dMetallurgic Infuser&r demande 2 &dRedstone Furnaces&r de &bThermal&r à la place des fours vanilla."]
 			id: "56FD46A4C3369498"
 			rewards: [{
 				count: 4

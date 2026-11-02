@@ -134,7 +134,11 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["263F9BDD12BC90E3"]
+			dependencies: [
+				"263F9BDD12BC90E3"
+				"4A0993EC826E15AB"
+			]
+			description: ["L'&dInscriber&r demande un &dInfused Alloy&r de &bMekanism&r à la place du lingot de cuivre. Tous les processeurs AE passent par lui."]
 			id: "325ECC658C4735DE"
 			rewards: [{
 				count: 16
@@ -233,7 +237,9 @@
 			dependencies: [
 				"6D574B90E331D5C9"
 				"534F50CE8984714D"
+				"57F233FCC16C2A4F"
 			]
+			description: ["Le &dME Controller&r demande un &dSteel Casing&r de &bMekanism&r au centre. Sans contrôleur, un réseau reste limité à 8 canaux."]
 			id: "4584895249F3CB42"
 			rewards: [{
 				count: 16
@@ -319,6 +325,7 @@
 		}
 		{
 			dependencies: ["4584895249F3CB42"]
+			description: ["Le &dME Drive&r se fabrique avec des &dlingots d'acier&r à la place du fer."]
 			id: "04D0E8C9D0FBDCE4"
 			rewards: [{
 				count: 8

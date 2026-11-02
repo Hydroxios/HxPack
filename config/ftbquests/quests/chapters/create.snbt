@@ -29,10 +29,13 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["50E391CB0924AE87"]
+			dependencies: [
+				"50E391CB0924AE87"
+				"7AD259A88768FDCA"
+			]
 			description: [
-				"&dAndesite Alloy&r is made with the &dEnchanting Apparatus&r from &bArs Nouveau&r."
-				"It can later be made either by a &dMixer&r from &bCreate&r or with an &dInduction Smelter&r from &bThermal&r."
+				"L'&dAlliage d'andésite&r se fabrique d'abord à l'&dEnchanting Apparatus&r d'&bArs Nouveau&r : une &dEarth Essence&r au centre, 4 andésites et 2 lingots de fer sur les piédestaux, 1000 de source, pour 4 alliages."
+				"Une fois le &dMixer&r construit, mélange andésite, pépite de fer et 25 mB de &dsource liquide&r. Un &dSource Gem&r mélangé à 250 mB d'eau donne 250 mB de source liquide."
 			]
 			id: "5548315EF5B6B218"
 			rewards: [{
@@ -273,7 +276,8 @@
 			y: -5.0d
 		}
 		{
-			description: ["Fabrique un Blaze Burner. Utilise-le sous le Basin pour la chaleur normale, puis nourris-le avec du Blaze Cake pour la chaleur superchauffée."]
+			dependencies: ["684F4674692C9686"]
+			description: ["Fabrique un Blaze Burner : le brûleur vide demande une &dFire Essence&r d'&bArs Nouveau&r. Utilise-le sous le Basin pour la chaleur normale, puis nourris-le avec du Blaze Cake pour la chaleur superchauffée."]
 			id: "3D802E8147A31188"
 			tasks: [{
 				id: "58283F517AD127F0"
@@ -285,7 +289,8 @@
 			y: -5.0d
 		}
 		{
-			description: ["Produis du laiton puis un casing en laiton. Le laiton débloque les filtres, la logistique intelligente et l'automatisation précise."]
+			dependencies: ["3D802E8147A31188"]
+			description: ["Produis du laiton au Mixer chauffé : cuivre, zinc et 50 mB de &dsource liquide&r donnent 2 lingots. Fabrique ensuite un casing en laiton. Le laiton débloque les filtres, la logistique intelligente et l'automatisation précise."]
 			id: "3098A7CABE521E7F"
 			tasks: [{
 				id: "31FB609F9FA0AE02"
@@ -309,7 +314,7 @@
 			y: -5.0d
 		}
 		{
-			description: ["Fabrique un mécanisme de précision avec un Sequenced Assembly. Prévois toujours un filtre de sortie pour récupérer les résultats incomplets."]
+			description: ["Fabrique un mécanisme de précision avec un Sequenced Assembly. Chaque boucle ajoute un remplissage de 25 mB de &dsource liquide&r au Spout. Prévois toujours un filtre de sortie pour récupérer les résultats incomplets."]
 			id: "49C54A2F6D033677"
 			tasks: [{
 				id: "73C4035FB1D211E4"
@@ -400,7 +405,8 @@
 			y: -3.5d
 		}
 		{
-			description: ["Fabrique un Mechanical Arm. Donne-lui une source, une destination et des filtres : il est parfait pour les assemblages propres."]
+			dependencies: ["2A8A4501B2B08928"]
+			description: ["Fabrique un Mechanical Arm : sa recette demande une &dManipulation Essence&r d'&bArs Nouveau&r. Donne-lui une source, une destination et des filtres : il est parfait pour les assemblages propres."]
 			id: "27C203538092D035"
 			tasks: [{
 				id: "0ED2F2C27A2C60C3"

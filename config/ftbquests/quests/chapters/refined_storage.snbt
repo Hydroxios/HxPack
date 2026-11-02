@@ -9,11 +9,15 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Produce the first raw processor used throughout Refined Storage."]
+			dependencies: ["750055F6E0405F9D"]
+			description: [
+				"Le &dQuartz Enriched Iron&r ne se fabrique qu'à l'&dInduction Smelter&r de &bThermal&r (fer + quartz)."
+				"Les processeurs ne cuisent plus au four : passe le processeur brut dans l'&dInduction Smelter&r avec un &dlingot de plomb&r."
+			]
 			id: "0419DEAC4647F913"
 			tasks: [{
 				id: "6AF3F9BEA7C286FB"
-				item: "refinedstorage:raw_basic_processor"
+				item: "refinedstorage:basic_processor"
 				type: "item"
 			}]
 			title: "Basic Processor"
@@ -21,11 +25,12 @@
 			y: 0.0d
 		}
 		{
-			description: ["Automate the Improved Processor tier."]
+			dependencies: ["0419DEAC4647F913"]
+			description: ["Processeur brut amélioré + &dlingot d'électrum&r à l'&dInduction Smelter&r."]
 			id: "009036DBEC9CDD75"
 			tasks: [{
 				id: "5F5BB3DB704F51F9"
-				item: "refinedstorage:raw_improved_processor"
+				item: "refinedstorage:improved_processor"
 				type: "item"
 			}]
 			title: "Improved Processor"
@@ -33,11 +38,15 @@
 			y: 0.0d
 		}
 		{
-			description: ["Automate the Advanced Processor tier."]
+			dependencies: [
+				"009036DBEC9CDD75"
+				"45974A755653A0AE"
+			]
+			description: ["Processeur brut avancé + &dlingot de signalum&r à l'&dInduction Smelter&r. Il est indispensable pour le contrôleur."]
 			id: "3CDAD25C92089B70"
 			tasks: [{
 				id: "7B1D288B9DCDCF8E"
-				item: "refinedstorage:raw_advanced_processor"
+				item: "refinedstorage:advanced_processor"
 				type: "item"
 			}]
 			title: "Advanced Processor"
@@ -45,6 +54,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["3CDAD25C92089B70"]
 			description: ["Power a Controller and begin the digital storage network."]
 			id: "6387D752F80E183B"
 			tasks: [{
@@ -57,6 +67,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["6387D752F80E183B"]
 			description: ["Connect a Disk Drive to the network."]
 			id: "5D179F9F3CD53F18"
 			tasks: [{
@@ -69,6 +80,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["5D179F9F3CD53F18"]
 			description: ["Install the first storage disk."]
 			id: "1EB3EE2F0FE35DE2"
 			tasks: [{
@@ -81,6 +93,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["1EB3EE2F0FE35DE2"]
 			description: ["Upgrade the network to 4k storage."]
 			id: "422FA8576FB33790"
 			tasks: [{
@@ -93,6 +106,7 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["422FA8576FB33790"]
 			description: ["Upgrade the network to 16k storage."]
 			id: "7EC6F8D99FB5ABB1"
 			tasks: [{
@@ -105,6 +119,7 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["7EC6F8D99FB5ABB1"]
 			description: ["Reach the highest standard item storage disk."]
 			id: "11D85E125B2218B7"
 			tasks: [{
@@ -117,6 +132,7 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["6387D752F80E183B"]
 			description: ["Use a Crafting Grid as the primary network interface."]
 			id: "5D780035D573E77E"
 			tasks: [{
@@ -129,6 +145,7 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["6387D752F80E183B"]
 			description: ["Connect a drawer, barrel or other external inventory with correct priority."]
 			id: "4B49380E3048C1A2"
 			tasks: [{
@@ -141,6 +158,7 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["6387D752F80E183B"]
 			description: ["Store and access fluids through a Fluid Grid."]
 			id: "605D616FF14A5480"
 			tasks: [{
@@ -153,6 +171,7 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["5D780035D573E77E"]
 			description: ["Encode crafting and processing patterns."]
 			id: "007188659B9A678E"
 			tasks: [{
@@ -165,6 +184,7 @@
 			y: 4.0d
 		}
 		{
+			dependencies: ["007188659B9A678E"]
 			description: ["Use a Crafter to complete a machine-processing recipe automatically."]
 			id: "69F59055FFCDD8A9"
 			tasks: [{
@@ -177,6 +197,7 @@
 			y: 4.0d
 		}
 		{
+			dependencies: ["5D780035D573E77E"]
 			description: ["Configure a Wireless Grid for remote access."]
 			id: "7BE1AD1115BEA4A0"
 			tasks: [{
@@ -189,6 +210,7 @@
 			y: 4.0d
 		}
 		{
+			dependencies: ["7BE1AD1115BEA4A0"]
 			description: ["Link a Network Transmitter and Receiver to extend the storage network."]
 			id: "67B5408435D854A3"
 			tasks: [
@@ -208,6 +230,10 @@
 			y: 4.0d
 		}
 		{
+			dependencies: [
+				"11D85E125B2218B7"
+				"69F59055FFCDD8A9"
+			]
 			id: "47751EA28913026F"
 			rewards: [{
 				id: "602AFE367B2715AC"

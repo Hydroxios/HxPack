@@ -36,7 +36,15 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5D6FFC31A56FA55E"]
+			dependencies: [
+				"5D6FFC31A56FA55E"
+				"48D778E09DC74C24"
+				"3098A7CABE521E7F"
+			]
+			description: [
+				"Le &dMachine Frame&r demande 4 &dlingots de Manasteel&r de &bBotania&r, du verre et une &dPity Frame&r d'&bIndustrial Foregoing&r au centre."
+				"Le &dRF Coil&r se fabrique avec du &dlaiton&r de &bCreate&r à la place de l'or : toute l'énergie Thermal demande l'âge du laiton."
+			]
 			id: "0A47C66B8DACD420"
 			rewards: [{
 				id: "10CEFD95042D7F24"

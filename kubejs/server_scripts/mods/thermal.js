@@ -1,10 +1,16 @@
 ServerEvents.recipes(e => {
 
-    //Machine Frame (version avec clé Create : composite_keys.js)
-    if (!global.hxCompositeKeys) e.shaped('thermal:machine_frame', ["IGI", "GFG", "IGI"], {
-        I: "#forge:ingots/iron",
+    //Machine Frame
+    e.shaped('thermal:machine_frame', ["MGM", "GFG", "MGM"], {
+        M: "botania:manasteel_ingot",
         G: "#forge:glass",
         F: 'industrialforegoing:machine_frame_pity'
+    })
+
+    //RF Coil (brass à la place de l'or)
+    e.shaped('thermal:rf_coil', ["  R", " I ", "R  "], {
+        I: "#forge:ingots/brass",
+        R: "#forge:dusts/redstone"
     })
 
     //Steel Casing

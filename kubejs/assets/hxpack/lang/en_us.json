@@ -69,5 +69,7 @@
   "block.hxpack.ultimate_replicator_frame": "Ultimate Replicator Frame",
   "hxpack.hnn.deeperdarker.shattered": "HxPack: train this model in a Deep Learner, then select its resources in the Loot Fabricator.",
   "hxpack.hnn.deeperdarker.stalker": "HxPack: train this model in a Deep Learner, then select its resources in the Loot Fabricator.",
-  "hxpack.hnn.deeperdarker.sludge": "HxPack: train this model in a Deep Learner, then select its resources in the Loot Fabricator."
+  "hxpack.hnn.deeperdarker.sludge": "HxPack: train this model in a Deep Learner, then select its resources in the Loot Fabricator.",
+  "infuse_type.hxpack.ironwood": "Ironwood",
+  "infuse_type.hxpack.dragonsteel": "Dragonsteel"
 }

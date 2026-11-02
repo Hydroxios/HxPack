@@ -2,6 +2,9 @@ ServerEvents.recipes(e => {
 
     e.remove({ id: 'mekanism:steel_casing' })
     e.remove({ id: 'mekanism:metallurgic_infuser' })
+    e.remove({ id: 'mekanism:metallurgic_infusing/alloy/infused' })
+    e.remove({ id: 'mekanism:metallurgic_infusing/alloy/reinforced' })
+    e.remove({ id: 'mekanism:metallurgic_infusing/alloy/atomic' })
     e.remove({ id: 'ae2:network/blocks/inscribers' })
     e.remove({ id: 'ae2:network/blocks/controller' })
     e.remove({ id: 'ae2:network/blocks/storage_drive' })

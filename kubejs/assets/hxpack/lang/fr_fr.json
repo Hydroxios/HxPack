@@ -57,5 +57,9 @@
   "block.hxpack.lumenite_ore": "Minerai de luménite",
   "item.hxpack.lumenite": "Luménite",
   "block.hxpack.selenite_ore": "Minerai de sélénite",
-  "item.hxpack.selenite": "Sélénite"
+  "item.hxpack.selenite": "Sélénite",
+  "infuse_type.hxpack.ironwood": "Bois de fer",
+  "infuse_type.hxpack.dragonsteel": "Acier draconique",
+  "item.hxpack.enriched_ironwood": "Bois de fer enrichi",
+  "item.hxpack.enriched_dragonsteel": "Acier draconique enrichi"
 }

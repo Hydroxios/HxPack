@@ -8,6 +8,98 @@ ServerEvents.recipes(e => {
         O: "#forge:ingots/osmium"
     })
 
+    //Infused Alloy (Manasteel à la place du fer)
+    e.custom({
+        "type": "mekanism:metallurgic_infusing",
+        "chemicalInput": {
+            "amount": 10,
+            "tag": "mekanism:redstone"
+        },
+        "itemInput": {
+            "ingredient": {
+                "item": "botania:manasteel_ingot"
+            }
+        },
+        "output": {
+            "item": "mekanism:alloy_infused"
+        }
+    })
+
+    //Infusions Ironwood et Dragonsteel (types déclarés dans startup_scripts/mekanism.js)
+    const conversions = [
+        { item: 'twilightforest:ironwood_ingot', type: 'hxpack:ironwood', amount: 10 },
+        { item: 'thermal_extra:dragonsteel_ingot', type: 'hxpack:dragonsteel', amount: 40 },
+        { item: 'thermal_extra:dragonsteel_dust', type: 'hxpack:dragonsteel', amount: 40 },
+        { item: 'hxpack:enriched_ironwood', type: 'hxpack:ironwood', amount: 80 },
+        { item: 'hxpack:enriched_dragonsteel', type: 'hxpack:dragonsteel', amount: 320 }
+    ]
+
+    //Enrichissement (x8 d'infusion par objet enrichi)
+    const enriching = [
+        { input: 'twilightforest:ironwood_ingot', output: 'hxpack:enriched_ironwood' },
+        { input: 'thermal_extra:dragonsteel_ingot', output: 'hxpack:enriched_dragonsteel' },
+        { input: 'thermal_extra:dragonsteel_dust', output: 'hxpack:enriched_dragonsteel' }
+    ]
+
+    enriching.forEach(r => e.custom({
+        "type": "mekanism:enriching",
+        "input": {
+            "ingredient": {
+                "item": r.input
+            }
+        },
+        "output": {
+            "item": r.output
+        }
+    }))
+
+    conversions.forEach(c => e.custom({
+        "type": "mekanism:infusion_conversion",
+        "input": {
+            "ingredient": {
+                "item": c.item
+            }
+        },
+        "output": {
+            "amount": c.amount,
+            "infuse_type": c.type
+        }
+    }))
+
+    //Reinforced Alloy (Ironwood à la place du diamant)
+    e.custom({
+        "type": "mekanism:metallurgic_infusing",
+        "chemicalInput": {
+            "amount": 20,
+            "infuse_type": "hxpack:ironwood"
+        },
+        "itemInput": {
+            "ingredient": {
+                "tag": "mekanism:alloys/infused"
+            }
+        },
+        "output": {
+            "item": "mekanism:alloy_reinforced"
+        }
+    })
+
+    //Atomic Alloy (Dragonsteel Thermal Extra à la place de l'obsidienne raffinée)
+    e.custom({
+        "type": "mekanism:metallurgic_infusing",
+        "chemicalInput": {
+            "amount": 40,
+            "infuse_type": "hxpack:dragonsteel"
+        },
+        "itemInput": {
+            "ingredient": {
+                "tag": "mekanism:alloys/reinforced"
+            }
+        },
+        "output": {
+            "item": "mekanism:alloy_atomic"
+        }
+    })
+
     //Steel Casing
     e.custom({
         "type": "mekanism:combining",

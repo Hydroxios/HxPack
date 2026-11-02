@@ -832,7 +832,11 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["56FD46A4C3369498"]
+			dependencies: [
+				"56FD46A4C3369498"
+				"48D778E09DC74C24"
+			]
+			description: ["L'&dInfused Alloy&r se fabrique au &dMetallurgic Infuser&r avec un &dlingot de Manasteel&r de &bBotania&r à la place du fer, plus 10 de redstone infusée."]
 			id: "4A0993EC826E15AB"
 			rewards: [{
 				count: 8
@@ -849,7 +853,11 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["4A0993EC826E15AB"]
+			dependencies: [
+				"4A0993EC826E15AB"
+				"2E2BE3233F16C923"
+			]
+			description: ["Le &dReinforced Alloy&r demande de l'infusion &dIronwood&r : un &dlingot d'Ironwood&r de &bTwilight Forest&r donne 10 d'infusion, il en faut 20 par alliage."]
 			id: "2EF519BEC3028BBF"
 			rewards: [{
 				count: 4
@@ -866,7 +874,11 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["2EF519BEC3028BBF"]
+			dependencies: [
+				"2EF519BEC3028BBF"
+				"43E85C18A3B14631"
+			]
+			description: ["L'&dAtomic Alloy&r demande de l'infusion &dDragonsteel&r : un &dlingot de Dragonsteel&r de &bThermal Extra&r donne 40 d'infusion. Il se fabrique à l'Induction Smelter avec de l'Ancient Dust (tête de dragon au Pulverizer), du cinabre et de l'enderium."]
 			id: "101BEBCF6A54B992"
 			rewards: [{
 				count: 2

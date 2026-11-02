@@ -73,4 +73,15 @@ StartupEvents.registry('item', e => {
         .displayName('Unstable Creative Matrix')
         .texture('hxpack:item/unstable_creative_matrix')
         .rarity('epic')
+
+    //Infusions Mekanism enrichies (voir server_scripts/mods/mekanism.js)
+    e.create('hxpack:enriched_ironwood')
+        .displayName('Enriched Ironwood')
+        .texture('hxpack:item/enriched')
+        .color(0, 0x9A8A58)
+
+    e.create('hxpack:enriched_dragonsteel')
+        .displayName('Enriched Dragonsteel')
+        .texture('hxpack:item/enriched')
+        .color(0, 0x5766BE)
 })

@@ -74,25 +74,13 @@ StartupEvents.registry('item', e => {
         .texture('hxpack:item/unstable_creative_matrix')
         .rarity('epic')
 
-    //Gemstone Gauntlet : gemmes en NBT, texture selon CustomModelData (voir server_scripts/gauntlet.js)
-    //Textures et modèles des 64 états : tools/build_gemstone_gauntlet.py
-    const gauntletOverrides = []
-    for (let state = 1; state < 64; state++) {
-        gauntletOverrides.push({
-            predicate: { custom_model_data: state },
-            model: `hxpack:item/gauntlet/gemstone_gauntlet_${state}`
-        })
-    }
-    e.create('hxpack:gemstone_gauntlet')
-        .displayName('Gemstone Gauntlet')
-        .maxStackSize(1)
+    //Hexagem Core : les 6 gemmes des minerais fusionnées à l'Enchanting Apparatus (voir server_scripts/mods/ars.js)
+    //Texture : tools/build_hexagem_core.py
+    e.create('hxpack:hexagem_core')
+        .displayName('Hexagem Core')
+        .texture('hxpack:item/hexagem_core')
         .rarity('epic')
-        .containerItem('hxpack:gemstone_gauntlet')
-        .modelJson({
-            parent: 'minecraft:item/generated',
-            textures: { layer0: 'hxpack:item/gauntlet/gemstone_gauntlet_0' },
-            overrides: gauntletOverrides
-        })
+        .glow(true)
 
     //Infusions Mekanism enrichies (voir server_scripts/mods/mekanism.js)
     e.create('hxpack:enriched_ironwood')

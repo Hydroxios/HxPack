@@ -14,6 +14,29 @@ ServerEvents.recipes(e => {
         d: 'hxpack:astralite'
     })
 
+    //Hexagem Core : les 6 gemmes des minerais de progression (ingrédient de l'Infinity Catalyst)
+    e.custom({
+        "type": "ars_nouveau:enchanting_apparatus",
+        "keepNbtOfReagent": false,
+        "output": {
+            "item": "hxpack:hexagem_core"
+        },
+        "pedestalItems": [
+            { "item": "hxpack:aerolite" },
+            { "item": "hxpack:astralite" },
+            { "item": "hxpack:cindrite" },
+            { "item": "hxpack:solarite" },
+            { "item": "hxpack:lumenite" },
+            { "item": "hxpack:selenite" }
+        ],
+        "reagent": [
+            {
+                "item": "hxpack:blank_composite_matrix"
+            }
+        ],
+        "sourceCost": 10000
+    })
+
     //Andesite alloy (démarrage de Create, voir create.js pour le mixer)
     e.custom({
         "type": "ars_nouveau:enchanting_apparatus",

@@ -151,19 +151,19 @@
 				"437B0590F6D9FCBE"
 			]
 			description: [
-				"Fabrique le &dGemstone Gauntlet&r avec du &dNeutronium&r et un &dCrystal Matrix Ingot&r d'&bAvaritia&r, puis pose les 6 gemmes une à une à l'établi, dans l'ordre que tu veux."
+				"Réunis les 6 gemmes autour d'une &dBlank Composite Matrix&r à l'&dEnchanting Apparatus&r d'&bArs Nouveau&r (10 000 de source) pour obtenir le &dHexagem Core&r."
 				""
-				"Le gant complet entre dans la recette de l'&dInfinity Catalyst&r. Il revient vide après le craft : les gemmes sont consommées."
+				"Il entre dans la recette de l'&dInfinity Catalyst&r."
 			]
 			id: "486B197CAF9E0DEA"
 			shape: "gear"
 			size: 1.5d
 			tasks: [{
 				id: "6893A8E3629103BD"
-				item: "hxpack:gemstone_gauntlet"
+				item: "hxpack:hexagem_core"
 				type: "item"
 			}]
-			title: "Gemstone Gauntlet"
+			title: "Hexagem Core"
 			x: 0.0d
 			y: 0.0d
 		}

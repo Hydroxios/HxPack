@@ -37,11 +37,7 @@
       "item": "hxpack:omniversal_compass"
     },
     {
-      "type": "forge:partial_nbt",
-      "item": "hxpack:gemstone_gauntlet",
-      "nbt": {
-        "CustomModelData": 63
-      }
+      "item": "hxpack:hexagem_core"
     }
   ]
 }

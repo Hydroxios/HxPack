@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "ores"
 	group: ""
-	icon: "hxpack:lumenite"
+	icon: "hxpack:hexagem_core"
 	id: "7DE6B4A2DD522BE1"
 	order_index: 2
 	quest_links: [

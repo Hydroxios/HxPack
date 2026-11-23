@@ -83,6 +83,8 @@
 				"75CA66EE12B4D884"
 			]
 			description: ["Use 10 Chaotic Injectors and 2 billion OP. The matrix and all ingredients are consumed. Creative Composites cannot be replicated or transmuted."]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
 			icon_scale: 2.0d
 			id: "669D006282C8C6DA"
 			rewards: [{

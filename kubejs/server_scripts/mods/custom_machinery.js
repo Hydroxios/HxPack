@@ -24,8 +24,8 @@ ServerEvents.recipes(event => {
     }).id('hxpack:controllers/universarium')
 
     event.shaped(controller('psionic_synthesizer'), ['ABA', 'CDC', 'AEA'], {
-        A: 'minecraft:iron_ingot', B: 'minecraft:ender_pearl',
-        C: 'minecraft:gold_ingot', D: 'minecraft:dispenser', E: 'minecraft:redstone_block'
+        A: 'psi:psimetal', B: 'psi:psigem',
+        C: 'psi:cad_assembly_psimetal', D: 'thermal:machine_frame', E: 'psi:cad_assembler'
     }).id('hxpack:controllers/psionic_synthesizer')
 
     // Version avec clé Nature's Aura : composite_keys.js

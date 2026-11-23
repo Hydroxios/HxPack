@@ -12,12 +12,12 @@
 	suppressStartupRecommendations = true
 	#Validate persisted per-mod resource caches with the full JAR SHA-256 instead of the default file identity. Reads each JAR once per launch; changing this option requires a restart and rebuilds these caches.
 	verifyJarHash = false
+	#Explicitly install bootstrap Agent JVM arguments for the next launch. Disabled by default to keep exported modpacks free of machine-specific startup paths. Restart after changing this option.
+	installBootstrapAgent = false
 
 [compatibility]
 	#Opt in to isolating failures owned by explicitly configured third-party resource reload listener classes.
 	isolateModdedResourceReloadFailures = true
 	#Explicit class-name prefixes that may be isolated when resource reload fails. Wildcards are rejected so unrelated failures remain visible.
 	isolatedResourceReloadListenerPatterns = []
-	#When Sinytra Connector is installed, avoid startup/resource optimizations that change Fabric resource reload or renderer lookup timing.
-	connectorCompatibilityMode = true
 

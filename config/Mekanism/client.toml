@@ -110,8 +110,8 @@
 				y = 2147483647
 
 			[client.gui.window.upgrade]
-				x = 9
-				y = 16
+				x = -166
+				y = 0
 
 	#QIO Config
 	[client.qio]

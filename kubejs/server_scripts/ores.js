@@ -1,15 +1,16 @@
 // Drops of the progression ores (kubejs/startup_scripts/ores.js): the gem, with Fortune;
 // the ore itself with Silk Touch. Replaces the "drops itself" table KubeJS generates for the blocks.
 ServerEvents.blockLootTables(e => {
-    global.hxOres.forEach(o => {
-        e.addBlock(`hxpack:${o.id}_ore`, table => {
+    global.hxOreBlocks.forEach(b => {
+        let o = b.ore
+        e.addBlock(`hxpack:${b.block}`, table => {
             table.addPool(pool => {
                 pool.addEntry({
                     type: 'minecraft:alternatives',
                     children: [
                         {
                             type: 'minecraft:item',
-                            name: `hxpack:${o.id}_ore`,
+                            name: `hxpack:${b.block}`,
                             conditions: [{
                                 condition: 'minecraft:match_tool',
                                 predicate: { enchantments: [{ enchantment: 'minecraft:silk_touch', levels: { min: 1 } }] },
@@ -31,5 +32,5 @@ ServerEvents.blockLootTables(e => {
 })
 
 ServerEvents.recipes(e => {
-    global.hxOres.forEach(o => e.smelting(`hxpack:${o.id}`, `hxpack:${o.id}_ore`))
+    global.hxOreBlocks.forEach(b => e.smelting(`hxpack:${b.ore.id}`, `hxpack:${b.block}`))
 })

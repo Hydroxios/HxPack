@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "hxpack:solarite_ore_netherrack",
+  "step": "underground_ores"
+}

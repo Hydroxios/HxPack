@@ -168,4 +168,9 @@ ServerEvents.recipes(e => {
         C: "create:brass_casing"
     })
 
+    //Rose Quartz : plus de craft quartz + redstone, il faut aller au Crystalline Chasm (Nether, Biomes O' Plenty)
+    e.remove({ id: "create:crafting/materials/rose_quartz" })
+    e.shapeless("create:rose_quartz", ["biomesoplenty:rose_quartz_chunk"]).id("hxpack:create/rose_quartz_from_chunk")
+    e.shapeless("4x create:rose_quartz", ["biomesoplenty:rose_quartz_block"]).id("hxpack:create/rose_quartz_from_block")
+
 })

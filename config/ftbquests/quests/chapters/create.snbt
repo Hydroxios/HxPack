@@ -297,7 +297,11 @@
 			y: -5.0d
 		}
 		{
-			description: ["Fabrique un Electron Tube. Il sert aux contrôles avancés, aux tableaux d'affichage et aux mécanismes de précision."]
+			description: [
+				"Fabrique un Electron Tube. Il sert aux contrôles avancés, aux tableaux d'affichage et aux mécanismes de précision."
+				""
+				"Le quartz rose ne se crafte plus : récolte celui du Crystalline Chasm, un biome du Nether (Nature's Compass aide à le trouver), puis convertis-le en quartz rose de Create."
+			]
 			id: "726963C2CA1CDD2A"
 			tasks: [{
 				id: "3B412C357DBF8604"

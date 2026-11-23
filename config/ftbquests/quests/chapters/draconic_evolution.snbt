@@ -9,7 +9,12 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Mine and process Draconium, the foundation of every Draconic Evolution tier."]
+			dependencies: [
+				"3F283F0EDF3B8CC2"
+				"5D6B38E502F73827"
+				"2C9ADB8AE8AC59B0"
+			]
+			description: ["Mine and process Draconium, the foundation of every Draconic Evolution tier. Draconium Dust no longer smelts: infuse it with Refined Obsidian in a Metallurgic Infuser. The Draconium Core needs an Ultimate Control Circuit and End Steel, and the Fusion Crafting Core needs Antimatter Pellets from the SPS."]
 			id: "23CEB487FD0FA9D2"
 			tasks: [{
 				id: "46313C7B2FA4C568"

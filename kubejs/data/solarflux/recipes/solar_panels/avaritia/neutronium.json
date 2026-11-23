@@ -1,0 +1,25 @@
+{
+  "type": "avaritia:shaped_table",
+  "category": "misc",
+  "key": {
+    "n": { "item": "avaritia:neutron_ingot" },
+    "c": { "item": "avaritia:crystal_matrix_ingot" },
+    "g": { "item": "avaritia:neutron_nugget" },
+    "p": { "item": "avaritia:neutron_pile" },
+    "i": { "item": "avaritia:infinity_catalyst" },
+    "s": { "item": "solarflux:sp_de.chaotic" }
+  },
+  "pattern": [
+    "  nn nn  ",
+    " nccsccn ",
+    "nc  g  cn",
+    "nc ppp cn",
+    " sgpipgs ",
+    "nc ppp cn",
+    "nc  g  cn",
+    " nccsccn ",
+    "  nn nn  "
+  ],
+  "result": { "item": "solarflux:sp_avaritia.neutronium", "count": 2 },
+  "tier": 4
+}

@@ -1,0 +1,46 @@
+{
+  "type": "avaritia:shaped_table",
+  "category": "misc",
+  "key": {
+    "n": {
+      "item": "avaritia:neutron_ingot"
+    },
+    "c": {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    "g": {
+      "item": "avaritia:neutron_nugget"
+    },
+    "p": {
+      "item": "avaritia:neutron_pile"
+    },
+    "F": {
+      "item": "solarflux:sp_avaritia.neutronium"
+    },
+    "i": {
+      "item": "avaritia:infinity_ingot"
+    },
+    "s": {
+      "item": "avaritia:neutron"
+    },
+    "X": {
+      "item": "hxpack:creative_composite"
+    }
+  },
+  "pattern": [
+    "  nnXnn  ",
+    " nccsccn ",
+    "nc  g  cn",
+    "nc pip cn",
+    "XsgiFigsX",
+    "nc pip cn",
+    "nc  g  cn",
+    " nccsccn ",
+    "  nnXnn  "
+  ],
+  "result": {
+    "item": "solarflux:sp_avaritia.infinity",
+    "count": 3
+  },
+  "tier": 4
+}

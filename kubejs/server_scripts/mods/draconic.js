@@ -9,6 +9,10 @@ ServerEvents.recipes(e => {
     e.remove({ id: 'enderio:smelting/draconicevolution/components/draconium_ingot_from_dust' })
     e.remove({ id: 'enderio:smelting/draconicevolution/components/draconium_ingot_from_ore' })
     e.remove({ id: 'mysticalagriculture:essence/draconicevolution/draconium_ingot' })
+    //Lingot de More Mekanism Processing : même chemin que celui de DE (pas de four)
+    e.remove({ id: 'moremekanismprocessing:processing/draconium/ingot/from_dust_smelting' })
+    e.remove({ id: 'moremekanismprocessing:processing/draconium/ingot/from_dust_blasting' })
+    e.remove({ id: 'enderio:smelting/moremekanismprocessing/processing/draconium/ingot/from_dust_smelting' })
 
     //Draconium Core (Ultimate Control Circuit + End Steel)
     e.shaped('draconicevolution:draconium_core', ['EDE', 'DUD', 'EDE'], {

@@ -121,6 +121,17 @@
         "value": 1024
       }
     },
+    "projectexpansion:sun_exposure_protection": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
     "forge:entity_reach": {
       "enabled": false,
       "min": {

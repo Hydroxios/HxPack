@@ -401,6 +401,10 @@
 		#ProjectE-Integration Recipe Mapper for Chipped Alchemy Bench Mapper. Required Mods: [chipped]
 		enabled = true
 
+	[CraftingMapper.ProjectExpansionRefiningMapper]
+		#Maps EMC Refinery recipes from Project Expansion.
+		enabled = true
+
 [APICustomEMCMapper]
 
 	[APICustomEMCMapper.priority]

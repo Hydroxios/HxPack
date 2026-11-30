@@ -48,7 +48,12 @@
 		}
 	]
 	order_index: 5
-	quest_links: [ ]
+	quest_links: [{
+		id: "220AFD352C7154A8"
+		linked_quest: "437B0590F6D9FCBE"
+		x: -1.0d
+		y: -1.5d
+	}]
 	quests: [
 		{
 			dependencies: ["57864D26C9FD4929"]

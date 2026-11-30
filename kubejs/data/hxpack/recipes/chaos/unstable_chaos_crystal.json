@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "slurry",
+  "input": {
+    "amount": 200,
+    "slurry": "hxpack:clean_chaos"
+  },
+  "output": {
+    "item": "hxpack:unstable_chaos_crystal"
+  }
+}

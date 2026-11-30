@@ -1,0 +1,175 @@
+{
+  "name": {
+    "text": "Chaos Condenser"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/chaos_condenser"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "crystal",
+      "mode": "input",
+      "filter": [
+        "hxpack:bound_chaos_crystal"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "singularity",
+      "mode": "input",
+      "filter": [
+        "ae2:singularity"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output",
+      "filter": [
+        "hxpack:chaos_dust"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "antimatter",
+      "mode": "input",
+      "capacity": 10000,
+      "max_output": 0,
+      "filter": [
+        "hxpack:liquid_antimatter"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 100000000,
+      "max_input": 1000000,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/chaos_condenser_background.png",
+      "width": 256,
+      "height": 240
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 211
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 84,
+      "y": 11,
+      "text": {
+        "text": "Chaos Condenser",
+        "color": "#FF8C2A"
+      }
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 12,
+      "y": 53,
+      "texture_empty": "hxpack:textures/gui/chaos_gui_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/chaos_gui_energy_full.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 109,
+      "y": 74,
+      "texture_empty": "hxpack:textures/gui/chaos_gui_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/chaos_gui_progress_full.png"
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 158,
+      "y": 96
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/chaos_gui_inventory.png",
+      "x": 47,
+      "y": 156
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 16,
+      "y": 35,
+      "text": {
+        "text": "FE",
+        "color": "#E04A30"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 52,
+      "y": 35,
+      "text": {
+        "text": "Crystal",
+        "color": "#FFB040"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 44,
+      "y": 79,
+      "text": {
+        "text": "Singularity",
+        "color": "#E04A30"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 152,
+      "y": 35,
+      "text": {
+        "text": "Output",
+        "color": "#FFC860"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 194,
+      "y": 35,
+      "text": {
+        "text": "Antimatter",
+        "color": "#C878F0"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "crystal",
+      "texture": "hxpack:textures/gui/chaos_gui_seed.png",
+      "x": 61,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "singularity",
+      "texture": "hxpack:textures/gui/chaos_gui_slot.png",
+      "x": 61,
+      "y": 97
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "texture": "hxpack:textures/gui/chaos_gui_output.png",
+      "x": 158,
+      "y": 69
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "antimatter",
+      "texture": "hxpack:textures/gui/chaos_gui_tank.png",
+      "x": 210,
+      "y": 53
+    }
+  ]
+}

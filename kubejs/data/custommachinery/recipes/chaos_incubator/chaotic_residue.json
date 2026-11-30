@@ -1,0 +1,40 @@
+{
+  "type": "custommachinery:custom_machine",
+  "machine": "custommachinery:chaos_incubator",
+  "time": 1200,
+  "requirements": [
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "draconicevolution:large_chaos_frag",
+      "amount": 1,
+      "slot": "seed"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "#forge:dusts/draconium",
+      "amount": 16,
+      "slot": "in0"
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "input",
+      "item": "#forge:dusts/draconium_awakened",
+      "amount": 4,
+      "slot": "in1"
+    },
+    {
+      "type": "custommachinery:energy_per_tick",
+      "mode": "input",
+      "amount": 40000
+    },
+    {
+      "type": "custommachinery:item",
+      "mode": "output",
+      "item": "hxpack:chaotic_residue",
+      "amount": 6,
+      "slot": "output"
+    }
+  ]
+}

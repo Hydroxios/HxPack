@@ -1,0 +1,166 @@
+{
+  "name": {
+    "text": "Chaos Incubator"
+  },
+  "appearance": {
+    "custommachinery:block": "hxpack:machine/chaos_incubator"
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "seed",
+      "mode": "input",
+      "capacity": 64,
+      "filter": [
+        "draconicevolution:large_chaos_frag"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "in0",
+      "mode": "input",
+      "filter": [
+        "#forge:dusts/draconium"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "in1",
+      "mode": "input",
+      "filter": [
+        "#forge:dusts/draconium_awakened"
+      ],
+      "whitelist": true
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output",
+      "filter": [
+        "hxpack:chaotic_residue"
+      ],
+      "whitelist": true,
+      "capacity": 64
+    },
+    {
+      "type": "custommachinery:energy",
+      "capacity": 20000000,
+      "max_input": 200000,
+      "max_output": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "hxpack:textures/gui/chaos_incubator_background.png",
+      "width": 256,
+      "height": 240
+    },
+    {
+      "type": "custommachinery:config",
+      "priority": 1,
+      "x": 14,
+      "y": 211
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 86,
+      "y": 11,
+      "text": {
+        "text": "Chaos Incubator",
+        "color": "#FF8C2A"
+      }
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 12,
+      "y": 53,
+      "texture_empty": "hxpack:textures/gui/chaos_gui_energy_empty.png",
+      "texture_filled": "hxpack:textures/gui/chaos_gui_energy_full.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 109,
+      "y": 74,
+      "texture_empty": "hxpack:textures/gui/chaos_gui_progress_empty.png",
+      "texture_filled": "hxpack:textures/gui/chaos_gui_progress_full.png"
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 189,
+      "y": 96
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "texture": "hxpack:textures/gui/chaos_gui_inventory.png",
+      "x": 47,
+      "y": 156
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 16,
+      "y": 35,
+      "text": {
+        "text": "FE",
+        "color": "#E04A30"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 59,
+      "y": 35,
+      "text": {
+        "text": "Seed",
+        "color": "#FFB040"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 55,
+      "y": 79,
+      "text": {
+        "text": "Inputs",
+        "color": "#E04A30"
+      }
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 182,
+      "y": 35,
+      "text": {
+        "text": "Output",
+        "color": "#FFC860"
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "seed",
+      "texture": "hxpack:textures/gui/chaos_gui_seed.png",
+      "x": 61,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "in0",
+      "texture": "hxpack:textures/gui/chaos_gui_slot.png",
+      "x": 52,
+      "y": 97
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "in1",
+      "texture": "hxpack:textures/gui/chaos_gui_slot.png",
+      "x": 70,
+      "y": 97
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "texture": "hxpack:textures/gui/chaos_gui_output.png",
+      "x": 189,
+      "y": 69
+    }
+  ]
+}

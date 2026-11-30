@@ -104,7 +104,7 @@
 		}
 		{
 			dependencies: ["669D006282C8C6DA"]
-			description: ["Chaotic fusion: 1 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			description: ["Ultimate Crafting Table (9x9) recipe: 2 Creative Composites, 2 Refined Storage Composites and wireless parts. See JEI for the recipe."]
 			id: "5E9AE2342391C996"
 			tasks: [{
 				id: "22B856C9484C25A4"
@@ -117,7 +117,7 @@
 		}
 		{
 			dependencies: ["669D006282C8C6DA"]
-			description: ["Chaotic fusion: 4 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			description: ["Ultimate Crafting Table (9x9) recipe: 2 Creative Composites, 2 Draconic Composites, a reactor core and chaotic parts. See JEI for the recipe."]
 			id: "01B486D2907B31BE"
 			tasks: [{
 				id: "4411E2258194C497"
@@ -130,7 +130,7 @@
 		}
 		{
 			dependencies: ["669D006282C8C6DA"]
-			description: ["Chaotic fusion: 4 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			description: ["Ultimate Crafting Table (9x9) recipe: 2 Creative Composites, 2 Botania Composites, fabulous pools and dragonstone. See JEI for the recipe."]
 			id: "68D603D391EAEF4A"
 			tasks: [{
 				id: "7238888ECF213DF2"
@@ -143,7 +143,7 @@
 		}
 		{
 			dependencies: ["669D006282C8C6DA"]
-			description: ["Chaotic fusion: 8 Creative Composite(s), the base item, 2 branch composites and 1 Infinity Ingot. See JEI for the recipe."]
+			description: ["Ultimate Crafting Table (9x9) recipe: 2 Creative Composites, 2 Refined Storage Composites and 8 Creative Controllers (2 Creative Composites each). See JEI for the recipe."]
 			id: "43417F10A0508E1F"
 			tasks: [{
 				id: "2C5006A0FE3B1D1C"
@@ -179,6 +179,98 @@
 			title: "Creative Source Jar"
 			x: -3.0d
 			y: 4.0d
+		}
+		{
+			description: ["Each cycle consumes a Large Chaos Fragment as seed, plus 16 draconium dust, 4 awakened draconium dust and 40k FE/t, and gives 6 Chaotic Residue. Awakened draconium dust comes from crushing awakened ingots in a Mekanism Crusher."]
+			id: "6C733D8FBE42C119"
+			size: 1.5d
+			tasks: [{
+				id: "40F17BF6BF42D0F0"
+				item: {
+					Count: 1
+					id: "custommachinery:custom_machine_item"
+					tag: {
+						machine: "custommachinery:chaos_incubator"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "Chaos Incubator"
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6C733D8FBE42C119"]
+			description: ["Dissolve it in a Chemical Dissolution Chamber with sulfuric acid, wash the slurry, then crystallize it."]
+			id: "7C92E083BC831A22"
+			tasks: [{
+				id: "73902145B5DE4DEA"
+				item: "hxpack:chaotic_residue"
+				type: "item"
+			}]
+			title: "Chaotic Residue"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7C92E083BC831A22"]
+			description: ["Bind it in a tier 5 Blood Altar (50,000 LP)."]
+			id: "28070A90F12CD8DA"
+			tasks: [{
+				id: "417219D8E44C7809"
+				item: "hxpack:unstable_chaos_crystal"
+				type: "item"
+			}]
+			title: "Unstable Chaos Crystal"
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["28070A90F12CD8DA"]
+			description: ["Feed it to a Chaos Condenser."]
+			id: "14B480220886265F"
+			tasks: [{
+				id: "66853DD345560674"
+				item: "hxpack:bound_chaos_crystal"
+				type: "item"
+			}]
+			title: "Bound Chaos Crystal"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["14B480220886265F"]
+			description: ["Only works in the End. Each cycle eats a Bound Chaos Crystal, an AE2 Singularity, 250 mB of Liquid Antimatter and 100k FE/t, and gives Chaos Dust."]
+			id: "1E9C85ECF0BCA0AB"
+			size: 1.5d
+			tasks: [{
+				id: "4476A785FE0720C5"
+				item: {
+					Count: 1
+					id: "custommachinery:custom_machine_item"
+					tag: {
+						machine: "custommachinery:chaos_condenser"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "Chaos Condenser"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			description: ["Feed 4 Chaos Dust and 250 mB of antimatter to an Antiprotonic Nucleosynthesizer. Each incubator cycle gives back 1.5 large fragments for the one it eats. About 33 large fragments make one Creative Composite."]
+			id: "2A69A40E32702496"
+			tasks: [{
+				id: "4D4032DB789EA627"
+				item: "draconicevolution:large_chaos_frag"
+				type: "item"
+			}]
+			title: "Renewable Chaos"
+			x: 6.0d
+			y: 5.0d
 		}
 	]
 	title: "Creative"

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "hxpack:block/machine/chaos_incubator_front",
+    "side": "hxpack:block/machine/chaos_incubator_side",
+    "top": "hxpack:block/machine/chaos_machine_top",
+    "particle": "hxpack:block/machine/chaos_incubator_side"
+  }
+}

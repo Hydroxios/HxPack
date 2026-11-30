@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:dissolution",
+  "gasInput": {
+    "amount": 1,
+    "gas": "mekanism:sulfuric_acid"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "hxpack:chaotic_residue"
+    }
+  },
+  "output": {
+    "amount": 200,
+    "chemicalType": "slurry",
+    "slurry": "hxpack:dirty_chaos"
+  }
+}

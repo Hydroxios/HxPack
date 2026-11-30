@@ -99,6 +99,22 @@
     {
       "item": "moremekanismprocessing:platinum_nugget",
       "emc": 456
+    },
+    {
+      "item": "hxpack:chaotic_residue",
+      "emc": 0
+    },
+    {
+      "item": "hxpack:unstable_chaos_crystal",
+      "emc": 0
+    },
+    {
+      "item": "hxpack:bound_chaos_crystal",
+      "emc": 0
+    },
+    {
+      "item": "hxpack:chaos_dust",
+      "emc": 0
     }
   ]
 }

@@ -2,7 +2,7 @@
 // the ore itself with Silk Touch. Replaces the "drops itself" table KubeJS generates for the blocks.
 ServerEvents.blockLootTables(e => {
     global.hxOreBlocks.forEach(b => {
-        let o = b.ore
+        const o = b.ore
         e.addBlock(`hxpack:${b.block}`, table => {
             table.addPool(pool => {
                 pool.addEntry({
@@ -32,5 +32,5 @@ ServerEvents.blockLootTables(e => {
 })
 
 ServerEvents.recipes(e => {
-    global.hxOreBlocks.forEach(b => e.smelting(`hxpack:${b.ore.id}`, `hxpack:${b.block}`))
+    global.hxOreBlocks.forEach(b => e.smelting(`hxpack:${b.ore.id}`, `hxpack:${b.block}`).id(`hxpack:ores/smelting/${b.block}`))
 })

@@ -1,9 +1,9 @@
-// Graines de tier : chaque graine pousse l'essence de son tier.
-// Crops définis dans config/mysticalcustomization/crops (recettes par défaut désactivées).
-// Infusion Altar : graine du tier précédent au centre, 4 blocs d'essence du tier visé + 4 du tier précédent.
+// Tier seeds: each seed grows the essence of its tier.
+// Crops defined in config/mysticalcustomization/crops (default recipes disabled).
+// Infusion Altar: seed of the previous tier in the center, 4 essence blocks of the target tier + 4 of the previous one.
 
 const TIER_SEEDS = [
-    // [graine, graine précédente, bloc visé, bloc précédent]
+    // [seed, previous seed, target block, previous block]
     ['prudentium', 'inferium', 'mysticalagriculture:prudentium_block', 'mysticalagriculture:inferium_block'],
     ['tertium', 'prudentium', 'mysticalagriculture:tertium_block', 'mysticalagriculture:prudentium_block'],
     ['imperium', 'tertium', 'mysticalagriculture:imperium_block', 'mysticalagriculture:tertium_block'],
@@ -22,7 +22,7 @@ const TIER_SEEDS = [
 
 ServerEvents.recipes(e => {
     TIER_SEEDS.forEach(([seed, previous, block, previousBlock]) => {
-        let ingredients = []
+        const ingredients = []
         for (let i = 0; i < 4; i++) {
             ingredients.push({ item: block })
             ingredients.push({ item: previousBlock })

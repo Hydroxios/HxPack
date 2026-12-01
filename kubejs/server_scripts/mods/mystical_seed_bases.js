@@ -1,11 +1,8 @@
-// Graines de ressources : la graine du tier remplace la Prosperity Seed Base au centre de l'Infusion Altar.
-// Ex. graine de Diamond (tier 5) = graine de Supremium au centre, 4 diamants + 4 essences Supremium autour.
-// Les graines de tier (mystical_tier_seeds.js), la graine d'Inferium et les graines de mobs ne sont pas concernées.
-// Les crops Mystical Customization ont "recipes": { "infusion": false } pour ne pas garder la recette dynamique.
-
-const MysticalCropRegistry = Java.loadClass(
-    "com.blakebr0.mysticalagriculture.registry.CropRegistry"
-);
+// Resource seeds: the tier seed replaces the Prosperity Seed Base in the center of the Infusion Altar.
+// E.g. Diamond seed (tier 5) = Supremium seed in the center, 4 diamonds + 4 Supremium essences around it.
+// Tier seeds (mystical_tier_seeds.js), the Inferium seed and mob seeds are left alone.
+// Mystical Customization crops have "recipes": { "infusion": false } so the dynamic recipe is not kept.
+const MysticalCropRegistry = Java.loadClass('com.blakebr0.mysticalagriculture.registry.CropRegistry')
 
 const SEED_BASE_BY_TIER = {
     1: 'mysticalagriculture:inferium_seeds',
@@ -28,7 +25,7 @@ const SEED_BASE_EXCLUDED = [
 ]
 
 ServerEvents.recipes(e => {
-    // Graine d'Inferium : Prosperity Seed Base au lieu des graines de blé
+    // Inferium seed: Prosperity Seed Base instead of wheat seeds
     e.remove({ id: 'mysticalagriculture:inferium_seeds' })
     e.shaped('mysticalagriculture:inferium_seeds', ['EEE', 'ESE', 'EEE'], {
         E: 'mysticalagriculture:inferium_essence',

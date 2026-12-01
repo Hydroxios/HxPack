@@ -1,4 +1,4 @@
-// Renewable chaos chain (items and slurries: startup_scripts/chaos.js).
+// Renewable chaos chain (items: startup_scripts/items.js, slurries: startup_scripts/mekanism.js).
 // 1. Chaos Incubator (eats a large fragment) -> 6 Chaotic Residue (data/custommachinery/recipes/chaos_incubator)
 // 2. Mekanism dissolution/washing/crystal   -> Unstable Chaos Crystal (data/hxpack/recipes/chaos)
 // 3. Blood Altar tier 5                     -> Bound Chaos Crystal

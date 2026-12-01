@@ -1,6 +1,6 @@
 // Progression loot: the player reaches the Nether before the Overworld and
 // must be able to build a Nether portal without relying on a lucky structure.
-ServerEvents.chestLootTables(event => {
+ServerEvents.chestLootTables(e => {
     const commonFortressChests = [
         // chestLootTables automatically prefixes every path with "chests/".
         'minecraft:nether_bridge',
@@ -45,7 +45,7 @@ ServerEvents.chestLootTables(event => {
     ]
 
     commonFortressChests.forEach(id => {
-        event.modify(id, table => {
+        e.modify(id, table => {
             table.addPool(pool => {
                 pool.setUniformRolls(1, 1)
                 pool.addItem('minecraft:obsidian', 1, [4, 7])
@@ -54,7 +54,7 @@ ServerEvents.chestLootTables(event => {
     })
 
     treasureChests.forEach(id => {
-        event.modify(id, table => {
+        e.modify(id, table => {
             table.addPool(pool => {
                 pool.setUniformRolls(1, 1)
                 pool.addItem('minecraft:obsidian', 1, [10, 16])
@@ -65,8 +65,8 @@ ServerEvents.chestLootTables(event => {
 
 // This Moog table is stored at loot_tables/ruined_nether_fortress.json rather
 // than loot_tables/chests/..., so it must use the generic loot-table event.
-ServerEvents.genericLootTables(event => {
-    event.modify('mbs:ruined_nether_fortress', table => {
+ServerEvents.genericLootTables(e => {
+    e.modify('mbs:ruined_nether_fortress', table => {
         table.addPool(pool => {
             pool.setUniformRolls(1, 1)
             pool.addItem('minecraft:obsidian', 1, [4, 7])

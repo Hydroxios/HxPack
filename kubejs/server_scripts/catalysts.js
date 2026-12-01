@@ -1,4 +1,4 @@
-// Cross-branch catalysts and Convergence Cores (items: startup_scripts/catalysts.js).
+// Cross-branch catalysts and Convergence Cores (items: startup_scripts/items.js).
 // Each recipe uses a machine from one mod and materials from the other.
 // Two catalysts live as data files because their machine copies are generated from them
 // (tools/build_catalyst_automation.py):
@@ -290,8 +290,8 @@ ServerEvents.recipes(e => {
 })
 
 // Extended Crafting tables ignore keepIngredient: give the composites back.
-ServerEvents.afterRecipes(event => {
-    event.forEachRecipe({ id: /^hxpack:convergence\// }, recipe => {
+ServerEvents.afterRecipes(e => {
+    e.forEachRecipe({ id: /^hxpack:convergence\// }, recipe => {
         recipe.setTransformer((column, row, stack) => {
             if (stack.id.endsWith('_composite')) return stack.copyWithCount(1)
             return stack.hasCraftingRemainingItem() ? stack.getCraftingRemainingItem() : Item.empty

@@ -1,127 +1,84 @@
 ServerEvents.recipes(e => {
-
-    //Holy Water
+    // Holy Water
     e.custom({
         "type": "create:mixing",
         "ingredients": [
-            {
-                "item": "thermal:gold_dust"
-            },
-            {
-                "amount": 250,
-                "fluid": "minecraft:water"
-            }
+            { "item": "thermal:gold_dust" },
+            { "amount": 250, "fluid": "minecraft:water" }
         ],
         "results": [
-            {
-                "amount": 250,
-                "fluid": "hxpack:holy_water"
-            }
+            { "amount": 250, "fluid": "hxpack:holy_water" }
         ]
-    })
+    }).id('hxpack:create/mixing/holy_water')
 
-    //Holystone
+    // Holystone
     e.custom({
         "type": "create:mixing",
         "ingredients": [
-            {
-                "item": "minecraft:stone"
-            },
-            {
-                "amount": 10,
-                "fluid": "hxpack:holy_water"
-            }
+            { "item": "minecraft:stone" },
+            { "amount": 10, "fluid": "hxpack:holy_water" }
         ],
         "results": [
-            {
-                "item": "aether:holystone"
-            }
+            { "item": "aether:holystone" }
         ]
-    })
+    }).id('hxpack:create/mixing/holystone')
 
-    //Furnace
-    e.shaped("minecraft:furnace", ["SSS", "S S", "SSS"], {S: "aether:holystone"})
+    // Furnace
+    e.shaped('minecraft:furnace', ['SSS', 'S S', 'SSS'], {
+        S: 'aether:holystone'
+    }).id('hxpack:minecraft/furnace_from_holystone')
 
-    //Liquid Source (version Create, la centrifugeuse Thermal rend 500 mB)
+    // Liquified Source (Create version, the Thermal centrifuge gives 500 mB)
     e.custom({
         "type": "create:mixing",
         "ingredients": [
-            {
-                "tag": "forge:gems/source"
-            },
-            {
-                "amount": 250,
-                "fluid": "minecraft:water"
-            }
+            { "tag": "forge:gems/source" },
+            { "amount": 250, "fluid": "minecraft:water" }
         ],
         "results": [
-            {
-                "amount": 250,
-                "fluid": "hxpack:source"
-            }
+            { "amount": 250, "fluid": "hxpack:source" }
         ]
-    })
+    }).id('hxpack:create/mixing/source')
 
-    //Andesite Alloy (le démarrage passe par l'Enchanting Apparatus, voir ars.js)
+    // Andesite Alloy (the bootstrap goes through the Enchanting Apparatus, see ars.js)
     e.custom({
         "type": "create:mixing",
         "ingredients": [
-            {
-                "item": "minecraft:andesite"
-            },
-            {
-                "tag": "forge:nuggets/iron"
-            },
-            {
-                "amount": 25,
-                "fluid": "hxpack:source"
-            }
+            { "item": "minecraft:andesite" },
+            { "tag": "forge:nuggets/iron" },
+            { "amount": 25, "fluid": "hxpack:source" }
         ],
         "results": [
-            {
-                "item": "create:andesite_alloy"
-            }
+            { "item": "create:andesite_alloy" }
         ]
-    })
+    }).id('hxpack:create/mixing/andesite_alloy')
 
-    //Brass
+    // Brass
     e.custom({
         "type": "create:mixing",
         "heatRequirement": "heated",
         "ingredients": [
-            {
-                "tag": "forge:ingots/copper"
-            },
-            {
-                "tag": "forge:ingots/zinc"
-            },
-            {
-                "amount": 50,
-                "fluid": "hxpack:source"
-            }
+            { "tag": "forge:ingots/copper" },
+            { "tag": "forge:ingots/zinc" },
+            { "amount": 50, "fluid": "hxpack:source" }
         ],
         "results": [
-            {
-                "count": 2,
-                "item": "create:brass_ingot"
-            }
+            { "count": 2, "item": "create:brass_ingot" }
         ]
-    })
+    }).id('hxpack:create/mixing/brass_ingot')
 
-    //Blaze Burner
-    e.shaped("create:empty_blaze_burner", ["IFI", "IAI", " I "], {
-        I: "#forge:plates/iron",
-        A: "#forge:netherrack",
-        F: "ars_nouveau:fire_essence"
-    })
+    // Blaze Burner
+    e.shaped('create:empty_blaze_burner', ['IFI', 'IAI', ' I '], {
+        I: '#forge:plates/iron',
+        A: '#forge:netherrack',
+        F: 'ars_nouveau:fire_essence'
+    }).id('hxpack:create/empty_blaze_burner')
 
-    //Precision Mechanism (étape de remplissage en source à chaque boucle)
+    // Precision Mechanism (a Source filling step on every loop)
     const incomplete = { "item": "create:incomplete_precision_mechanism" }
     e.custom({
         "type": "create:sequenced_assembly",
-        "ingredient": {
-            "tag": "forge:plates/gold"
-        },
+        "ingredient": { "tag": "forge:plates/gold" },
         "loops": 5,
         "results": [
             { "chance": 120.0, "item": "create:precision_mechanism" },
@@ -157,20 +114,19 @@ ServerEvents.recipes(e => {
             }
         ],
         "transitionalItem": incomplete
-    })
+    }).id('hxpack:create/sequenced_assembly/precision_mechanism')
 
-    //Mechanical Arm
-    e.shaped("create:mechanical_arm", ["LLA", "LM ", "IC "], {
-        L: "#forge:plates/brass",
-        A: "create:andesite_alloy",
-        M: "ars_nouveau:manipulation_essence",
-        I: "create:precision_mechanism",
-        C: "create:brass_casing"
-    })
+    // Mechanical Arm
+    e.shaped('create:mechanical_arm', ['LLA', 'LM ', 'IC '], {
+        L: '#forge:plates/brass',
+        A: 'create:andesite_alloy',
+        M: 'ars_nouveau:manipulation_essence',
+        I: 'create:precision_mechanism',
+        C: 'create:brass_casing'
+    }).id('hxpack:create/mechanical_arm')
 
-    //Rose Quartz : plus de craft quartz + redstone, il faut aller au Crystalline Chasm (Nether, Biomes O' Plenty)
-    e.remove({ id: "create:crafting/materials/rose_quartz" })
-    e.shapeless("create:rose_quartz", ["biomesoplenty:rose_quartz_chunk"]).id("hxpack:create/rose_quartz_from_chunk")
-    e.shapeless("4x create:rose_quartz", ["biomesoplenty:rose_quartz_block"]).id("hxpack:create/rose_quartz_from_block")
-
+    // Rose Quartz: no more quartz + redstone craft, it comes from the Crystalline Chasm (Nether, Biomes O' Plenty)
+    e.remove({ id: 'create:crafting/materials/rose_quartz' })
+    e.shapeless('create:rose_quartz', ['biomesoplenty:rose_quartz_chunk']).id('hxpack:create/rose_quartz_from_chunk')
+    e.shapeless('4x create:rose_quartz', ['biomesoplenty:rose_quartz_block']).id('hxpack:create/rose_quartz_from_block')
 })

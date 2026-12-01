@@ -18,13 +18,13 @@ global.hxOres = [
 global.hxOreBlocks = []
 global.hxOres.forEach(o => {
     global.hxOreBlocks.push({ block: `${o.id}_ore`, name: `${o.name} Ore`, sound: o.sound, ore: o })
-    let variants = o.variants || []
+    const variants = o.variants || []
     variants.forEach(v => global.hxOreBlocks.push({ block: `${v.prefix}_${o.id}_ore`, name: `${v.name} ${o.name} Ore`, sound: v.sound, ore: o }))
 })
 
 StartupEvents.registry('block', e => {
     global.hxOreBlocks.forEach(b => {
-        let o = b.ore
+        const o = b.ore
         e.create(`hxpack:${b.block}`)
             .displayName(b.name)
             .textureAll(`hxpack:block/ore/${b.block}`)

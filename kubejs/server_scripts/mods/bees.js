@@ -1,30 +1,30 @@
-ServerEvents.recipes((e) => {
-    e.forEachRecipe({ type: "productivebees:centrifuge" }, (r) => {
-        const jsonRecipe = r.json;
-        const outputs = jsonRecipe && jsonRecipe.get("outputs")
+// Productive Bees centrifuge: every output is guaranteed (chances removed).
+ServerEvents.recipes(e => {
+    e.forEachRecipe({ type: 'productivebees:centrifuge' }, recipe => {
+        const json = recipe.json
+        const outputs = json && json.get('outputs')
 
         if (!outputs || !outputs.isJsonArray()) {
-            console.warn(`[bees.js] Recette centrifuge ignorée (outputs manquant) : ${r.getId()}`)
+            console.warn(`[bees.js] Centrifuge recipe skipped (no outputs): ${recipe.getId()}`)
             return
         }
 
-        e.remove({id: r.getId()})
-        const newOutputs = []
+        e.remove({ id: recipe.getId() })
 
+        const newOutputs = []
         outputs.getAsJsonArray().forEach(o => {
             const output = o.getAsJsonObject().deepCopy()
-            output.remove("chance")
+            output.remove('chance')
             newOutputs.push(output)
         })
 
         const newRecipe = {
-            "type": "productivebees:centrifuge",
-            "ingredient": jsonRecipe.get("ingredient"),
-            "outputs": newOutputs
+            type: 'productivebees:centrifuge',
+            ingredient: json.get('ingredient'),
+            outputs: newOutputs
         }
+        if (json.get('fluid')) newRecipe.fluid = json.get('fluid')
 
-        if(jsonRecipe.get("fluid")) newRecipe.fluid = jsonRecipe.get("fluid")
-
-        e.custom(newRecipe)
+        e.custom(newRecipe).id('hxpack:productivebees/centrifuge/' + String(recipe.getId()).replace(':', '/'))
     })
 })

@@ -4,7 +4,7 @@
 // 3. Blood Altar tier 5                     -> Bound Chaos Crystal
 // 4. Chaos Condenser, End only              -> Chaos Dust        (data/custommachinery/recipes/chaos_condenser)
 // 5. Antiprotonic Nucleosynthesizer          -> Large Chaos Fragment (data/hxpack/recipes/chaos)
-// 1 fragment in -> 6 residue -> 6 dust -> 1.5 fragments out: +0.5 fragment per incubator cycle.
+// 1 fragment in -> 6 residue -> 6 dust -> 2 fragments out (3 dust each): +1 fragment per incubator cycle.
 ServerEvents.recipes(e => {
     const id = name => `hxpack:chaos/${name}`
 

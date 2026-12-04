@@ -261,7 +261,7 @@
 			y: 3.5d
 		}
 		{
-			description: ["Feed 4 Chaos Dust and 250 mB of antimatter to an Antiprotonic Nucleosynthesizer. Each incubator cycle gives back 1.5 large fragments for the one it eats. About 33 large fragments make one Creative Composite."]
+			description: ["Feed 3 Chaos Dust and 250 mB of antimatter to an Antiprotonic Nucleosynthesizer. Each incubator cycle gives back 2 large fragments for the one it eats. About 33 large fragments make one Creative Composite."]
 			id: "2A69A40E32702496"
 			tasks: [{
 				id: "4D4032DB789EA627"

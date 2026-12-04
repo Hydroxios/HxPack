@@ -6,7 +6,7 @@
     "gas": "mekanism:antimatter"
   },
   "itemInput": {
-    "amount": 4,
+    "amount": 3,
     "ingredient": {
       "item": "hxpack:chaos_dust"
     }

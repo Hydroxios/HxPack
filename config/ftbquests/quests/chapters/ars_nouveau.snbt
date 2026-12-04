@@ -10,6 +10,10 @@
 	quests: [
 		{
 			dependencies: ["1D77DEFA50BCBF05"]
+			description: [
+				"Trouve une forêt d'&dArchebois&r et récolte ses bûches. N'importe quelle couleur fera l'affaire."
+				"&7Ces arbres colorés poussent dans des forêts magiques bien reconnaissables."
+			]
 			id: "518DC23F18BABF68"
 			rewards: [{
 				count: 16
@@ -26,9 +30,10 @@
 						"ftbfiltersystem:filter": "item_tag(forge:logs/archwood)"
 					}
 				}
-				title: "Archwood"
+				title: "Bûche d'Archebois"
 				type: "item"
 			}]
+			title: "Le Bois d'Archebois"
 			x: 0.0d
 			y: 1.0d
 		}
@@ -36,6 +41,10 @@
 			dependencies: [
 				"518DC23F18BABF68"
 				"1AADB59883E750DC"
+			]
+			description: [
+				"La &dChambre d'Imprégnation&r infuse des objets avec de la &bSource&r. Mets-y de l'améthyste pour obtenir tes premières &bGemmes de Source&r."
+				"&7Place des piédestaux autour pour réaliser des recettes plus avancées."
 			]
 			id: "5FFD47F4989242FB"
 			rewards: [{
@@ -49,11 +58,13 @@
 				item: "ars_nouveau:imbuement_chamber"
 				type: "item"
 			}]
+			title: "La Chambre d'Imprégnation"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["5FFD47F4989242FB"]
+			description: ["La &bGemme de Source&r est le matériau de base de presque toutes les recettes d'Ars Nouveau."]
 			id: "39F8592F530D34AC"
 			rewards: [{
 				count: 8
@@ -66,6 +77,7 @@
 				item: "ars_nouveau:source_gem"
 				type: "item"
 			}]
+			title: "La Gemme de Source"
 			x: 0.0d
 			y: 3.0d
 		}
@@ -73,6 +85,10 @@
 			dependencies: [
 				"39F8592F530D34AC"
 				"1B3723DB5D336675"
+			]
+			description: [
+				"L'&dAppareil d'Enchantement&r se pose sur un &dCœur Arcanique&r et s'entoure de &dPiédestaux Arcaniques&r. C'est l'atelier principal de la magie d'Ars."
+				"&7Il consomme de la Source : garde des jarres remplies à proximité."
 			]
 			id: "50E391CB0924AE87"
 			rewards: [{
@@ -99,6 +115,7 @@
 					type: "item"
 				}
 			]
+			title: "L'Appareil d'Enchantement"
 			x: -1.0d
 			y: 5.5d
 		}
@@ -107,6 +124,7 @@
 				"39F8592F530D34AC"
 				"5FFD47F4989242FB"
 			]
+			description: ["Une &5essence magique&r créée dans la Chambre d'Imprégnation, liée aux glyphes de protection et de dissipation."]
 			hide_dependency_lines: true
 			id: "0118EB9AE6FE39ED"
 			rewards: [{
@@ -120,6 +138,7 @@
 				item: "ars_nouveau:abjuration_essence"
 				type: "item"
 			}]
+			title: "Essence d'Abjuration"
 			x: 2.0d
 			y: 2.5d
 		}
@@ -128,6 +147,7 @@
 				"39F8592F530D34AC"
 				"5FFD47F4989242FB"
 			]
+			description: ["Une &5essence magique&r créée dans la Chambre d'Imprégnation, liée aux glyphes d'invocation."]
 			hide_dependency_lines: true
 			id: "4694ACB2925B4149"
 			rewards: [{
@@ -141,6 +161,7 @@
 				item: "ars_nouveau:conjuration_essence"
 				type: "item"
 			}]
+			title: "Essence de Conjuration"
 			x: 4.0d
 			y: 2.5d
 		}
@@ -149,6 +170,7 @@
 				"39F8592F530D34AC"
 				"5FFD47F4989242FB"
 			]
+			description: ["Une &fessence élémentaire&r créée dans la Chambre d'Imprégnation, liée aux glyphes de vent et de mouvement."]
 			hide_dependency_lines: true
 			id: "58258F74AEA8492A"
 			rewards: [{
@@ -162,6 +184,7 @@
 				item: "ars_nouveau:air_essence"
 				type: "item"
 			}]
+			title: "Essence d'Air"
 			x: 3.0d
 			y: 4.0d
 		}
@@ -170,6 +193,7 @@
 				"39F8592F530D34AC"
 				"5FFD47F4989242FB"
 			]
+			description: ["Une &2essence élémentaire&r créée dans la Chambre d'Imprégnation, liée aux glyphes de terre et de croissance."]
 			hide_dependency_lines: true
 			id: "7AD259A88768FDCA"
 			rewards: [{
@@ -183,6 +207,7 @@
 				item: "ars_nouveau:earth_essence"
 				type: "item"
 			}]
+			title: "Essence de Terre"
 			x: 3.0d
 			y: 2.0d
 		}
@@ -191,6 +216,7 @@
 				"39F8592F530D34AC"
 				"5FFD47F4989242FB"
 			]
+			description: ["Une &cessence élémentaire&r créée dans la Chambre d'Imprégnation, liée aux glyphes de flammes."]
 			hide_dependency_lines: true
 			id: "684F4674692C9686"
 			rewards: [{
@@ -204,6 +230,7 @@
 				item: "ars_nouveau:fire_essence"
 				type: "item"
 			}]
+			title: "Essence de Feu"
 			x: 2.0d
 			y: 3.5d
 		}
@@ -212,6 +239,7 @@
 				"39F8592F530D34AC"
 				"5FFD47F4989242FB"
 			]
+			description: ["Une &5essence magique&r créée dans la Chambre d'Imprégnation, liée aux glyphes qui déplacent et transforment le monde."]
 			hide_dependency_lines: true
 			id: "2A8A4501B2B08928"
 			rewards: [{
@@ -225,6 +253,7 @@
 				item: "ars_nouveau:manipulation_essence"
 				type: "item"
 			}]
+			title: "Essence de Manipulation"
 			x: 4.0d
 			y: 3.5d
 		}
@@ -233,6 +262,7 @@
 				"39F8592F530D34AC"
 				"5FFD47F4989242FB"
 			]
+			description: ["Une &9essence élémentaire&r créée dans la Chambre d'Imprégnation, liée aux glyphes d'eau et de glace."]
 			hide_dependency_lines: true
 			id: "17D8B09AFA761DB1"
 			rewards: [{
@@ -246,11 +276,13 @@
 				item: "ars_nouveau:water_essence"
 				type: "item"
 			}]
+			title: "Essence d'Eau"
 			x: 3.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["39F8592F530D34AC"]
+			description: ["Le &aLien Agronomique&r produit de la Source à chaque fois qu'une culture ou un arbre pousse autour de lui."]
 			id: "4C9503D8A17A2D6B"
 			rewards: [{
 				count: 4
@@ -263,11 +295,13 @@
 				item: "ars_nouveau:agronomic_sourcelink"
 				type: "item"
 			}]
-			x: -2.5d
+			title: "Le Lien Agronomique"
+			x: -1.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["39F8592F530D34AC"]
+			description: ["Le &cLien Volcanique&r produit de la Source en brûlant les combustibles qu'on lui donne, comme le bois d'archebois."]
 			id: "7CF126C3583823DF"
 			rewards: [{
 				count: 4
@@ -280,28 +314,13 @@
 				item: "ars_nouveau:volcanic_sourcelink"
 				type: "item"
 			}]
-			x: -2.5d
-			y: 4.0d
-		}
-		{
-			dependencies: ["39F8592F530D34AC"]
-			id: "4D2F6186E3A40D6E"
-			rewards: [{
-				count: 4
-				id: "2E77214330212533"
-				item: "ars_nouveau:source_gem"
-				type: "item"
-			}]
-			tasks: [{
-				id: "06F767551D6E0131"
-				item: "ars_nouveau:alchemical_sourcelink"
-				type: "item"
-			}]
+			title: "Le Lien Volcanique"
 			x: -1.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["39F8592F530D34AC"]
+			description: ["Le &dLien Alchimique&r produit de la Source en consommant les potions stockées dans des jarres à proximité."]
 			id: "57401E9B22C62112"
 			rewards: [{
 				count: 4
@@ -314,11 +333,13 @@
 				item: "ars_nouveau:alchemical_sourcelink"
 				type: "item"
 			}]
-			x: -1.5d
-			y: 2.0d
+			title: "Le Lien Alchimique"
+			x: -2.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["39F8592F530D34AC"]
+			description: ["Le &eLien Vital&r produit de la Source quand des animaux se reproduisent ou que des créatures meurent autour de lui."]
 			id: "1B9D34D5C7AA2925"
 			rewards: [{
 				count: 4
@@ -331,11 +352,13 @@
 				item: "ars_nouveau:vitalic_sourcelink"
 				type: "item"
 			}]
+			title: "Le Lien Vital"
 			x: -1.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["39F8592F530D34AC"]
+			description: ["Le &6Lien Mycélien&r produit de la Source en consommant la nourriture qu'on lui donne."]
 			id: "5F816D7C11F6A1FD"
 			rewards: [{
 				count: 4
@@ -348,27 +371,38 @@
 				item: "ars_nouveau:mycelial_sourcelink"
 				type: "item"
 			}]
+			title: "Le Lien Mycélien"
 			x: -2.5d
-			y: 3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["518DC23F18BABF68"]
+			description: [
+				"La &bJarre de Source&r stocke la Source produite par tes liens. Les machines proches viennent y puiser automatiquement."
+				"&7Plus tu en poses, plus ta réserve est grande."
+			]
 			id: "2A2AD8696091FEB9"
 			tasks: [{
 				id: "5842974757522256"
 				item: "ars_nouveau:source_jar"
 				type: "item"
 			}]
+			title: "La Jarre de Source"
 			x: -1.0d
 			y: 1.0d
 		}
 		{
+			description: [
+				"Le &dCarnet Usé&r est le guide d'&5Ars Nouveau&r. Chaque sort, chaque machine et chaque rituel y est expliqué."
+				"&7Garde-le sous la main, tu vas souvent le consulter."
+			]
 			id: "1D77DEFA50BCBF05"
 			tasks: [{
 				id: "00B868DCE5C20E34"
 				item: "ars_nouveau:worn_notebook"
 				type: "item"
 			}]
+			title: "Le Carnet Usé"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -380,6 +414,10 @@
 				"39F8592F530D34AC"
 				"384EE66768D49358"
 				"52BDD8E64927523E"
+			]
+			description: [
+				"Le &dComposite d'Ars Nouveau&r condense toute ta maîtrise de la magie des glyphes."
+				"&7Il te sera indispensable pour l'endgame."
 			]
 			hide_dependency_lines: true
 			id: "3B51278B220A74F4"
@@ -395,55 +433,74 @@
 				item: "hxpack:ars_nouveau_composite"
 				type: "item"
 			}]
+			title: "Composite d'Ars Nouveau"
 			x: 3.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1D77DEFA50BCBF05"]
+			description: [
+				"Ton premier &dGrimoire&r ! Il te permet de composer des sorts à partir des glyphes que tu as appris."
+				"&7Ouvre-le et combine une forme, des effets et des augmentations."
+			]
 			id: "06854475A483016D"
 			tasks: [{
 				id: "19B5E7E1294071FA"
 				item: "ars_nouveau:novice_spell_book"
 				type: "item"
 			}]
+			title: "Le Grimoire du Novice"
 			x: 2.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["06854475A483016D"]
+			description: ["Le &dGrimoire de l'Apprenti&r donne accès aux glyphes de niveau 2 et augmente ta réserve de mana."]
 			id: "7C344710F4DC8BFD"
 			tasks: [{
 				id: "11D9F498B2904880"
 				item: "ars_nouveau:apprentice_spell_book"
 				type: "item"
 			}]
+			title: "Le Grimoire de l'Apprenti"
 			x: 3.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["7C344710F4DC8BFD"]
+			description: ["Le &6Grimoire de l'Archimage&r débloque les glyphes les plus puissants. Tu es maintenant un véritable mage !"]
 			id: "384EE66768D49358"
 			tasks: [{
 				id: "6362017E2AE28981"
 				item: "ars_nouveau:archmage_spell_book"
 				type: "item"
 			}]
+			title: "Le Grimoire de l'Archimage"
 			x: 4.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["39F8592F530D34AC"]
+			description: [
+				"Le &dBrasero Rituel&r permet de lancer des rituels. Pose un rituel dessus, ajoute les ingrédients demandés et active-le."
+				"&7Certains rituels consomment de la Source."
+			]
 			id: "74A34E16CCEB9D78"
 			tasks: [{
 				id: "034E4945AA4C99EC"
 				item: "ars_nouveau:ritual_brazier"
 				type: "item"
 			}]
+			title: "Le Brasero Rituel"
 			x: 1.0d
 			y: 5.5d
 		}
 		{
 			dependencies: ["74A34E16CCEB9D78"]
+			description: [
+				"Ce rituel invoque la redoutable &cChimère Wilden&r. Prépare-toi au combat avant de l'activer !"
+				"&7Vaincre la Chimère te rapporte son Tribut, nécessaire pour les objets les plus avancés."
+			]
 			id: "52BDD8E64927523E"
 			rewards: [{
 				id: "17EE00ED2E90B8AE"
@@ -455,66 +512,78 @@
 				item: "ars_nouveau:ritual_wilden_summon"
 				type: "item"
 			}]
+			title: "L'Appel des Wildens"
 			x: 1.0d
 			y: 6.5d
 		}
 		{
 			dependencies: ["50E391CB0924AE87"]
+			description: ["Le &bRelais&r transporte la Source d'un point à un autre sans fil. Lie-le à ses cibles avec un Parchemin de Dominion."]
 			id: "7D5129D7F0B5C313"
 			tasks: [{
 				id: "2B1CB782B35A65CE"
 				item: "ars_nouveau:relay"
 				type: "item"
 			}]
+			title: "Le Relais"
 			x: -2.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["7D5129D7F0B5C313"]
+			description: ["Le &bRelais Répartiteur&r distribue la Source équitablement entre plusieurs destinations."]
 			id: "401A95117D01E973"
 			tasks: [{
 				id: "1DA60D2FDA7C90C1"
 				item: "ars_nouveau:relay_splitter"
 				type: "item"
 			}]
+			title: "Le Relais Répartiteur"
 			x: -3.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["7D5129D7F0B5C313"]
+			description: ["Le &bRelais de Dépôt&r envoie automatiquement la Source vers les jarres proches."]
 			id: "6A6C8060317DA951"
 			tasks: [{
 				id: "79B2E858D71C66DD"
 				item: "ars_nouveau:relay_deposit"
 				type: "item"
 			}]
+			title: "Le Relais de Dépôt"
 			x: -3.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["7D5129D7F0B5C313"]
+			description: ["Le &bRelais Collecteur&r aspire automatiquement la Source des jarres proches."]
 			id: "74E9B098ABAA0E01"
 			tasks: [{
 				id: "26660DD5B1FFF65A"
 				item: "ars_nouveau:relay_collector"
 				type: "item"
 			}]
+			title: "Le Relais Collecteur"
 			x: -3.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["7D5129D7F0B5C313"]
+			description: ["Le &bRelais de Distorsion&r transmet la Source sur de très longues distances."]
 			id: "0FA3BFDFA10806D1"
 			tasks: [{
 				id: "376CE02C03BBAFDD"
 				item: "ars_nouveau:relay_warp"
 				type: "item"
 			}]
+			title: "Le Relais de Distorsion"
 			x: -2.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["5E05C178095E9F1A"]
+			description: ["Une pièce de l'&dArmure de l'Arcaniste&r, qui augmente ta réserve et ta régénération de mana."]
 			icon_scale: 2.0d
 			id: "4A4EFF5D71CAF16E"
 			shape: "none"
@@ -529,11 +598,13 @@
 				}
 				type: "item"
 			}]
+			title: "La Capuche de l'Arcaniste"
 			x: 6.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["5E05C178095E9F1A"]
+			description: ["Une pièce de l'&dArmure de l'Arcaniste&r, qui augmente ta réserve et ta régénération de mana."]
 			icon_scale: 2.0d
 			id: "07939F9C1F714DCA"
 			shape: "none"
@@ -548,11 +619,13 @@
 				}
 				type: "item"
 			}]
+			title: "La Robe de l'Arcaniste"
 			x: 6.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["5E05C178095E9F1A"]
+			description: ["Une pièce de l'&dArmure de l'Arcaniste&r, qui augmente ta réserve et ta régénération de mana."]
 			icon_scale: 2.0d
 			id: "2D1AD13FA3C09A59"
 			shape: "none"
@@ -567,11 +640,13 @@
 				}
 				type: "item"
 			}]
+			title: "Les Bottes de l'Arcaniste"
 			x: 6.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["50E391CB0924AE87"]
+			description: ["Cultive des &dFleurs de Mage&r pour récolter leurs fibres. Elles servent à tisser l'armure de l'arcaniste."]
 			hide_dependent_lines: true
 			id: "5E05C178095E9F1A"
 			tasks: [{
@@ -579,11 +654,13 @@
 				item: "ars_nouveau:magebloom_crop"
 				type: "item"
 			}]
+			title: "La Fleur de Mage"
 			x: -0.5d
 			y: 6.5d
 		}
 		{
 			dependencies: ["5E05C178095E9F1A"]
+			description: ["Une pièce de l'&dArmure de l'Arcaniste&r, qui augmente ta réserve et ta régénération de mana."]
 			icon_scale: 2.0d
 			id: "405911FCCEB92D73"
 			shape: "none"
@@ -598,6 +675,7 @@
 				}
 				type: "item"
 			}]
+			title: "Les Jambières de l'Arcaniste"
 			x: 6.0d
 			y: 3.5d
 		}

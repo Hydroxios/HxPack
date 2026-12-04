@@ -367,8 +367,8 @@
 				type: "item"
 			}]
 			title: "Runes"
-			x: -8.0d
-			y: 2.0d
+			x: -7.0d
+			y: 5.0d
 		}
 		{
 			description: [
@@ -432,8 +432,8 @@
 				type: "item"
 			}]
 			title: "Corrupti Dust"
-			x: -9.0d
-			y: 2.0d
+			x: -7.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -452,8 +452,8 @@
 				type: "item"
 			}]
 			title: "Dark Rune"
-			x: -8.5d
-			y: 1.0d
+			x: -6.0d
+			y: 4.5d
 		}
 		{
 			description: [
@@ -803,7 +803,7 @@
 			}]
 			title: "Ferrognetic Mixture"
 			x: -5.5d
-			y: 6.0d
+			y: 8.5d
 		}
 		{
 			description: [
@@ -825,7 +825,7 @@
 			}]
 			title: "Darkstone Upgrade"
 			x: -6.5d
-			y: 5.5d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -881,7 +881,7 @@
 			}]
 			title: "Elementarium"
 			x: -6.5d
-			y: 6.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
@@ -906,7 +906,7 @@
 			}]
 			title: "Smelter Prism"
 			x: -5.5d
-			y: 5.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
@@ -923,7 +923,7 @@
 			}]
 			title: "Terrastomp Prism"
 			x: -7.5d
-			y: 6.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
@@ -940,7 +940,7 @@
 			}]
 			title: "Sea Prism"
 			x: -6.5d
-			y: 4.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
@@ -957,7 +957,7 @@
 			}]
 			title: "Whirlwind Prism"
 			x: -7.5d
-			y: 5.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["42062962CCF68910"]
@@ -995,6 +995,7 @@
 			dependencies: [
 				"19D4375DC0B764E7"
 				"42062962CCF68910"
+				"2017365B7644BBC9"
 			]
 			description: [
 				"Dark Rune, Dark Matter, 2 Deorum Ingots and an Edelwood Stick."

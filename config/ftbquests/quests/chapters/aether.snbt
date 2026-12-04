@@ -181,7 +181,6 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["3633B80635A4E440"]
 			description: ["Complete a full Zanite armor set before committing to dungeon combat."]
 			id: "76D3E6953925B130"
 			rewards: [{
@@ -236,8 +235,8 @@
 				}
 			]
 			title: "Zanite Protection"
-			x: 6.0d
-			y: -1.0d
+			x: 15.5d
+			y: -3.5d
 		}
 		{
 			description: ["Use the Altar to transform Gravitite Ore into Enchanted Gravitite. Keep it secured: the block falls upward."]
@@ -282,7 +281,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["49C605950CE31D0B"]
 			description: ["Complete the full Gravitite armor set for dungeon and void-survival preparation."]
 			id: "213CEA475B542472"
 			rewards: [{
@@ -337,8 +335,8 @@
 				}
 			]
 			title: "Gravitite Armor"
-			x: 8.0d
-			y: -0.5d
+			x: 14.5d
+			y: -3.5d
 		}
 		{
 			description: ["Craft a Cold Parachute and keep it on your hotbar whenever you cross large gaps."]
@@ -462,7 +460,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["3633B80635A4E440"]
 			description: ["Craft a Zanite Ring and Pendant, then equip them in the Aether accessory slots."]
 			id: "6F1FE84C750BF1B8"
 			rewards: [{
@@ -715,7 +712,6 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["49C605950CE31D0B"]
 			description: ["Advance the Redux material branch by creating and testing an Infused Veridium Pickaxe."]
 			id: "4638CE7FB26AC932"
 			rewards: [{
@@ -789,11 +785,10 @@
 				}
 			]
 			title: "Skyjade Equipment"
-			x: 6.0d
-			y: 3.5d
+			x: 12.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["49C605950CE31D0B"]
 			description: ["Recover Stratus Scrap, refine Stratus Ingots and reserve enough material for an equipment upgrade."]
 			id: "08392D66859C04A4"
 			rewards: [{
@@ -831,8 +826,8 @@
 				type: "item"
 			}]
 			title: "Stratus Equipment"
-			x: 9.0d
-			y: 4.5d
+			x: 13.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [

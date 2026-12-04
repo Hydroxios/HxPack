@@ -65,4 +65,21 @@ ServerEvents.recipes(e => {
         ],
         "output": { "#": 64, "#c": "ae2:i", "id": "ae2:fluix_crystal" }
     }).id('hxpack:advanced_ae/fluix_crystal')
+
+    // The chamber uses AE (1 AE = 2 FE in HxPack) and requires a fluid input.
+    const antimatterReaction = (id, item, pellets) => {
+        e.custom({
+            type: 'advanced_ae:reaction',
+            energy: 125000000 * pellets,
+            fluid: { fluidStack: { Amount: 100 * pellets, FluidName: 'minecraft:water' } },
+            input_items: [
+                { amount: 1, ingredient: { item: item } },
+                { amount: 4 * pellets, ingredient: { item: 'advanced_ae:quantum_alloy' } }
+            ],
+            output: { '#': 2, '#c': 'ae2:i', id: item }
+        }).id(id)
+    }
+
+    antimatterReaction('hxpack:advanced_ae/antimatter_pellet', 'mekanism:pellet_antimatter', 1)
+    antimatterReaction('hxpack:advanced_ae/antimatter_block', 'hxpack:antimatter_block', 9)
 })

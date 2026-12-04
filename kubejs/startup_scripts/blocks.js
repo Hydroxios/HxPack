@@ -23,4 +23,13 @@ StartupEvents.registry('block', e => {
         .renderType('cutout')
         .viewBlocking(false)
         .suffocating(false)
+
+    e.create('hxpack:antimatter_block')
+        .displayName("Block of Antimatter")
+        .soundType('metal')
+        .hardness(8.0)
+        .resistance(15.0)
+        .requiresTool(true)
+        .tagBlock('minecraft:mineable/pickaxe')
+        .tagBlock('minecraft:needs_diamond_tool')
 })

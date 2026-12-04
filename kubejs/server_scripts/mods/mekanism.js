@@ -137,4 +137,11 @@ ServerEvents.recipes(e => {
         },
         "output": { "item": "extendedcrafting:black_iron_ingot" }
     }).id('hxpack:mekanism/painting/black_iron_ingot')
+
+    //Antimatter Block
+    e.shaped("hxpack:antimatter_block", ["PPP", "PPP", "PPP"], {
+        P: 'mekanism:pellet_antimatter'
+    }).id('hxpack:mekanism/antimatter_block')
+
+    e.shapeless(Item.of('mekanism:pellet_antimatter', 9), ["hxpack:antimatter_block"])
 })

@@ -225,6 +225,10 @@
 			y: 4.5d
 		}
 		{
+			description: [
+				"{hxpack.quest.mystical.infusion_altar.desc.1}"
+				"{hxpack.quest.mystical.infusion_altar.desc.2}"
+			]
 			id: "33AB973F504F7BDD"
 			tasks: [
 				{
@@ -1806,6 +1810,10 @@
 		}
 		{
 			dependencies: ["361EDE297258C143"]
+			description: [
+				"{hxpack.quest.mystical.cloche.desc.1}"
+				"{hxpack.quest.mystical.cloche.desc.2}"
+			]
 			hide_dependency_lines: true
 			id: "631555A77EE7AF12"
 			rewards: [{

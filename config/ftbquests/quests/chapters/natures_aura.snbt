@@ -10,11 +10,11 @@
 	quests: [
 		{
 			description: [
-				"Welcome to &aNature's Aura&r. &aAura&r exists everywhere in the world: some devices drain it, others create it."
+				"{hxpack.quest.natures_aura.book_of_natural_aura.desc.1}"
 				""
-				"Craft the &eBook of Natural Aura&r (2 paper, 1 leather, 1 sapling). It shows every multiblock in 3D and unlocks new pages as you progress."
+				"{hxpack.quest.natures_aura.book_of_natural_aura.desc.2}"
 				""
-				"&7Draining an area too much damages it: grass dies, the Nether decays, explosions happen. Always produce at least as much as you consume."
+				"{hxpack.quest.natures_aura.book_of_natural_aura.desc.3}"
 			]
 			id: "6EAE3A76A34D65B5"
 			rewards: [{
@@ -37,16 +37,16 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "Book of Natural Aura"
+			title: "{hxpack.quest.natures_aura.book_of_natural_aura.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6EAE3A76A34D65B5"]
 			description: [
-				"Craft &eBrilliant Fiber&r from gold nuggets, grass and leaves."
+				"{hxpack.quest.natures_aura.gold_fiber.desc.1}"
 				""
-				"Place it inside the canopy of a tree. Over time, the nearby leaves turn into &6Golden Leaves&r."
+				"{hxpack.quest.natures_aura.gold_fiber.desc.2}"
 			]
 			id: "7DFC024CF592753F"
 			rewards: [{
@@ -66,9 +66,9 @@
 		{
 			dependencies: ["7DFC024CF592753F"]
 			description: [
-				"Break Golden Leaves to collect &6Gold Leaf&r, the base material of the whole mod."
+				"{hxpack.quest.natures_aura.gold_leaf.desc.1}"
 				""
-				"&7Keep a few golden trees around: you will need a lot of leaves."
+				"{hxpack.quest.natures_aura.gold_leaf.desc.2}"
 			]
 			id: "4024B7965FABB41D"
 			rewards: [{
@@ -88,7 +88,7 @@
 		}
 		{
 			dependencies: ["4024B7965FABB41D"]
-			description: ["Crush Gold Leaf into &6Gold Powder&r. It is placed on the ground to draw the pattern of the &aRitual of the Forest&r."]
+			description: ["{hxpack.quest.natures_aura.gold_powder.desc.1}"]
 			id: "24726704C1AFF39B"
 			rewards: [{
 				id: "102532D3B3E476DD"
@@ -106,7 +106,7 @@
 		}
 		{
 			dependencies: ["4024B7965FABB41D"]
-			description: ["&eWooden Stands&r hold the ritual ingredients around the sapling. Up to 8 can be used."]
+			description: ["{hxpack.quest.natures_aura.wood_stand.desc.1}"]
 			id: "732F60DBF4D5522F"
 			rewards: [{
 				id: "1B33EBAD9689B9B4"
@@ -129,11 +129,11 @@
 				"6FF234078F09D28C"
 			]
 			description: [
-				"&aRitual of the Forest&r: draw the Gold Powder pattern shown in the book, place the ingredients on the Wooden Stands, then plant the right sapling in the middle and grow it (bone meal works)."
+				"{hxpack.quest.natures_aura.ritual_of_the_forest.desc.1}"
 				""
-				"Your first ritual creates the &eEnvironmental Eye&r. Keep it in your hotbar to see the Aura level of the area and of Aura containers."
+				"{hxpack.quest.natures_aura.ritual_of_the_forest.desc.2}"
 				""
-				"&7Rituals need a specific sapling: check the recipe in JEI or in the book."
+				"{hxpack.quest.natures_aura.ritual_of_the_forest.desc.3}"
 			]
 			id: "22C9124E9EE4BF2F"
 			rewards: [{
@@ -148,12 +148,12 @@
 				item: "naturesaura:eye"
 				type: "item"
 			}]
-			title: "Ritual of the Forest"
+			title: "{hxpack.quest.natures_aura.ritual_of_the_forest.title}"
 			x: 0.0d
 			y: 5.25d
 		}
 		{
-			description: ["The &eBottle and Cork&r collects Aura simply by using it in the air. A Dispenser can fire empty ones to automate this."]
+			description: ["{hxpack.quest.natures_aura.bottle_two_the_rebottling.desc.1}"]
 			id: "2DC1F97401709D88"
 			rewards: [{
 				count: 4
@@ -172,9 +172,9 @@
 		{
 			dependencies: ["2DC1F97401709D88"]
 			description: [
-				"The type of Aura depends on the dimension: &eBottled Sunlight&r can only be collected in the &2Overworld&r."
+				"{hxpack.quest.natures_aura.bottled_sunlight.desc.1}"
 				""
-				"&cIn the Aether, Twilight Forest and other modded dimensions, you only get &7Bottled Substance&c, which no recipe uses."
+				"{hxpack.quest.natures_aura.bottled_sunlight.desc.2}"
 			]
 			hide_dependent_lines: true
 			id: "34C72B4DD04ACC61"
@@ -196,16 +196,16 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "Bottled Sunlight"
+			title: "{hxpack.quest.natures_aura.bottled_sunlight.title}"
 			x: -4.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["2DC1F97401709D88"]
 			description: [
-				"&eBottled Ghosts&r can only be collected in the &cNether&r."
+				"{hxpack.quest.natures_aura.bottled_ghosts.desc.1}"
 				""
-				"They are needed for the Tokens of Fear and Anger, Spirits of Calling and Crimson Meal."
+				"{hxpack.quest.natures_aura.bottled_ghosts.desc.2}"
 			]
 			hide_dependent_lines: true
 			id: "7A4037E42A3FA207"
@@ -227,7 +227,7 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "Bottled Ghosts"
+			title: "{hxpack.quest.natures_aura.bottled_ghosts.title}"
 			x: -4.5d
 			y: 7.0d
 		}
@@ -237,9 +237,9 @@
 				"34C72B4DD04ACC61"
 			]
 			description: [
-				"&eTokens&r are wooden figurines infused with an emotion. They are made with the Ritual of the Forest and used in almost every recipe."
+				"{hxpack.quest.natures_aura.token_of_joy.desc.1}"
 				""
-				"&aJoy&r: Bottled Sunlight, Gold Leaf, a flower, an apple, a torch and an iron ingot."
+				"{hxpack.quest.natures_aura.token_of_joy.desc.2}"
 			]
 			id: "038D2AAF0EB348AA"
 			rewards: [{
@@ -252,7 +252,7 @@
 				item: "naturesaura:token_joy"
 				type: "item"
 			}]
-			title: "Token of Joy"
+			title: "{hxpack.quest.natures_aura.token_of_joy.title}"
 			x: 0.0d
 			y: 6.5d
 		}
@@ -261,7 +261,7 @@
 				"22C9124E9EE4BF2F"
 				"7A4037E42A3FA207"
 			]
-			description: ["&aFear&r: Bottled Ghosts, Gold Leaf, rotten flesh, a feather, a bone and soul sand."]
+			description: ["{hxpack.quest.natures_aura.token_of_fear.desc.1}"]
 			id: "75D25A7F53D12825"
 			rewards: [{
 				id: "1DF552D293E9D133"
@@ -273,7 +273,7 @@
 				item: "naturesaura:token_fear"
 				type: "item"
 			}]
-			title: "Token of Fear"
+			title: "{hxpack.quest.natures_aura.token_of_fear.title}"
 			x: 1.0d
 			y: 6.0d
 		}
@@ -282,7 +282,7 @@
 				"22C9124E9EE4BF2F"
 				"34C72B4DD04ACC61"
 			]
-			description: ["&aSorrow&r: Bottled Sunlight, Gold Leaf, a ghast tear, raw meat, glass and a fish."]
+			description: ["{hxpack.quest.natures_aura.token_of_sorrow.desc.1}"]
 			id: "04A39CABB594CE3B"
 			rewards: [{
 				id: "0C7D6EAFFCB2A3AB"
@@ -294,13 +294,13 @@
 				item: "naturesaura:token_sorrow"
 				type: "item"
 			}]
-			title: "Token of Sorrow"
+			title: "{hxpack.quest.natures_aura.token_of_sorrow.title}"
 			x: -1.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["7DFC024CF592753F"]
-			description: ["&eGolden Stone Bricks&r (stone bricks + Brilliant Fiber) form part of the Natural Altar structure. Golden Nether Bricks work too."]
+			description: ["{hxpack.quest.natures_aura.gold_brick.desc.1}"]
 			id: "6FF234078F09D28C"
 			rewards: [{
 				count: 4
@@ -320,9 +320,9 @@
 		{
 			dependencies: ["038D2AAF0EB348AA"]
 			description: [
-				"Create the &eNatural Altar&r with the Ritual of the Forest, then build its structure (see the book for the 3D view)."
+				"{hxpack.quest.natures_aura.natural_altar.desc.1}"
 				""
-				"The altar slowly collects Aura from the area, but never drains it into negative values. Place an item on it to infuse it."
+				"{hxpack.quest.natures_aura.natural_altar.desc.2}"
 			]
 			id: "4379D7626D7DF633"
 			rewards: [{
@@ -337,13 +337,13 @@
 				item: "naturesaura:nature_altar"
 				type: "item"
 			}]
-			title: "Natural Altar"
+			title: "{hxpack.quest.natures_aura.natural_altar.title}"
 			x: 0.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["4379D7626D7DF633"]
-			description: ["Iron infused on the altar. Works with the block too, for 9 at once."]
+			description: ["{hxpack.quest.natures_aura.infused_iron.desc.1}"]
 			id: "635C87B98F8DC7B0"
 			rewards: [{
 				id: "4DBDB15C68F6DA4C"
@@ -361,7 +361,7 @@
 		}
 		{
 			dependencies: ["4379D7626D7DF633"]
-			description: ["&eTainted Gold&r uses little Aura but takes much longer to infuse. Also used to craft the &cBlood Magic&r altar."]
+			description: ["{hxpack.quest.natures_aura.tainted_gold.desc.1}"]
 			id: "6FC2F413B657C3AF"
 			rewards: [{
 				id: "5750CCC4493AF69D"
@@ -384,9 +384,9 @@
 				"04A39CABB594CE3B"
 			]
 			description: [
-				"Place the &eOffering Table&r and surround it with flowers (see the book)."
+				"{hxpack.quest.natures_aura.offering_to_the_gods.desc.1}"
 				""
-				"Put the offering in the bowl, then throw a &eSpirit of Calling&r next to the table. The reward falls from the sky."
+				"{hxpack.quest.natures_aura.offering_to_the_gods.desc.2}"
 			]
 			hide_dependency_lines: true
 			id: "2223CA9A0357CEE5"
@@ -402,7 +402,7 @@
 				item: "naturesaura:offering_table"
 				type: "item"
 			}]
-			title: "Offering to the Gods"
+			title: "{hxpack.quest.natures_aura.offering_to_the_gods.title}"
 			x: 0.0d
 			y: 9.75d
 		}
@@ -412,7 +412,7 @@
 				"2223CA9A0357CEE5"
 				"6FC2F413B657C3AF"
 			]
-			description: ["Spirits of Calling require both &eBottled Sunlight&r and &eBottled Ghosts&r, as well as a diamond."]
+			description: ["{hxpack.quest.natures_aura.spirit_of_calling.desc.1}"]
 			id: "28565419E92EA74D"
 			rewards: [{
 				id: "036245000F9A08B5"
@@ -425,16 +425,16 @@
 				item: "naturesaura:calling_spirit"
 				type: "item"
 			}]
-			title: "Spirit of Calling"
+			title: "{hxpack.quest.natures_aura.spirit_of_calling.title}"
 			x: 0.0d
 			y: 11.5d
 		}
 		{
 			dependencies: ["28565419E92EA74D"]
 			description: [
-				"Offer &eInfused Iron&r to get a &eSky Ingot&r. Offering &eTainted Gold&r gives 2 instead."
+				"{hxpack.quest.natures_aura.ingot_of_the_sky.desc.1}"
 				""
-				"Sky Ingots unlock most of the advanced devices."
+				"{hxpack.quest.natures_aura.ingot_of_the_sky.desc.2}"
 			]
 			id: "38B64675A8356339"
 			rewards: [{
@@ -449,13 +449,13 @@
 				item: "naturesaura:sky_ingot"
 				type: "item"
 			}]
-			title: "Ingot of the Sky"
+			title: "{hxpack.quest.natures_aura.ingot_of_the_sky.title}"
 			x: 0.0d
 			y: 12.75d
 		}
 		{
 			dependencies: ["38B64675A8356339"]
-			description: ["The &eTransmutation Catalyst&r makes the altar convert items: charcoal into coal, rotten flesh into leather, amethyst into ender pearls, soul soil into ghast tears..."]
+			description: ["{hxpack.quest.natures_aura.transmutation_catalyst.desc.1}"]
 			id: "7B7BAC22A80C31E8"
 			rewards: [{
 				id: "2062CC93F12D2829"
@@ -467,16 +467,16 @@
 				item: "naturesaura:conversion_catalyst"
 				type: "item"
 			}]
-			title: "Transmutation Catalyst"
+			title: "{hxpack.quest.natures_aura.transmutation_catalyst.title}"
 			x: 1.5d
 			y: 13.5d
 		}
 		{
 			dependencies: ["22C9124E9EE4BF2F"]
 			description: [
-				"Before draining Aura, you need to be able to create it. The &eAncient Tree&r releases Aura from its leaves as they die."
+				"{hxpack.quest.natures_aura.ancient_trees.desc.1}"
 				""
-				"&cOnly works in the Overworld."
+				"{hxpack.quest.natures_aura.ancient_trees.desc.2}"
 			]
 			id: "50D68AAFE777F253"
 			rewards: [{
@@ -491,13 +491,13 @@
 				item: "naturesaura:ancient_sapling"
 				type: "item"
 			}]
-			title: "Ancient Trees"
+			title: "{hxpack.quest.natures_aura.ancient_trees.title}"
 			x: 1.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["38B64675A8356339"]
-			description: ["Combine the mod's materials into the &dNature's Aura Composite&r, one of the seven magic composites required by the &5Arcanic Confluence&r."]
+			description: ["{hxpack.quest.natures_aura.natures_aura_composite.desc.1}"]
 			id: "1812D3AF9E95F603"
 			rewards: [{
 				id: "2286C4F49EC719AE"

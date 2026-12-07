@@ -10,9 +10,9 @@
 	quests: [
 		{
 			description: [
-				"&dArcane Crystal&r is the core resource of Forbidden Arcanus. Its ore sits deep underground, in stone and deepslate."
+				"{hxpack.quest.forbidden.arcane_crystal.desc.1}"
 				""
-				"Smelt crystals into &dArcane Crystal Dust&r: almost every recipe of the mod needs it."
+				"{hxpack.quest.forbidden.arcane_crystal.desc.2}"
 			]
 			id: "2AFC95CF9DA876EB"
 			rewards: [{
@@ -26,20 +26,20 @@
 				item: "forbidden_arcanus:arcane_crystal"
 				type: "item"
 			}]
-			title: "Arcane Crystal"
+			title: "{hxpack.quest.forbidden.arcane_crystal.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2AFC95CF9DA876EB"]
 			description: [
-				"An &dAureal Bottle&r is 8 Arcane Crystal Dust around a water bottle."
+				"{hxpack.quest.forbidden.aureal.desc.1}"
 				""
-				"Drinking it raises your &eAureal&r. Thrown into a &6Hephaestus Forge&r, it adds 35 Aureal essence (30 for the splash version)."
+				"{hxpack.quest.forbidden.aureal.desc.2}"
 				""
-				"Careful: some mobs spawn as &5Aureal&r creatures. Killing them can raise your &5Corruption&r."
+				"{hxpack.quest.forbidden.aureal.desc.3}"
 				""
-				"&7In this pack, a Thermal Centrifuge or Create emptying turns a bottle into 350 mB of &dLiquid Aureal&r for the Hephaestus Simulator."
+				"{hxpack.quest.forbidden.aureal.desc.4}"
 			]
 			id: "72A6E50B77E9DC81"
 			tasks: [{
@@ -47,7 +47,7 @@
 				item: "forbidden_arcanus:aureal_bottle"
 				type: "item"
 			}]
-			title: "Aureal"
+			title: "{hxpack.quest.forbidden.aureal.title}"
 			x: 0.0d
 			y: -1.5d
 		}
@@ -59,11 +59,11 @@
 				"5A23898A20B02E74"
 			]
 			description: [
-				"The proof that you mastered Forbidden Arcanus: an &5Arcane Dragon Egg&r in the centre, with an &dEternal Stella&r, two Corrupt Souls, Deorum, Stellarite and Arcane Crystals around it."
+				"{hxpack.quest.forbidden.forbidden_composite.desc.1}"
 				""
-				"&7Only the first one is crafted by hand: the Composite Replicator copies it afterwards."
+				"{hxpack.quest.forbidden.forbidden_composite.desc.2}"
 				""
-				"It is one of the seven magic composites fused into the &5Arcane Heart&r."
+				"{hxpack.quest.forbidden.forbidden_composite.desc.3}"
 			]
 			hide_dependency_lines: true
 			id: "2ED8D9F43A351BCE"
@@ -79,7 +79,7 @@
 				item: "hxpack:forbidden_composite"
 				type: "item"
 			}]
-			title: "Forbidden Composite"
+			title: "{hxpack.quest.forbidden.forbidden_composite.title}"
 			x: 0.0d
 			y: 11.0d
 		}
@@ -89,17 +89,17 @@
 				"79C61FED3B65CB94"
 			]
 			description: [
-				"The &6Hephaestus Simulator&r is the automatable version of the forge rituals."
+				"{hxpack.quest.forbidden.hephaestus_simulator.desc.1}"
 				""
-				"&eStructure:&r a 5x5 Darkstone platform under the controller: Arcane Polished Darkstone, Polished Darkstone, and a ring of bottom Arcane Polished Darkstone slabs."
+				"{hxpack.quest.forbidden.hephaestus_simulator.desc.2}"
 				""
-				"&eInputs:&r the ritual items, &dLiquid Aureal&r, Blood Magic &cLife Essence&r, liquid &aExperience&r and FE."
+				"{hxpack.quest.forbidden.hephaestus_simulator.desc.3}"
 				""
-				"&eForge tier:&r a Blood Magic slate in the core slot (never consumed). Blank = tier 1, Reinforced = 2, Imbued = 3, Demonic = 4, Ethereal = 5."
+				"{hxpack.quest.forbidden.hephaestus_simulator.desc.4}"
 				""
-				"&ePrisms:&r an &dElementarium&r in the enhancer slot (never consumed)."
+				"{hxpack.quest.forbidden.hephaestus_simulator.desc.5}"
 				""
-				"&7It also makes recipes the real forge cannot: Corrupt Soul, Enchanted Soul and Spawner Scrap."
+				"{hxpack.quest.forbidden.hephaestus_simulator.desc.6}"
 			]
 			hide_dependency_lines: true
 			id: "11F8C330E22ABB6F"
@@ -116,15 +116,15 @@
 				}
 				type: "item"
 			}]
-			title: "Hephaestus Simulator"
+			title: "{hxpack.quest.forbidden.hephaestus_simulator.title}"
 			x: 0.0d
 			y: 9.0d
 		}
 		{
 			description: [
-				"&dDarkstone&r can be found deep underground."
+				"{hxpack.quest.forbidden.darkstone.desc.1}"
 				""
-				"Polish it, then combine 8 Polished Darkstone with a Deorum Ingot to get &dArcane Polished Darkstone&r, the building block of every Forbidden structure."
+				"{hxpack.quest.forbidden.darkstone.desc.2}"
 			]
 			id: "572400BEA9B1B6AF"
 			rewards: [{
@@ -138,16 +138,16 @@
 				item: "forbidden_arcanus:darkstone"
 				type: "item"
 			}]
-			title: "Darkstone"
+			title: "{hxpack.quest.forbidden.darkstone.title}"
 			x: -1.5d
 			y: 1.0d
 		}
 		{
 			dependencies: ["2AFC95CF9DA876EB"]
 			description: [
-				"&dMundabitur Dust&r is the activation powder of the mod: use it on a finished structure to awaken it."
+				"{hxpack.quest.forbidden.mundabitur_dust.desc.1}"
 				""
-				"Recipe: Arcane Crystal Dust, Redstone, Blaze Powder, Bone Meal, Phantom Membrane and Gunpowder. Makes 4."
+				"{hxpack.quest.forbidden.mundabitur_dust.desc.2}"
 			]
 			id: "493E67BC6E1C73D3"
 			tasks: [{
@@ -155,16 +155,16 @@
 				item: "forbidden_arcanus:mundabitur_dust"
 				type: "item"
 			}]
-			title: "Mundabitur Dust"
+			title: "{hxpack.quest.forbidden.mundabitur_dust.title}"
 			x: 0.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["493E67BC6E1C73D3"]
 			description: [
-				"&6Deorum&r is the magic gold of the mod: 4 Charcoal, 2 Arcane Crystal Dust, 2 Mundabitur Dust and a Gold Ingot."
+				"{hxpack.quest.forbidden.deorum.desc.1}"
 				""
-				"Later, &dGilded Darkstone&r smelted on soul fire in a Clibano gives Deorum Nuggets."
+				"{hxpack.quest.forbidden.deorum.desc.2}"
 			]
 			id: "42062962CCF68910"
 			tasks: [{
@@ -172,15 +172,15 @@
 				item: "forbidden_arcanus:deorum_ingot"
 				type: "item"
 			}]
-			title: "Deorum"
+			title: "{hxpack.quest.forbidden.deorum.title}"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			description: [
-				"&dEdelwood&r trees can be found in &bDark Forests&r."
+				"{hxpack.quest.forbidden.edelwood.desc.1}"
 				""
-				"The wood makes Edelwood Buckets, fast ladders and the Utrem Jar used by the Soul Extractor."
+				"{hxpack.quest.forbidden.edelwood.desc.2}"
 			]
 			id: "72332CED57A17566"
 			rewards: [{
@@ -193,16 +193,16 @@
 				item: "forbidden_arcanus:edelwood_log"
 				type: "item"
 			}]
-			title: "Edelwood"
-			x: -3.0d
-			y: 0.0d
+			title: "{hxpack.quest.forbidden.edelwood.title}"
+			x: -5.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["520C774E25324ACB"]
 			description: [
-				"Craft a &dSoul Extractor&r: Nether Bricks, Quartz, a Quartz Block and an Utrem Jar."
+				"{hxpack.quest.forbidden.soul_extraction.desc.1}"
 				""
-				"Use it on &7Soul Sand&r to pull out a Soul. The sand becomes Soulless Sand."
+				"{hxpack.quest.forbidden.soul_extraction.desc.2}"
 			]
 			id: "4CA920C3341AA3D1"
 			tasks: [{
@@ -216,16 +216,16 @@
 				}
 				type: "item"
 			}]
-			title: "Soul Extraction"
+			title: "{hxpack.quest.forbidden.soul_extraction.title}"
 			x: -5.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["4CA920C3341AA3D1"]
 			description: [
-				"&dSouls&r are one of the four forge essences (1 Soul = 1 point)."
+				"{hxpack.quest.forbidden.captured_soul.desc.1}"
 				""
-				"&dLost Souls&r can also appear in the world."
+				"{hxpack.quest.forbidden.captured_soul.desc.2}"
 			]
 			id: "5695F4EA55E1A235"
 			tasks: [{
@@ -233,17 +233,17 @@
 				item: "forbidden_arcanus:soul"
 				type: "item"
 			}]
-			title: "Captured Soul"
+			title: "{hxpack.quest.forbidden.captured_soul.title}"
 			x: -5.0d
 			y: 2.5d
 		}
 		{
 			description: [
-				"The &dBlacksmith Gavel&r starts the rituals: use it on the Hephaestus Forge once the ingredients are in place. Each gavel has a limited number of ritual uses."
+				"{hxpack.quest.forbidden.blacksmith_gavel.desc.1}"
 				""
-				"Mining ores with it also has a 30% chance to double the drops."
+				"{hxpack.quest.forbidden.blacksmith_gavel.desc.2}"
 				""
-				"Every gavel uses the same clay head: wood, stone, gold, iron, diamond, then netherite and Deorum."
+				"{hxpack.quest.forbidden.blacksmith_gavel.desc.3}"
 			]
 			id: "48BAD2470A8FF3A0"
 			shape: "gear"
@@ -259,14 +259,14 @@
 				}
 				type: "item"
 			}]
-			title: "Blacksmith Gavel"
+			title: "{hxpack.quest.forbidden.blacksmith_gavel.title}"
 			x: 2.25d
 			y: 3.0d
 		}
 		{
 			dependencies: ["42062962CCF68910"]
 			description: [
-				"Build the &6Hephaestus Forge&r: a smithing table on its base, surrounded by the pedestals, then activate it with Mundabitur Dust."
+				"{hxpack.quest.forbidden.hephaestus_ritual.desc.1}"
 				"{@pagebreak}"
 				"{image:hxpack:textures/quests/hephaestus/01_socle.png width:400 height:400 align:center fit:true}"
 				"{@pagebreak}"
@@ -274,12 +274,12 @@
 				"{@pagebreak}"
 				"{image:hxpack:textures/quests/hephaestus/03_piedestaux.png width:300 height:300 align:center fit:true}"
 				"{@pagebreak}"
-				"&eHow rituals work:&r put the main ingredient on the forge and the others on the pedestals. The forge then spends its stored essences:"
+				"{hxpack.quest.forbidden.hephaestus_ritual.desc.2}"
 				""
-				"&dAureal&r - Aureal Bottles (35) or splash bottles (30)"
-				"&5Souls&r - Soul (1), Corrupt Soul (1), Enchanted Soul (10)"
-				"&cBlood&r - filled Blood Test Tubes"
-				"&aExperience&r - Bottles o' Enchanting (15), Xpetrified Orbs (91) or enchanted items"
+				"{hxpack.quest.forbidden.hephaestus_ritual.desc.3}"
+				"{hxpack.quest.forbidden.hephaestus_ritual.desc.4}"
+				"{hxpack.quest.forbidden.hephaestus_ritual.desc.5}"
+				"{hxpack.quest.forbidden.hephaestus_ritual.desc.6}"
 			]
 			icon: "forbidden_arcanus:hephaestus_forge"
 			icon_scale: 2.0d
@@ -327,16 +327,16 @@
 					type: "item"
 				}
 			]
-			title: "Hephaestus Ritual"
+			title: "{hxpack.quest.forbidden.hephaestus_ritual.title}"
 			x: 0.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["72A6E50B77E9DC81"]
 			description: [
-				"The &dSanity Meter&r shows your Aureal and Corruption levels."
+				"{hxpack.quest.forbidden.sanity_meter.desc.1}"
 				""
-				"Recipe: Ender Pearl, 4 Arcane Crystal Dust and 4 Gold Ingots."
+				"{hxpack.quest.forbidden.sanity_meter.desc.2}"
 			]
 			id: "6759B3E34ECB72EE"
 			tasks: [{
@@ -344,15 +344,15 @@
 				item: "forbidden_arcanus:sanity_meter"
 				type: "item"
 			}]
-			title: "Sanity Meter"
+			title: "{hxpack.quest.forbidden.sanity_meter.title}"
 			x: 1.0d
 			y: -1.5d
 		}
 		{
 			description: [
-				"Smelt &dRunic Stone&r (or Runic Deepslate) to get &dRunes&r."
+				"{hxpack.quest.forbidden.runes.desc.1}"
 				""
-				"They are used for Runic Glass and Test Tubes, and four of them are needed to upgrade the forge to tier 4."
+				"{hxpack.quest.forbidden.runes.desc.2}"
 			]
 			id: "6D07A4765CA4581E"
 			rewards: [{
@@ -366,15 +366,15 @@
 				item: "forbidden_arcanus:rune"
 				type: "item"
 			}]
-			title: "Runes"
+			title: "{hxpack.quest.forbidden.runes.title}"
 			x: -7.0d
 			y: 5.0d
 		}
 		{
 			description: [
-				"&aXpetrified Ore&r drops &aXpetrified Orbs&r: solid experience."
+				"{hxpack.quest.forbidden.xpetrified_orb.desc.1}"
 				""
-				"One orb gives 91 Experience to the forge. Three of them go into the Eternal Stella."
+				"{hxpack.quest.forbidden.xpetrified_orb.desc.2}"
 			]
 			id: "0C9A26DA53456DFC"
 			tasks: [{
@@ -382,16 +382,16 @@
 				item: "forbidden_arcanus:xpetrified_orb"
 				type: "item"
 			}]
-			title: "Xpetrified Orb"
+			title: "{hxpack.quest.forbidden.xpetrified_orb.title}"
 			x: -4.0d
 			y: 5.5d
 		}
 		{
 			dependencies: ["0C9A26DA53456DFC"]
 			description: [
-				"&bStella Arcanum&r is a rare ore found very deep. It drops &bStellarite Pieces&r."
+				"{hxpack.quest.forbidden.stellarite.desc.1}"
 				""
-				"Stellarite is needed for the Eternal Stella, the forge tier 4 and 5 upgrades, and the Forbidden Composite."
+				"{hxpack.quest.forbidden.stellarite.desc.2}"
 			]
 			id: "094512E3D4667977"
 			tasks: [{
@@ -399,15 +399,15 @@
 				item: "forbidden_arcanus:stellarite_piece"
 				type: "item"
 			}]
-			title: "Stellarite"
+			title: "{hxpack.quest.forbidden.stellarite.title}"
 			x: -3.0d
 			y: 5.5d
 		}
 		{
 			description: [
-				"&8Obsidian with Iron&r (Obsidian + 4 Iron Nuggets), smelted, gives an &8Obsidian Ingot&r."
+				"{hxpack.quest.forbidden.obsidian_ingot.desc.1}"
 				""
-				"They can also be found in Abandoned Mineshafts."
+				"{hxpack.quest.forbidden.obsidian_ingot.desc.2}"
 			]
 			id: "5267FD9779F2924E"
 			tasks: [{
@@ -415,15 +415,15 @@
 				item: "forbidden_arcanus:obsidian_ingot"
 				type: "item"
 			}]
-			title: "Obsidian Ingot"
+			title: "{hxpack.quest.forbidden.obsidian_ingot.title}"
 			x: 3.0d
 			y: 8.0d
 		}
 		{
 			description: [
-				"&5Corrupti Dust&r: Obsidian Ingot, Blaze Powder, Nether Wart, Arcane Crystal Dust and an Ender Pearl Fragment. Makes 4."
+				"{hxpack.quest.forbidden.corrupti_dust.desc.1}"
 				""
-				"&7Endermen drop Ender Pearl Fragments. Four of them make a pearl."
+				"{hxpack.quest.forbidden.corrupti_dust.desc.2}"
 			]
 			id: "50BA9E44096EBFE0"
 			tasks: [{
@@ -431,7 +431,7 @@
 				item: "forbidden_arcanus:corrupti_dust"
 				type: "item"
 			}]
-			title: "Corrupti Dust"
+			title: "{hxpack.quest.forbidden.corrupti_dust.title}"
 			x: -7.0d
 			y: 4.0d
 		}
@@ -441,9 +441,9 @@
 				"6D07A4765CA4581E"
 			]
 			description: [
-				"Two Runes and a Corrupti Dust make two &5Dark Runes&r."
+				"{hxpack.quest.forbidden.dark_rune.desc.1}"
 				""
-				"They are used in Dark Runic Glass and the Mystical Dagger."
+				"{hxpack.quest.forbidden.dark_rune.desc.2}"
 			]
 			id: "2017365B7644BBC9"
 			tasks: [{
@@ -451,15 +451,15 @@
 				item: "forbidden_arcanus:dark_rune"
 				type: "item"
 			}]
-			title: "Dark Rune"
+			title: "{hxpack.quest.forbidden.dark_rune.title}"
 			x: -6.0d
 			y: 4.5d
 		}
 		{
 			description: [
-				"A Nether Star surrounded by 4 Obsidian Ingots."
+				"{hxpack.quest.forbidden.dark_nether_star.desc.1}"
 				""
-				"Two &5Dark Nether Stars&r are needed for the final forge upgrade."
+				"{hxpack.quest.forbidden.dark_nether_star.desc.2}"
 			]
 			id: "2325D6BBD019ADDC"
 			tasks: [{
@@ -467,17 +467,17 @@
 				item: "forbidden_arcanus:dark_nether_star"
 				type: "item"
 			}]
-			title: "Dark Nether Star"
+			title: "{hxpack.quest.forbidden.dark_nether_star.title}"
 			x: 3.0d
 			y: 9.0d
 		}
 		{
 			description: [
-				"The Ender Dragon drops &5Dragon Scales&r. End City chests can contain them too."
+				"{hxpack.quest.forbidden.dragon_scale.desc.1}"
 				""
-				"A Dragon Head cut with a Mystical Dagger gives three more."
+				"{hxpack.quest.forbidden.dragon_scale.desc.2}"
 				""
-				"Scales make the Draco Arcanus gear, and two are needed for forge tier 5."
+				"{hxpack.quest.forbidden.dragon_scale.desc.3}"
 			]
 			id: "7C656B50A393FB81"
 			tasks: [{
@@ -485,7 +485,7 @@
 				item: "forbidden_arcanus:dragon_scale"
 				type: "item"
 			}]
-			title: "Dragon Scale"
+			title: "{hxpack.quest.forbidden.dragon_scale.title}"
 			x: 6.0d
 			y: 8.0d
 		}
@@ -495,9 +495,9 @@
 				"42062962CCF68910"
 			]
 			description: [
-				"8 Polished Darkstone around a Deorum Ingot."
+				"{hxpack.quest.forbidden.arcane_polished_darkstone.desc.1}"
 				""
-				"It is used for the forge pedestals, the Hephaestus Simulator platform and several pack controllers."
+				"{hxpack.quest.forbidden.arcane_polished_darkstone.desc.2}"
 			]
 			id: "62C06C22C08FE848"
 			tasks: [{
@@ -506,16 +506,16 @@
 				item: { Count: 8, id: "forbidden_arcanus:arcane_polished_darkstone" }
 				type: "item"
 			}]
-			title: "Arcane Polished Darkstone"
+			title: "{hxpack.quest.forbidden.arcane_polished_darkstone.title}"
 			x: -1.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["62C06C22C08FE848"]
 			description: [
-				"The forge uses up to 8 &dDarkstone Pedestals&r to hold the secondary ingredients of a ritual."
+				"{hxpack.quest.forbidden.darkstone_pedestal.desc.1}"
 				""
-				"The &dMagnetized&r version pulls items in."
+				"{hxpack.quest.forbidden.darkstone_pedestal.desc.2}"
 			]
 			id: "315B19DA0E33EED6"
 			tasks: [{
@@ -523,17 +523,17 @@
 				item: "forbidden_arcanus:darkstone_pedestal"
 				type: "item"
 			}]
-			title: "Darkstone Pedestal"
+			title: "{hxpack.quest.forbidden.darkstone_pedestal.title}"
 			x: -1.5d
 			y: 3.0d
 		}
 		{
 			description: [
-				"Break a monster spawner without Silk Touch II to get &7Spawner Scrap&r."
+				"{hxpack.quest.forbidden.spawner_scrap.desc.1}"
 				""
-				"It is needed for the tier 2 upgrade, the Quantum Catcher and the Lens of Veritatis."
+				"{hxpack.quest.forbidden.spawner_scrap.desc.2}"
 				""
-				"&7The Hephaestus Simulator can also make it from Iron Bars and an Arcane Crystal."
+				"{hxpack.quest.forbidden.spawner_scrap.desc.3}"
 			]
 			id: "30408A76B60617C5"
 			tasks: [{
@@ -541,16 +541,16 @@
 				item: "forbidden_arcanus:spawner_scrap"
 				type: "item"
 			}]
-			title: "Spawner Scrap"
+			title: "{hxpack.quest.forbidden.spawner_scrap.title}"
 			x: 3.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["30408A76B60617C5"]
 			description: [
-				"An Arcane Crystal Block and 4 Spawner Scraps."
+				"{hxpack.quest.forbidden.quantum_catcher.desc.1}"
 				""
-				"The &dQuantum Catcher&r captures a creature so you can release it somewhere else."
+				"{hxpack.quest.forbidden.quantum_catcher.desc.2}"
 			]
 			id: "235797C4F14473DA"
 			rewards: [{
@@ -563,18 +563,18 @@
 				item: "forbidden_arcanus:quantum_catcher"
 				type: "item"
 			}]
-			title: "Quantum Catcher"
+			title: "{hxpack.quest.forbidden.quantum_catcher.title}"
 			x: 4.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["650333311779797D"]
 			description: [
-				"&eRitual on the forge:&r Edelwood Planks in the centre, 4 Arcane Crystals and 4 Spawner Scraps on the pedestals."
+				"{hxpack.quest.forbidden.forge_tier_2.desc.1}"
 				""
-				"Cost: 500 Aureal, 6000 Blood, 10 Souls."
+				"{hxpack.quest.forbidden.forge_tier_2.desc.2}"
 				""
-				"&7Look at the upgraded forge to complete this quest."
+				"{hxpack.quest.forbidden.forge_tier_2.desc.3}"
 			]
 			hide_dependency_lines: true
 			icon: "forbidden_arcanus:hephaestus_forge"
@@ -585,22 +585,22 @@
 				id: "2F9980424C0E4EFF"
 				observe_type: 2
 				timer: 0L
-				title: "Look at a tier 2 Hephaestus Forge"
+				title: "{hxpack.quest.forbidden.forge_tier_2.task.1}"
 				to_observe: "forbidden_arcanus:hephaestus_forge[tier=2]"
 				type: "observation"
 			}]
-			title: "Forge Tier 2"
+			title: "{hxpack.quest.forbidden.forge_tier_2.title}"
 			x: -2.5d
 			y: 6.5d
 		}
 		{
 			dependencies: ["6B772B173FE6A44C"]
 			description: [
-				"&eRitual:&r Chiseled Polished Darkstone in the centre, 4 Arcane Crystals and 4 Deorum Ingots."
+				"{hxpack.quest.forbidden.forge_tier_3.desc.1}"
 				""
-				"Cost: 1000 Aureal, 9000 Blood, 50 Souls."
+				"{hxpack.quest.forbidden.forge_tier_3.desc.2}"
 				""
-				"&7Look at the upgraded forge to complete this quest."
+				"{hxpack.quest.forbidden.forge_tier_3.desc.3}"
 			]
 			icon: "forbidden_arcanus:hephaestus_forge"
 			id: "7BE5787DAC146706"
@@ -610,22 +610,22 @@
 				id: "677254B49852EDC0"
 				observe_type: 2
 				timer: 0L
-				title: "Look at a tier 3 Hephaestus Forge"
+				title: "{hxpack.quest.forbidden.forge_tier_3.task.1}"
 				to_observe: "forbidden_arcanus:hephaestus_forge[tier=3]"
 				type: "observation"
 			}]
-			title: "Forge Tier 3"
+			title: "{hxpack.quest.forbidden.forge_tier_3.title}"
 			x: -1.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["7BE5787DAC146706"]
 			description: [
-				"&eRitual:&r Chiseled Polished Darkstone in the centre, 4 Stellarite Pieces and 4 Runes."
+				"{hxpack.quest.forbidden.forge_tier_4.desc.1}"
 				""
-				"Cost: 2000 Aureal, 12000 Blood, 100 Souls."
+				"{hxpack.quest.forbidden.forge_tier_4.desc.2}"
 				""
-				"&7Look at the upgraded forge to complete this quest."
+				"{hxpack.quest.forbidden.forge_tier_4.desc.3}"
 			]
 			icon: "forbidden_arcanus:hephaestus_forge"
 			id: "7EAB631477D7721E"
@@ -635,22 +635,22 @@
 				id: "386B69C4D55B199E"
 				observe_type: 2
 				timer: 0L
-				title: "Look at a tier 4 Hephaestus Forge"
+				title: "{hxpack.quest.forbidden.forge_tier_4.task.1}"
 				to_observe: "forbidden_arcanus:hephaestus_forge[tier=4]"
 				type: "observation"
 			}]
-			title: "Forge Tier 4"
+			title: "{hxpack.quest.forbidden.forge_tier_4.title}"
 			x: 1.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["7EAB631477D7721E"]
 			description: [
-				"&eRitual:&r a Stellarite Block in the centre, 4 Sculk Catalysts, 2 Dark Nether Stars and 2 Dragon Scales."
+				"{hxpack.quest.forbidden.forge_tier_5.desc.1}"
 				""
-				"Cost: 5000 Aureal, 20000 Blood, 500 Souls."
+				"{hxpack.quest.forbidden.forge_tier_5.desc.2}"
 				""
-				"&7Look at the upgraded forge to complete this quest."
+				"{hxpack.quest.forbidden.forge_tier_5.desc.3}"
 			]
 			icon: "forbidden_arcanus:hephaestus_forge"
 			id: "5F9837C47F817743"
@@ -660,11 +660,11 @@
 				id: "634BA0C1D19AECF1"
 				observe_type: 2
 				timer: 0L
-				title: "Look at a tier 5 Hephaestus Forge"
+				title: "{hxpack.quest.forbidden.forge_tier_5.task.1}"
 				to_observe: "forbidden_arcanus:hephaestus_forge[tier=5]"
 				type: "observation"
 			}]
-			title: "Forge Tier 5"
+			title: "{hxpack.quest.forbidden.forge_tier_5.title}"
 			x: 2.5d
 			y: 6.5d
 		}
@@ -674,9 +674,9 @@
 				"3C406CC3CF1502B4"
 			]
 			description: [
-				"A Glass Bottle and a Rune make a &cTest Tube&r. Filled with blood, it becomes a &cBlood Test Tube&r."
+				"{hxpack.quest.forbidden.blood_test_tube.desc.1}"
 				""
-				"Blood Test Tubes feed the forge's &cBlood&r essence. The tier upgrades need thousands of points."
+				"{hxpack.quest.forbidden.blood_test_tube.desc.2}"
 			]
 			id: "7D428AC4655F7946"
 			tasks: [{
@@ -684,16 +684,16 @@
 				item: "forbidden_arcanus:test_tube"
 				type: "item"
 			}]
-			title: "Blood Test Tube"
+			title: "{hxpack.quest.forbidden.blood_test_tube.title}"
 			x: -1.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["650333311779797D"]
 			description: [
-				"&dEnhancer&r found in village toolsmith and armorer chests."
+				"{hxpack.quest.forbidden.artisan_relic.desc.1}"
 				""
-				"On the forge, it cuts the Experience cost of rituals by 25%."
+				"{hxpack.quest.forbidden.artisan_relic.desc.2}"
 			]
 			id: "5A410B2EE293005C"
 			tasks: [{
@@ -701,16 +701,16 @@
 				item: "forbidden_arcanus:artisan_relic"
 				type: "item"
 			}]
-			title: "Artisan Relic"
+			title: "{hxpack.quest.forbidden.artisan_relic.title}"
 			x: 3.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["650333311779797D"]
 			description: [
-				"&dEnhancer&r found in Pillager Outpost chests."
+				"{hxpack.quest.forbidden.crimson_stone.desc.1}"
 				""
-				"On the forge, it halves the Souls required by rituals. Very useful for the tier upgrades."
+				"{hxpack.quest.forbidden.crimson_stone.desc.2}"
 			]
 			id: "0EAB497ADFECA0EE"
 			tasks: [{
@@ -718,16 +718,16 @@
 				item: "forbidden_arcanus:crimson_stone"
 				type: "item"
 			}]
-			title: "Crimson Stone"
+			title: "{hxpack.quest.forbidden.crimson_stone.title}"
 			x: 0.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["5695F4EA55E1A235"]
 			description: [
-				"An &bEnchanted Soul&r is worth 10 Souls in the forge. You also need one to build the Hephaestus Simulator."
+				"{hxpack.quest.forbidden.enchanted_soul.desc.1}"
 				""
-				"&7Rare &bEnchanted Lost Souls&r can give one. Once the Simulator runs, it makes them from 10 Souls and a Lapis Lazuli."
+				"{hxpack.quest.forbidden.enchanted_soul.desc.2}"
 			]
 			id: "79C61FED3B65CB94"
 			tasks: [{
@@ -735,16 +735,16 @@
 				item: "forbidden_arcanus:enchanted_soul"
 				type: "item"
 			}]
-			title: "Enchanted Soul"
+			title: "{hxpack.quest.forbidden.enchanted_soul.title}"
 			x: -6.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["5695F4EA55E1A235"]
 			description: [
-				"A &5Corrupt Soul&r counts as one Soul in the forge. Two of them go into the Forbidden Composite."
+				"{hxpack.quest.forbidden.corrupt_soul.desc.1}"
 				""
-				"&7They can come from &5Corrupt Lost Souls&r. The Hephaestus Simulator makes them from a Soul and a Spider Eye."
+				"{hxpack.quest.forbidden.corrupt_soul.desc.2}"
 			]
 			id: "608FDB30CC489543"
 			tasks: [{
@@ -752,7 +752,7 @@
 				item: "forbidden_arcanus:corrupt_soul"
 				type: "item"
 			}]
-			title: "Corrupt Soul"
+			title: "{hxpack.quest.forbidden.corrupt_soul.title}"
 			x: -4.0d
 			y: 2.5d
 		}
@@ -762,11 +762,11 @@
 				"094512E3D4667977"
 			]
 			description: [
-				"&eRitual (forge tier 3):&r a Diamond in the centre, 3 Xpetrified Orbs and a Stellarite Piece."
+				"{hxpack.quest.forbidden.eternal_stella.desc.1}"
 				""
-				"Forge cost: 82 Aureal, 1000 Blood, 1 Soul. The Simulator version uses liquids."
+				"{hxpack.quest.forbidden.eternal_stella.desc.2}"
 				""
-				"With a Darkstone Upgrade Template, it gives a tool the &6Eternal&r modifier: unbreakable."
+				"{hxpack.quest.forbidden.eternal_stella.desc.3}"
 			]
 			id: "5A23898A20B02E74"
 			rewards: [{
@@ -783,17 +783,17 @@
 				item: "forbidden_arcanus:eternal_stella"
 				type: "item"
 			}]
-			title: "Eternal Stella"
+			title: "{hxpack.quest.forbidden.eternal_stella.title}"
 			x: -1.5d
 			y: 5.5d
 		}
 		{
 			description: [
-				"&eRitual (tier 1):&r a Lodestone in the centre, 2 Clay, 2 Wax, 2 Slime Balls and an Iron Ingot."
+				"{hxpack.quest.forbidden.ferrognetic_mixture.desc.1}"
 				""
-				"Modifier: &6Magnetized&r. The tool pulls in nearby drops."
+				"{hxpack.quest.forbidden.ferrognetic_mixture.desc.2}"
 				""
-				"&7Wax = Honey Bottle + Slime Ball."
+				"{hxpack.quest.forbidden.ferrognetic_mixture.desc.3}"
 			]
 			id: "67DB53F3E17715F1"
 			tasks: [{
@@ -801,21 +801,21 @@
 				item: "forbidden_arcanus:ferrognetic_mixture"
 				type: "item"
 			}]
-			title: "Ferrognetic Mixture"
+			title: "{hxpack.quest.forbidden.ferrognetic_mixture.title}"
 			x: -5.5d
 			y: 8.5d
 		}
 		{
 			description: [
-				"8 Darkstone around a Netherite Upgrade Smithing Template."
+				"{hxpack.quest.forbidden.darkstone_upgrade.desc.1}"
 				""
-				"At a smithing table: template + tool, weapon or armor + a ritual item gives the modifier."
+				"{hxpack.quest.forbidden.darkstone_upgrade.desc.2}"
 				""
-				"&6Eternal&r Eternal Stella"
-				"&6Magnetized&r Ferrognetic Mixture"
-				"&6Fiery&r Smelter Prism"
-				"&6Demolishing&r Terrastomp Prism"
-				"&6Aquatic&r Sea Prism"
+				"{hxpack.quest.forbidden.darkstone_upgrade.desc.3}"
+				"{hxpack.quest.forbidden.darkstone_upgrade.desc.4}"
+				"{hxpack.quest.forbidden.darkstone_upgrade.desc.5}"
+				"{hxpack.quest.forbidden.darkstone_upgrade.desc.6}"
+				"{hxpack.quest.forbidden.darkstone_upgrade.desc.7}"
 			]
 			id: "157A450EBBE12B63"
 			tasks: [{
@@ -823,7 +823,7 @@
 				item: "forbidden_arcanus:darkstone_upgrade_smithing_template"
 				type: "item"
 			}]
-			title: "Darkstone Upgrade"
+			title: "{hxpack.quest.forbidden.darkstone_upgrade.title}"
 			x: -6.5d
 			y: 8.0d
 		}
@@ -834,9 +834,9 @@
 				"493E67BC6E1C73D3"
 			]
 			description: [
-				"Stack &dArcane Crystal Blocks&r on an Arcane Chiseled Polished Darkstone, then use &dMundabitur Dust&r on them to form an &dObelisk&r."
+				"{hxpack.quest.forbidden.arcane_crystal_obelisk.desc.1}"
 				""
-				"An Obelisk near a Hephaestus Forge slowly adds &eAureal&r to it."
+				"{hxpack.quest.forbidden.arcane_crystal_obelisk.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon: "forbidden_arcanus:arcane_crystal_obelisk"
@@ -861,17 +861,17 @@
 					type: "item"
 				}
 			]
-			title: "Arcane Crystal Obelisk"
+			title: "{hxpack.quest.forbidden.arcane_crystal_obelisk.title}"
 			x: 2.25d
 			y: 5.25d
 		}
 		{
 			description: [
-				"&dEnhancer&r found in Jungle Temple, Desert Pyramid and Underwater Ruin chests."
+				"{hxpack.quest.forbidden.elementarium.desc.1}"
 				""
-				"On the forge, it unlocks the elemental rituals: the Smelter, Terrastomp, Sea and Whirlwind Prisms."
+				"{hxpack.quest.forbidden.elementarium.desc.2}"
 				""
-				"&7In the Hephaestus Simulator it goes in the enhancer slot and is never consumed."
+				"{hxpack.quest.forbidden.elementarium.desc.3}"
 			]
 			id: "3E3A91D21B04BB06"
 			tasks: [{
@@ -879,18 +879,18 @@
 				item: "forbidden_arcanus:elementarium"
 				type: "item"
 			}]
-			title: "Elementarium"
+			title: "{hxpack.quest.forbidden.elementarium.title}"
 			x: -6.5d
 			y: 9.0d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
 			description: [
-				"&eRitual (tier 1 + Elementarium):&r an Arcane Crystal Block in the centre, 2 Coal and 4 Blaze Powder."
+				"{hxpack.quest.forbidden.smelter_prism.desc.1}"
 				""
-				"Modifier: &6Fiery&r. Blocks you mine drop already smelted. Not compatible with Silk Touch."
+				"{hxpack.quest.forbidden.smelter_prism.desc.2}"
 				""
-				"&7It also burns as furnace fuel."
+				"{hxpack.quest.forbidden.smelter_prism.desc.3}"
 			]
 			id: "4F00DD9B34391BA9"
 			tasks: [{
@@ -904,16 +904,16 @@
 				}
 				type: "item"
 			}]
-			title: "Smelter Prism"
+			title: "{hxpack.quest.forbidden.smelter_prism.title}"
 			x: -5.5d
 			y: 7.5d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
 			description: [
-				"&eRitual (tier 2 + Elementarium):&r a Diamond Block in the centre, 2 Flint, 2 Dripstone Blocks and 2 Pointed Dripstone."
+				"{hxpack.quest.forbidden.terrastomp_prism.desc.1}"
 				""
-				"Modifier: &6Demolishing&r. The tool also breaks the blocks around the one you mine, flat against the face you hit."
+				"{hxpack.quest.forbidden.terrastomp_prism.desc.2}"
 			]
 			id: "1EF5EC4321254296"
 			tasks: [{
@@ -921,16 +921,16 @@
 				item: "forbidden_arcanus:terrastomp_prism"
 				type: "item"
 			}]
-			title: "Terrastomp Prism"
+			title: "{hxpack.quest.forbidden.terrastomp_prism.title}"
 			x: -7.5d
 			y: 8.5d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
 			description: [
-				"&eRitual (tier 3 + Elementarium):&r a Heart of the Sea in the centre, 2 Prismarine Shards, 2 Scutes and 2 Lapis Lazuli."
+				"{hxpack.quest.forbidden.sea_prism.desc.1}"
 				""
-				"Modifier: &6Aquatic&r. An armor modifier for working underwater."
+				"{hxpack.quest.forbidden.sea_prism.desc.2}"
 			]
 			id: "009DFAC4555EED4B"
 			tasks: [{
@@ -938,16 +938,16 @@
 				item: "forbidden_arcanus:sea_prism"
 				type: "item"
 			}]
-			title: "Sea Prism"
+			title: "{hxpack.quest.forbidden.sea_prism.title}"
 			x: -6.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["3E3A91D21B04BB06"]
 			description: [
-				"&eRitual (tier 3 + Elementarium):&r White Wool in the centre, a Bat Wing, 2 Feathers and 3 Phantom Membranes."
+				"{hxpack.quest.forbidden.whirlwind_prism.desc.1}"
 				""
-				"It has no modifier: use it on a block to create a &bWhirlwind&r, which sends an updraft upward."
+				"{hxpack.quest.forbidden.whirlwind_prism.desc.2}"
 			]
 			id: "40D5885900B30E4C"
 			tasks: [{
@@ -955,18 +955,18 @@
 				item: "forbidden_arcanus:whirlwind_prism"
 				type: "item"
 			}]
-			title: "Whirlwind Prism"
+			title: "{hxpack.quest.forbidden.whirlwind_prism.title}"
 			x: -7.5d
 			y: 7.5d
 		}
 		{
 			dependencies: ["42062962CCF68910"]
 			description: [
-				"A Yellow Orchid and a Deorum Ingot make &6Golden Orchid Seeds&r."
+				"{hxpack.quest.forbidden.golden_orchid.desc.1}"
 				""
-				"Grow them on Magical Farmland. Harvesting them gives &6Deorum Nuggets&r: renewable Deorum."
+				"{hxpack.quest.forbidden.golden_orchid.desc.2}"
 				""
-				"&eBotany Pots:&r they grow on Magical Farmland or on any &aMystical Agriculture farmland&r, from Inferium up to Insanium and the Extended Tier farmlands (Ornium, Lightium, Tornium, Ouranium). Each harvest gives 2 to 4 Deorum Nuggets, and higher-tier farmlands grow them faster."
+				"{hxpack.quest.forbidden.golden_orchid.desc.3}"
 			]
 			id: "18707A431ED60C5D"
 			tasks: [{
@@ -974,20 +974,20 @@
 				item: "forbidden_arcanus:golden_orchid_seeds"
 				type: "item"
 			}]
-			title: "Golden Orchid"
+			title: "{hxpack.quest.forbidden.golden_orchid.title}"
 			x: 1.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["72332CED57A17566"]
-			description: ["7 Glass and an Edelwood Plank. The &dUtrem Jar&r stores liquids, and it is part of the Soul Extractor recipe."]
+			description: ["{hxpack.quest.forbidden.utrem_jar.desc.1}"]
 			id: "520C774E25324ACB"
 			tasks: [{
 				id: "1F7C8053BBD93E41"
 				item: "forbidden_arcanus:utrem_jar"
 				type: "item"
 			}]
-			title: "Utrem Jar"
+			title: "{hxpack.quest.forbidden.utrem_jar.title}"
 			x: -5.0d
 			y: 0.0d
 		}
@@ -998,23 +998,23 @@
 				"2017365B7644BBC9"
 			]
 			description: [
-				"Dark Rune, Dark Matter, 2 Deorum Ingots and an Edelwood Stick."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.1}"
 				""
-				"A blade that inflicts &8Darkened&r. In a crafting grid it is not consumed: a Dragon Head with the dagger gives 3 Dragon Scales."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.2}"
 				"{@pagebreak}"
-				"&cCollecting Blood&r"
+				"{hxpack.quest.forbidden.mystical_dagger.desc.3}"
 				""
-				"Hold the dagger in your &emain hand&r and hit mobs, with empty &cTest Tubes&r anywhere in your inventory."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.4}"
 				""
-				"Each point of damage gives &c20 Blood&r. A partly filled Blood Test Tube is topped up first, otherwise an empty Test Tube turns into a Blood Test Tube."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.5}"
 				""
-				"One tube holds &c3000 Blood&r (about 150 damage). Sharpness and a mob farm make it much faster."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.6}"
 				""
-				"Put the filled tubes in the Hephaestus Forge: it drains 10 Blood per tick and gives the empty Test Tube back."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.7}"
 				""
-				"&eBlood needed:&r tier 2 = 6000 (2 tubes), tier 3 = 9000 (3), tier 4 = 12000 (4), tier 5 = 20000 (~7)."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.8}"
 				""
-				"&7The Hephaestus Simulator uses Blood Magic Life Essence instead of tubes."
+				"{hxpack.quest.forbidden.mystical_dagger.desc.9}"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -1032,16 +1032,16 @@
 				}
 				type: "item"
 			}]
-			title: "Mystical Dagger"
+			title: "{hxpack.quest.forbidden.mystical_dagger.title}"
 			x: -3.0d
 			y: 3.75d
 		}
 		{
 			dependencies: ["72332CED57A17566"]
 			description: [
-				"Smelt an Edelwood Log to get &8Dark Matter&r. It is part of the Mystical Dagger."
+				"{hxpack.quest.forbidden.dark_matter.desc.1}"
 				""
-				"&7Dropped next to dropped Corrupti Dust, it creates a Black Hole."
+				"{hxpack.quest.forbidden.dark_matter.desc.2}"
 			]
 			id: "19D4375DC0B764E7"
 			tasks: [{
@@ -1049,16 +1049,16 @@
 				item: "forbidden_arcanus:dark_matter"
 				type: "item"
 			}]
-			title: "Dark Matter"
-			x: -3.0d
-			y: 1.5d
+			title: "{hxpack.quest.forbidden.dark_matter.title}"
+			x: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["42062962CCF68910"]
 			description: [
-				"A Slime Ball, 3 Deorum Ingots, a Golden Feather and 2 Edelwood Sticks."
+				"{hxpack.quest.forbidden.slimec_pickaxe.desc.1}"
 				""
-				"&7Golden Feather = Feather + Deorum Ingot."
+				"{hxpack.quest.forbidden.slimec_pickaxe.desc.2}"
 			]
 			id: "1841C1C3C36049E1"
 			tasks: [{
@@ -1072,16 +1072,16 @@
 				}
 				type: "item"
 			}]
-			title: "Slimec Pickaxe"
+			title: "{hxpack.quest.forbidden.slimec_pickaxe.title}"
 			x: 1.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["5267FD9779F2924E"]
 			description: [
-				"5 Obsidian Ingots, an Ender Pearl and an Ender Pearl Fragment."
+				"{hxpack.quest.forbidden.draco_arcanus_staff.desc.1}"
 				""
-				"The staff is the handle of every &5Draco Arcanus&r tool and of the Scepter."
+				"{hxpack.quest.forbidden.draco_arcanus_staff.desc.2}"
 			]
 			id: "747BA955A56BA8E0"
 			tasks: [{
@@ -1089,7 +1089,7 @@
 				item: "forbidden_arcanus:draco_arcanus_staff"
 				type: "item"
 			}]
-			title: "Draco Arcanus Staff"
+			title: "{hxpack.quest.forbidden.draco_arcanus_staff.title}"
 			x: 4.0d
 			y: 8.0d
 		}
@@ -1098,7 +1098,7 @@
 				"747BA955A56BA8E0"
 				"7C656B50A393FB81"
 			]
-			description: ["Dragon Scales, a Diamond, Obsidian Ingots and a Draco Arcanus Staff make the &5Draco Arcanus&r sword, pickaxe, axe, shovel and hoe."]
+			description: ["{hxpack.quest.forbidden.draco_arcanus_tools.desc.1}"]
 			id: "7037FF56F123E9BB"
 			tasks: [
 				{
@@ -1124,7 +1124,7 @@
 					type: "item"
 				}
 			]
-			title: "Draco Arcanus Tools"
+			title: "{hxpack.quest.forbidden.draco_arcanus_tools.title}"
 			x: 5.0d
 			y: 8.0d
 		}
@@ -1134,9 +1134,9 @@
 				"5267FD9779F2924E"
 			]
 			description: [
-				"1 Dragon Scale and 4 Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_helmet.desc.1}"
 				""
-				"&5Draco Arcanus&r armor: Dragon Scales and Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_helmet.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1153,7 +1153,7 @@
 				}
 				type: "item"
 			}]
-			title: "Draco Arcanus Helmet"
+			title: "{hxpack.quest.forbidden.draco_arcanus_helmet.title}"
 			x: 7.0d
 			y: 2.0d
 		}
@@ -1163,9 +1163,9 @@
 				"5267FD9779F2924E"
 			]
 			description: [
-				"4 Dragon Scales and 4 Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_chestplate.desc.1}"
 				""
-				"&5Draco Arcanus&r armor: Dragon Scales and Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_chestplate.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1182,7 +1182,7 @@
 				}
 				type: "item"
 			}]
-			title: "Draco Arcanus Chestplate"
+			title: "{hxpack.quest.forbidden.draco_arcanus_chestplate.title}"
 			x: 7.0d
 			y: 3.0d
 		}
@@ -1192,9 +1192,9 @@
 				"5267FD9779F2924E"
 			]
 			description: [
-				"3 Dragon Scales and 4 Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_leggings.desc.1}"
 				""
-				"&5Draco Arcanus&r armor: Dragon Scales and Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_leggings.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1211,7 +1211,7 @@
 				}
 				type: "item"
 			}]
-			title: "Draco Arcanus Leggings"
+			title: "{hxpack.quest.forbidden.draco_arcanus_leggings.title}"
 			x: 7.0d
 			y: 4.0d
 		}
@@ -1221,9 +1221,9 @@
 				"5267FD9779F2924E"
 			]
 			description: [
-				"2 Dragon Scales and 2 Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_boots.desc.1}"
 				""
-				"&5Draco Arcanus&r armor: Dragon Scales and Obsidian Ingots."
+				"{hxpack.quest.forbidden.draco_arcanus_boots.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1240,7 +1240,7 @@
 				}
 				type: "item"
 			}]
-			title: "Draco Arcanus Boots"
+			title: "{hxpack.quest.forbidden.draco_arcanus_boots.title}"
 			x: 7.0d
 			y: 5.0d
 		}
@@ -1250,9 +1250,9 @@
 				"2325D6BBD019ADDC"
 			]
 			description: [
-				"A Dark Nether Star, 2 Diamonds, a Draco Arcanus Staff and an Obsidian Ingot."
+				"{hxpack.quest.forbidden.draco_arcanus_scepter.desc.1}"
 				""
-				"Right-click to launch &5energy balls&r."
+				"{hxpack.quest.forbidden.draco_arcanus_scepter.desc.2}"
 			]
 			id: "7B4AB203B3D93FE8"
 			tasks: [{
@@ -1260,18 +1260,18 @@
 				item: "forbidden_arcanus:draco_arcanus_scepter"
 				type: "item"
 			}]
-			title: "Draco Arcanus Scepter"
+			title: "{hxpack.quest.forbidden.draco_arcanus_scepter.title}"
 			x: 4.0d
 			y: 9.0d
 		}
 		{
 			dependencies: ["7C656B50A393FB81"]
 			description: [
-				"&6Golden&r: Dragon Scale + 4 Deorum Ingots."
-				"&7Silver&r: Dragon Scale + 4 Iron Ingots + 4 Arcane Crystal Dust."
-				"&bAquatic&r: Dragon Scale + Prismarine Shard + Prismarine Crystals + Arcane Crystal Dust."
+				"{hxpack.quest.forbidden.dragon_scale_variants.desc.1}"
+				"{hxpack.quest.forbidden.dragon_scale_variants.desc.2}"
+				"{hxpack.quest.forbidden.dragon_scale_variants.desc.3}"
 				""
-				"6 Golden Scales around a Dragon Egg make an &5Arcane Dragon Egg&r. It is the heart of the &dForbidden Composite&r."
+				"{hxpack.quest.forbidden.dragon_scale_variants.desc.4}"
 			]
 			id: "69CDBE49A69A10FB"
 			tasks: [
@@ -1291,16 +1291,16 @@
 					type: "item"
 				}
 			]
-			title: "Dragon Scale Variants"
+			title: "{hxpack.quest.forbidden.dragon_scale_variants.title}"
 			x: 5.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["69CDBE49A69A10FB"]
 			description: [
-				"4 Aquatic Dragon Scales and 1 Golden Dragon Scale."
+				"{hxpack.quest.forbidden.tyr_helmet.desc.1}"
 				""
-				"&bTyr&r armor: Aquatic and Golden Dragon Scales."
+				"{hxpack.quest.forbidden.tyr_helmet.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1317,16 +1317,16 @@
 				}
 				type: "item"
 			}]
-			title: "Tyr Helmet"
+			title: "{hxpack.quest.forbidden.tyr_helmet.title}"
 			x: 9.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["69CDBE49A69A10FB"]
 			description: [
-				"5 Aquatic Dragon Scales and 3 Golden Dragon Scales."
+				"{hxpack.quest.forbidden.tyr_chestplate.desc.1}"
 				""
-				"&bTyr&r armor: Aquatic and Golden Dragon Scales."
+				"{hxpack.quest.forbidden.tyr_chestplate.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1343,16 +1343,16 @@
 				}
 				type: "item"
 			}]
-			title: "Tyr Chestplate"
+			title: "{hxpack.quest.forbidden.tyr_chestplate.title}"
 			x: 9.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["69CDBE49A69A10FB"]
 			description: [
-				"4 Aquatic Dragon Scales and 3 Golden Dragon Scales."
+				"{hxpack.quest.forbidden.tyr_leggings.desc.1}"
 				""
-				"&bTyr&r armor: Aquatic and Golden Dragon Scales."
+				"{hxpack.quest.forbidden.tyr_leggings.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1369,16 +1369,16 @@
 				}
 				type: "item"
 			}]
-			title: "Tyr Leggings"
+			title: "{hxpack.quest.forbidden.tyr_leggings.title}"
 			x: 9.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["69CDBE49A69A10FB"]
 			description: [
-				"2 Aquatic Dragon Scales and 2 Golden Dragon Scales."
+				"{hxpack.quest.forbidden.tyr_boots.desc.1}"
 				""
-				"&bTyr&r armor: Aquatic and Golden Dragon Scales."
+				"{hxpack.quest.forbidden.tyr_boots.desc.2}"
 			]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
@@ -1395,18 +1395,18 @@
 				}
 				type: "item"
 			}]
-			title: "Tyr Boots"
+			title: "{hxpack.quest.forbidden.tyr_boots.title}"
 			x: 9.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["69CDBE49A69A10FB"]
 			description: [
-				"Surround a &5Dragon Egg&r with 6 &6Golden Dragon Scales&r (Dragon Scale + 4 Deorum Ingots each)."
+				"{hxpack.quest.forbidden.arcane_dragon_egg.desc.1}"
 				""
-				"The &5Arcane Dragon Egg&r is the centrepiece of the &dForbidden Composite&r. You only need one: the Composite Replicator copies the composite afterwards."
+				"{hxpack.quest.forbidden.arcane_dragon_egg.desc.2}"
 				""
-				"&7Need another Dragon Egg? An Ender Dragon data model in a Hostile Neural Networks Loot Fabricator can produce one."
+				"{hxpack.quest.forbidden.arcane_dragon_egg.desc.3}"
 			]
 			id: "617FF0CC6E996852"
 			shape: "hexagon"
@@ -1416,7 +1416,7 @@
 				item: "forbidden_arcanus:arcane_dragon_egg"
 				type: "item"
 			}]
-			title: "Arcane Dragon Egg"
+			title: "{hxpack.quest.forbidden.arcane_dragon_egg.title}"
 			x: 3.0d
 			y: 10.5d
 		}

@@ -14,6 +14,10 @@
 				"30F05099B7C8C8C7"
 				"4D81C925EBF1876A"
 			]
+			description: [
+				"{hxpack.quest.blood_magic.composite.desc.1}"
+				"{hxpack.quest.blood_magic.composite.desc.2}"
+			]
 			hide_dependency_lines: true
 			id: "3FF93584EFDC319A"
 			rewards: [{
@@ -33,6 +37,10 @@
 		}
 		{
 			dependencies: ["30F05099B7C8C8C7"]
+			description: [
+				"{hxpack.quest.blood_magic.hematic_synthesizer.desc.1}"
+				"{hxpack.quest.blood_magic.hematic_synthesizer.desc.2}"
+			]
 			id: "6065D735BABF5B1E"
 			shape: "gear"
 			size: 1.5d
@@ -51,6 +59,10 @@
 			y: 4.5d
 		}
 		{
+			description: [
+				"{hxpack.quest.blood_magic.guide.desc.1}"
+				"{hxpack.quest.blood_magic.guide.desc.2}"
+			]
 			id: "02292823F3221072"
 			tasks: [{
 				id: "60D00B15C144B8BB"
@@ -71,6 +83,10 @@
 				"02292823F3221072"
 				"50E391CB0924AE87"
 			]
+			description: [
+				"{hxpack.quest.blood_magic.altar.desc.1}"
+				"{hxpack.quest.blood_magic.altar.desc.2}"
+			]
 			icon_scale: 2.0d
 			id: "174433274602BD36"
 			rewards: [{
@@ -90,6 +106,10 @@
 		}
 		{
 			dependencies: ["174433274602BD36"]
+			description: [
+				"{hxpack.quest.blood_magic.weak_orb.desc.1}"
+				"{hxpack.quest.blood_magic.weak_orb.desc.2}"
+			]
 			id: "23F88DEA25C81E84"
 			tasks: [{
 				id: "25204FF81355908C"
@@ -101,6 +121,10 @@
 		}
 		{
 			dependencies: ["23F88DEA25C81E84"]
+			description: [
+				"{hxpack.quest.blood_magic.blank_slate.desc.1}"
+				"{hxpack.quest.blood_magic.blank_slate.desc.2}"
+			]
 			id: "4A10E02F46AA2A94"
 			rewards: [{
 				id: "3ECA295DBA729694"
@@ -117,6 +141,7 @@
 		}
 		{
 			dependencies: ["0C348DF63A79A4FD"]
+			description: ["{hxpack.quest.blood_magic.reinforced_slate.desc.1}"]
 			id: "30F05099B7C8C8C7"
 			rewards: [{
 				id: "0B80FE11334D8961"
@@ -133,6 +158,7 @@
 		}
 		{
 			dependencies: ["3C2562EB5B86185F"]
+			description: ["{hxpack.quest.blood_magic.imbued_slate.desc.1}"]
 			id: "4D81C925EBF1876A"
 			rewards: [{
 				id: "16DC838C16B91E58"
@@ -149,6 +175,7 @@
 		}
 		{
 			dependencies: ["2741DB937B0D1D62"]
+			description: ["{hxpack.quest.blood_magic.demonic_slate.desc.1}"]
 			id: "1B71BDD6D001B097"
 			rewards: [{
 				id: "72690EC97143FE84"
@@ -165,6 +192,7 @@
 		}
 		{
 			dependencies: ["01741DB303178D14"]
+			description: ["{hxpack.quest.blood_magic.ethereal_slate.desc.1}"]
 			id: "10EB528A08FBFDBE"
 			rewards: [{
 				id: "2C7EBF1D2BE250A7"
@@ -184,6 +212,7 @@
 				"23F88DEA25C81E84"
 				"565F01ACBE5BA525"
 			]
+			description: ["{hxpack.quest.blood_magic.apprentice_orb.desc.1}"]
 			id: "0C348DF63A79A4FD"
 			tasks: [{
 				id: "7EEF5EC31BE29EE0"
@@ -195,6 +224,7 @@
 		}
 		{
 			dependencies: ["0C348DF63A79A4FD"]
+			description: ["{hxpack.quest.blood_magic.magician_orb.desc.1}"]
 			id: "3C2562EB5B86185F"
 			tasks: [{
 				id: "4A8E3E6D84B40020"
@@ -206,6 +236,7 @@
 		}
 		{
 			dependencies: ["3C2562EB5B86185F"]
+			description: ["{hxpack.quest.blood_magic.master_orb.desc.1}"]
 			id: "2741DB937B0D1D62"
 			tasks: [{
 				id: "17BF4114E03A25CD"
@@ -217,6 +248,7 @@
 		}
 		{
 			dependencies: ["2741DB937B0D1D62"]
+			description: ["{hxpack.quest.blood_magic.archmage_orb.desc.1}"]
 			id: "01741DB303178D14"
 			tasks: [{
 				id: "22CA09B49A513C1F"
@@ -228,6 +260,10 @@
 		}
 		{
 			dependencies: ["4A10E02F46AA2A94"]
+			description: [
+				"{hxpack.quest.blood_magic.blank_rune.desc.1}"
+				"{hxpack.quest.blood_magic.blank_rune.desc.2}"
+			]
 			id: "565F01ACBE5BA525"
 			rewards: [{
 				count: 4
@@ -245,6 +281,7 @@
 		}
 		{
 			dependencies: ["565F01ACBE5BA525"]
+			description: ["{hxpack.quest.blood_magic.speed_rune.desc.1}"]
 			id: "6A9E455F2ABB7827"
 			rewards: [{
 				id: "71B7B66098E0330C"
@@ -261,6 +298,7 @@
 		}
 		{
 			dependencies: ["30F05099B7C8C8C7"]
+			description: ["{hxpack.quest.blood_magic.sacrifice_rune.desc.1}"]
 			id: "62ABF5A1D255B34A"
 			rewards: [{
 				id: "70F570A1D33D2654"
@@ -277,6 +315,7 @@
 		}
 		{
 			dependencies: ["30F05099B7C8C8C7"]
+			description: ["{hxpack.quest.blood_magic.self_sacrifice_rune.desc.1}"]
 			id: "1AA57842B03C0C34"
 			rewards: [{
 				id: "1CCD6D76008A8731"
@@ -293,6 +332,7 @@
 		}
 		{
 			dependencies: ["4D81C925EBF1876A"]
+			description: ["{hxpack.quest.blood_magic.dislocation_rune.desc.1}"]
 			id: "62C940B948365479"
 			rewards: [{
 				id: "6917F930131B0A71"
@@ -309,6 +349,7 @@
 		}
 		{
 			dependencies: ["4D81C925EBF1876A"]
+			description: ["{hxpack.quest.blood_magic.capacity_rune.desc.1}"]
 			id: "12EEB4E6027BFA4D"
 			rewards: [{
 				id: "5CB279ED2366F57B"
@@ -325,6 +366,7 @@
 		}
 		{
 			dependencies: ["1B71BDD6D001B097"]
+			description: ["{hxpack.quest.blood_magic.augmented_capacity_rune.desc.1}"]
 			id: "582EDEA788DE7584"
 			rewards: [{
 				id: "7AC2566AF2CC1B2D"
@@ -341,6 +383,7 @@
 		}
 		{
 			dependencies: ["1B71BDD6D001B097"]
+			description: ["{hxpack.quest.blood_magic.acceleration_rune.desc.1}"]
 			id: "357206A288DABD9D"
 			rewards: [{
 				id: "6230E2821726184D"
@@ -363,6 +406,7 @@
 				"7B4A1A9855988E7D"
 				"569A0DC5D649D4B8"
 			]
+			description: ["{hxpack.quest.blood_magic.ritual_diviner.desc.1}"]
 			hide_dependency_lines: true
 			icon_scale: 2.0d
 			id: "33086B3A564F7E39"
@@ -389,6 +433,7 @@
 		}
 		{
 			dependencies: ["3C2562EB5B86185F"]
+			description: ["{hxpack.quest.blood_magic.air_scribe.desc.1}"]
 			hide_dependency_lines: true
 			id: "2B5628497EC25938"
 			rewards: [{
@@ -418,6 +463,7 @@
 		}
 		{
 			dependencies: ["3C2562EB5B86185F"]
+			description: ["{hxpack.quest.blood_magic.fire_scribe.desc.1}"]
 			hide_dependency_lines: true
 			id: "7B4A1A9855988E7D"
 			rewards: [{
@@ -447,6 +493,7 @@
 		}
 		{
 			dependencies: ["3C2562EB5B86185F"]
+			description: ["{hxpack.quest.blood_magic.water_scribe.desc.1}"]
 			hide_dependency_lines: true
 			id: "736A0993B9BE2BA6"
 			rewards: [{
@@ -476,6 +523,7 @@
 		}
 		{
 			dependencies: ["3C2562EB5B86185F"]
+			description: ["{hxpack.quest.blood_magic.earth_scribe.desc.1}"]
 			hide_dependency_lines: true
 			id: "569A0DC5D649D4B8"
 			rewards: [{
@@ -505,6 +553,7 @@
 		}
 		{
 			dependencies: ["30F05099B7C8C8C7"]
+			description: ["{hxpack.quest.blood_magic.ritual_stone.desc.1}"]
 			hide_dependency_lines: true
 			id: "00E7F990310B7EE7"
 			rewards: [{
@@ -526,6 +575,7 @@
 				"00E7F990310B7EE7"
 				"3C2562EB5B86185F"
 			]
+			description: ["{hxpack.quest.blood_magic.master_ritual_stone.desc.1}"]
 			id: "0FE76CAFDCD9E4E6"
 			rewards: [{
 				id: "676588E199782495"

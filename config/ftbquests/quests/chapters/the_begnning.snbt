@@ -10,8 +10,8 @@
 	quests: [
 		{
 			description: [
-				"Your adventure begins in the &bAether&r. Find a Skyroot Tree and gather its wood to craft your first tools."
-				"&7The Overworld is not accessible yet. Your first objective is to prepare the descent into the Nether."
+				"{hxpack.quest.the_beginning.lost_in_the_skies.desc.1}"
+				"{hxpack.quest.the_beginning.lost_in_the_skies.desc.2}"
 			]
 			id: "24D3D478A78C9F71"
 			rewards: [{
@@ -25,14 +25,14 @@
 				item: "aether:skyroot_log"
 				type: "item"
 			}]
-			title: "Lost in the Skies"
+			title: "{hxpack.quest.the_beginning.lost_in_the_skies.title}"
 			x: 1.0d
 			y: 0.5d
 		}
 		{
 			description: [
-				"The &bAether&r chapter contains more information about its ores, dungeons, and keys."
-				"&7This quest line focuses on the journey required to reach the Overworld."
+				"{hxpack.quest.the_beginning.tips.desc.1}"
+				"{hxpack.quest.the_beginning.tips.desc.2}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "7542128B0EF3BA1E"
@@ -46,13 +46,13 @@
 				id: "46DE9A4C6150EFAB"
 				type: "checkmark"
 			}]
-			title: "Tips"
+			title: "{hxpack.quest.the_beginning.tips.title}"
 			x: 0.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["24D3D478A78C9F71"]
-			description: ["Craft a Skyroot Bucket. It will allow you to carry the water required to activate an Aether Portal."]
+			description: ["{hxpack.quest.the_beginning.lightweight_bucket.desc.1}"]
 			id: "6976BADF91EDAFB8"
 			rewards: [{
 				count: 4
@@ -65,13 +65,13 @@
 				item: "aether:skyroot_bucket"
 				type: "item"
 			}]
-			title: "A Lightweight Bucket"
+			title: "{hxpack.quest.the_beginning.lightweight_bucket.title}"
 			x: -1.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["6976BADF91EDAFB8"]
-			description: ["Fill your Skyroot Bucket with water. Keep it safe, as this water will activate the portal leading to the Nether."]
+			description: ["{hxpack.quest.the_beginning.water_in_the_clouds.desc.1}"]
 			id: "161682AE364A7E8A"
 			rewards: [{
 				count: 4
@@ -84,15 +84,15 @@
 				item: "aether:skyroot_water_bucket"
 				type: "item"
 			}]
-			title: "Water in the Clouds"
+			title: "{hxpack.quest.the_beginning.water_in_the_clouds.title}"
 			x: 1.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["161682AE364A7E8A"]
 			description: [
-				"The portal frame requires &dGlowstone&r. The citadels found in Aether Villages are a good place to begin your search."
-				"&7This task only tracks the discovery of the structure. Remember to gather the Glowstone you need."
+				"{hxpack.quest.the_beginning.distant_glow.desc.1}"
+				"{hxpack.quest.the_beginning.distant_glow.desc.2}"
 			]
 			icon: "aether:aether_portal_frame"
 			id: "6CFE590B05B45D4A"
@@ -105,16 +105,16 @@
 			tasks: [{
 				id: "152B4092BCAC1FEC"
 				structure: "aether_villages:olympic_citadel"
-				title: "Aether Citadel"
+				title: "{hxpack.quest.the_beginning.distant_glow.task}"
 				type: "structure"
 			}]
-			title: "A Distant Glow"
+			title: "{hxpack.quest.the_beginning.distant_glow.title}"
 			x: -1.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6CFE590B05B45D4A"]
-			description: ["Gather at least &e10 Glowstone Blocks&r to build the smallest possible portal frame."]
+			description: ["{hxpack.quest.the_beginning.gateway_frame.desc.1}"]
 			id: "0EE55804D527A1AC"
 			tasks: [{
 				count: 10L
@@ -122,13 +122,13 @@
 				item: { Count: 10, id: "minecraft:glowstone" }
 				type: "item"
 			}]
-			title: "The Gateway Frame"
+			title: "{hxpack.quest.the_beginning.gateway_frame.title}"
 			x: 1.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["0EE55804D527A1AC"]
-			description: ["Enter the portal and descend into the &cNether&r. Secure your arrival point immediately so you can always return to the Aether."]
+			description: ["{hxpack.quest.the_beginning.below_the_clouds.desc.1}"]
 			icon: "minecraft:netherrack"
 			id: "28C2E4340CC6F0E2"
 			rewards: [{
@@ -142,13 +142,13 @@
 				id: "71A8B65B059419C7"
 				type: "dimension"
 			}]
-			title: "Below the Clouds"
+			title: "{hxpack.quest.the_beginning.below_the_clouds.title}"
 			x: 0.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["28C2E4340CC6F0E2"]
-			description: ["Chests in &6Nether Fortresses&r and &6Bastions&r can contain Obsidian."]
+			description: ["{hxpack.quest.the_beginning.ten_fragments.desc.1}"]
 			id: "5D589AF9B0B423EF"
 			rewards: [{
 				count: 4
@@ -162,13 +162,13 @@
 				item: { Count: 10, id: "minecraft:obsidian" }
 				type: "item"
 			}]
-			title: "Ten Fragments of Night"
+			title: "{hxpack.quest.the_beginning.ten_fragments.title}"
 			x: -1.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["28C2E4340CC6F0E2"]
-			description: ["Find or craft an Iron Ingot. Resources brought from the Aether and loot found in Nether structures may help you."]
+			description: ["{hxpack.quest.the_beginning.metal_for_the_journey.desc.1}"]
 			id: "2A3F9D6DB477D4E9"
 			rewards: [{
 				count: 4
@@ -181,13 +181,13 @@
 				item: "minecraft:iron_ingot"
 				type: "item"
 			}]
-			title: "Metal for the Journey"
+			title: "{hxpack.quest.the_beginning.metal_for_the_journey.title}"
 			x: 0.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["28C2E4340CC6F0E2"]
-			description: ["Search for Gravel in the Nether and obtain a piece of Flint. You will need it to ignite your next portal."]
+			description: ["{hxpack.quest.the_beginning.a_spark.desc.1}"]
 			id: "1B2A447AEB3B6509"
 			rewards: [{
 				count: 4
@@ -200,7 +200,7 @@
 				item: "minecraft:flint"
 				type: "item"
 			}]
-			title: "A Spark"
+			title: "{hxpack.quest.the_beginning.a_spark.title}"
 			x: 1.0d
 			y: 4.5d
 		}
@@ -209,7 +209,7 @@
 				"2A3F9D6DB477D4E9"
 				"1B2A447AEB3B6509"
 			]
-			description: ["Combine the Iron Ingot and Flint to craft Flint and Steel."]
+			description: ["{hxpack.quest.the_beginning.fire_between_worlds.desc.1}"]
 			id: "2F2897CD676E5BD7"
 			rewards: [{
 				count: 2
@@ -228,7 +228,7 @@
 				}
 				type: "item"
 			}]
-			title: "Fire Between Worlds"
+			title: "{hxpack.quest.the_beginning.fire_between_worlds.title}"
 			x: 0.5d
 			y: 5.5d
 		}
@@ -238,8 +238,8 @@
 				"2F2897CD676E5BD7"
 			]
 			description: [
-				"Enter the portal and finally set foot in the &aOverworld&r."
-				"&7Your exile has ended, but the adventure of HxPack has only just begun."
+				"{hxpack.quest.the_beginning.a_new_world.desc.1}"
+				"{hxpack.quest.the_beginning.a_new_world.desc.2}"
 			]
 			icon: "minecraft:grass_block"
 			id: "16208892193E6884"
@@ -254,10 +254,10 @@
 				id: "3176B068CA7F6754"
 				type: "dimension"
 			}]
-			title: "A New World"
+			title: "{hxpack.quest.the_beginning.a_new_world.title}"
 			x: -0.5d
 			y: 5.5d
 		}
 	]
-	title: "The Beginning"
+	title: "{hxpack.quest.the_beginning.title}"
 }

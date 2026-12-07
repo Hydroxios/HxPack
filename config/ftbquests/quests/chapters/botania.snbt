@@ -18,8 +18,8 @@
 	quests: [
 		{
 			description: [
-				"Fabrique le &aLexica Botania&r avec un livre et n'importe quelle pousse d'arbre. Ce sera ton guide pour toute la magie florale."
-				"&7Garde-le toujours sur toi : chaque recette et chaque mécanique du mod y sont expliquées."
+				"{hxpack.quest.botania.flower_knowledge.desc.1}"
+				"{hxpack.quest.botania.flower_knowledge.desc.2}"
 			]
 			id: "2FD02D110AAD3612"
 			rewards: [{
@@ -32,15 +32,15 @@
 				item: "botania:lexicon"
 				type: "item"
 			}]
-			title: "Le Savoir des Fleurs"
+			title: "{hxpack.quest.botania.flower_knowledge.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2FD02D110AAD3612"]
 			description: [
-				"Pose un &aApothicaire de Pétales&r et remplis-le d'eau. C'est ici que tu fabriqueras toutes tes fleurs magiques."
-				"&7Jette les pétales et ingrédients dedans, puis une graine pour valider la recette."
+				"{hxpack.quest.botania.the_petal_apothecary.desc.1}"
+				"{hxpack.quest.botania.the_petal_apothecary.desc.2}"
 			]
 			id: "4872FD26BEE997DD"
 			rewards: [{
@@ -54,15 +54,15 @@
 				item: "botania:apothecary_default"
 				type: "item"
 			}]
-			title: "L'Apothicaire des Pétales"
+			title: "{hxpack.quest.botania.the_petal_apothecary.title}"
 			x: 0.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["4872FD26BEE997DD"]
 			description: [
-				"La &fMarguerite Pure&r transforme la pierre en &aRoche Vivante&r et les bûches en &aBois Vivant&r."
-				"&7Place les blocs tout autour d'elle et patiente quelques instants."
+				"{hxpack.quest.botania.a_pure_flower.desc.1}"
+				"{hxpack.quest.botania.a_pure_flower.desc.2}"
 			]
 			id: "01B65ECE719CF4B3"
 			rewards: [{
@@ -75,15 +75,15 @@
 				item: "botania:pure_daisy"
 				type: "item"
 			}]
-			title: "Une Fleur Pure"
+			title: "{hxpack.quest.botania.a_pure_flower.title}"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["01B65ECE719CF4B3"]
 			description: [
-				"La &aRoche Vivante&r et le &aBois Vivant&r sont à la base de presque toutes les constructions de Botania."
-				"&7Une seule Marguerite Pure peut convertir jusqu'à 8 blocs en même temps."
+				"{hxpack.quest.botania.living_materials.desc.1}"
+				"{hxpack.quest.botania.living_materials.desc.2}"
 			]
 			id: "31BC3E259B62F9A2"
 			rewards: [
@@ -112,15 +112,15 @@
 					type: "item"
 				}
 			]
-			title: "Matériaux Vivants"
+			title: "{hxpack.quest.botania.living_materials.title}"
 			x: 0.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["31BC3E259B62F9A2"]
 			description: [
-				"La &aBaguette de Brindilles&r sert à lier les fleurs aux réservoirs, orienter les diffuseurs et activer les structures."
-				"&7Accroupi + clic droit dans le vide pour changer de mode."
+				"{hxpack.quest.botania.the_wand_of_the_forest.desc.1}"
+				"{hxpack.quest.botania.the_wand_of_the_forest.desc.2}"
 			]
 			id: "500C160CBB9A717E"
 			rewards: [{
@@ -141,15 +141,15 @@
 				}
 				type: "item"
 			}]
-			title: "La Baguette de Brindilles"
+			title: "{hxpack.quest.botania.the_wand_of_the_forest.title}"
 			x: 1.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["31BC3E259B62F9A2"]
 			description: [
-				"Le &bDiffuseur de Mana&r envoie le mana produit par tes fleurs génératrices vers un réservoir."
-				"&7Utilise ta baguette pour l'orienter vers sa cible."
+				"{hxpack.quest.botania.the_mana_spreader.desc.1}"
+				"{hxpack.quest.botania.the_mana_spreader.desc.2}"
 			]
 			id: "599A34E7E23A4104"
 			rewards: [{
@@ -162,15 +162,15 @@
 				item: "botania:mana_spreader"
 				type: "item"
 			}]
-			title: "Le Diffuseur de Mana"
+			title: "{hxpack.quest.botania.the_mana_spreader.title}"
 			x: -0.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["31BC3E259B62F9A2"]
 			description: [
-				"Le &bRéservoir de Mana&r stocke l'énergie magique. Jette des objets dedans pour les infuser."
-				"&7Alimente-le avec des fleurs génératrices comme l'&eEndoflamme&r ou l'&eHydroangea&r."
+				"{hxpack.quest.botania.the_mana_pool.desc.1}"
+				"{hxpack.quest.botania.the_mana_pool.desc.2}"
 			]
 			id: "2A3AB823E0D46753"
 			rewards: [{
@@ -183,15 +183,15 @@
 				item: "botania:mana_pool"
 				type: "item"
 			}]
-			title: "Le Réservoir de Mana"
+			title: "{hxpack.quest.botania.the_mana_pool.title}"
 			x: 0.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2A3AB823E0D46753"]
 			description: [
-				"L'&dAutel Runique&r permet de fabriquer les runes. Pose les ingrédients dessus, attends qu'il se charge en mana, puis ajoute une &aRoche Vivante&r et active-le avec ta baguette."
-				"&7Chaque rune fabriquée ci-dessous t'en rapporte une seconde !"
+				"{hxpack.quest.botania.the_runic_altar.desc.1}"
+				"{hxpack.quest.botania.the_runic_altar.desc.2}"
 			]
 			hide_dependent_lines: true
 			id: "6ADB8409A615AB4A"
@@ -206,13 +206,13 @@
 				item: "botania:runic_altar"
 				type: "item"
 			}]
-			title: "L'Autel Runique"
+			title: "{hxpack.quest.botania.the_runic_altar.title}"
 			x: 0.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des quatre &9runes élémentaires&r, base de toutes les autres runes."]
+			description: ["{hxpack.quest.botania.rune_of_water.desc.1}"]
 			id: "59204C257B6C1379"
 			rewards: [{
 				id: "6487E2AB206AC08D"
@@ -224,13 +224,13 @@
 				item: "botania:rune_water"
 				type: "item"
 			}]
-			title: "Rune de l'Eau"
+			title: "{hxpack.quest.botania.rune_of_water.title}"
 			x: 1.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des quatre &crunes élémentaires&r, base de toutes les autres runes."]
+			description: ["{hxpack.quest.botania.rune_of_fire.desc.1}"]
 			id: "3D56205BBA86D5FB"
 			rewards: [{
 				id: "391FC2F613E8CB00"
@@ -242,13 +242,13 @@
 				item: "botania:rune_fire"
 				type: "item"
 			}]
-			title: "Rune du Feu"
+			title: "{hxpack.quest.botania.rune_of_fire.title}"
 			x: 2.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des quatre &2runes élémentaires&r, base de toutes les autres runes."]
+			description: ["{hxpack.quest.botania.rune_of_earth.desc.1}"]
 			id: "59B9BB5F4F5F6362"
 			rewards: [{
 				id: "00D71E95069749F8"
@@ -260,13 +260,13 @@
 				item: "botania:rune_earth"
 				type: "item"
 			}]
-			title: "Rune de la Terre"
+			title: "{hxpack.quest.botania.rune_of_earth.title}"
 			x: 3.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des quatre &frunes élémentaires&r, base de toutes les autres runes."]
+			description: ["{hxpack.quest.botania.rune_of_air.desc.1}"]
 			id: "795104D15C31B115"
 			rewards: [{
 				id: "0820AA6168668655"
@@ -278,13 +278,13 @@
 				item: "botania:rune_air"
 				type: "item"
 			}]
-			title: "Rune de l'Air"
+			title: "{hxpack.quest.botania.rune_of_air.title}"
 			x: 2.5d
 			y: 9.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["La &brune de mana&r, au cœur de l'autel. On la retrouve dans de nombreuses recettes avancées."]
+			description: ["{hxpack.quest.botania.rune_of_mana.desc.1}"]
 			id: "3AD8DDE39B8A05F2"
 			rewards: [{
 				id: "096DF56D456ECD25"
@@ -296,13 +296,13 @@
 				item: "botania:rune_mana"
 				type: "item"
 			}]
-			title: "Rune de Mana"
+			title: "{hxpack.quest.botania.rune_of_mana.title}"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une &arune des saisons&r, fabriquée à partir des runes élémentaires."]
+			description: ["{hxpack.quest.botania.rune_of_spring.desc.1}"]
 			id: "76D1F955B5EAF559"
 			rewards: [{
 				id: "1B8E8C203FEEC359"
@@ -314,13 +314,13 @@
 				item: "botania:rune_spring"
 				type: "item"
 			}]
-			title: "Rune du Printemps"
+			title: "{hxpack.quest.botania.rune_of_spring.title}"
 			x: 1.0d
 			y: 6.5d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une &erune des saisons&r, fabriquée à partir des runes élémentaires."]
+			description: ["{hxpack.quest.botania.rune_of_summer.desc.1}"]
 			id: "56620F0C3248A602"
 			rewards: [{
 				id: "52450D2165D0F979"
@@ -332,13 +332,13 @@
 				item: "botania:rune_summer"
 				type: "item"
 			}]
-			title: "Rune de l'Été"
+			title: "{hxpack.quest.botania.rune_of_summer.title}"
 			x: 4.0d
 			y: 6.5d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une &6rune des saisons&r, fabriquée à partir des runes élémentaires."]
+			description: ["{hxpack.quest.botania.rune_of_autumn.desc.1}"]
 			id: "7243D78C077BBB0C"
 			rewards: [{
 				id: "3E4F822A45CC736A"
@@ -350,13 +350,13 @@
 				item: "botania:rune_autumn"
 				type: "item"
 			}]
-			title: "Rune de l'Automne"
+			title: "{hxpack.quest.botania.rune_of_autumn.title}"
 			x: 4.0d
 			y: 9.5d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une &frune des saisons&r, fabriquée à partir des runes élémentaires."]
+			description: ["{hxpack.quest.botania.rune_of_winter.desc.1}"]
 			id: "67F7D1F1FC58F4DE"
 			rewards: [{
 				id: "3137F82106830828"
@@ -368,13 +368,13 @@
 				item: "botania:rune_winter"
 				type: "item"
 			}]
-			title: "Rune de l'Hiver"
+			title: "{hxpack.quest.botania.rune_of_winter.title}"
 			x: 1.0d
 			y: 9.5d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des sept &5runes des péchés&r, nécessaires aux objets les plus puissants de Botania."]
+			description: ["{hxpack.quest.botania.rune_of_lust.desc.1}"]
 			id: "22AB59C47FF44CBA"
 			rewards: [{
 				id: "1BD38071AD147B69"
@@ -386,13 +386,13 @@
 				item: "botania:rune_lust"
 				type: "item"
 			}]
-			title: "Rune de la Luxure"
+			title: "{hxpack.quest.botania.rune_of_lust.title}"
 			x: 2.5d
 			y: 11.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des sept &5runes des péchés&r, nécessaires aux objets les plus puissants de Botania."]
+			description: ["{hxpack.quest.botania.rune_of_gluttony.desc.1}"]
 			id: "5AC685F502C084C7"
 			rewards: [{
 				id: "5B19BB14E4771D3F"
@@ -404,13 +404,13 @@
 				item: "botania:rune_gluttony"
 				type: "item"
 			}]
-			title: "Rune de la Gourmandise"
+			title: "{hxpack.quest.botania.rune_of_gluttony.title}"
 			x: 1.5d
 			y: 11.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des sept &5runes des péchés&r, nécessaires aux objets les plus puissants de Botania."]
+			description: ["{hxpack.quest.botania.rune_of_greed.desc.1}"]
 			id: "76785DCE673478B7"
 			rewards: [{
 				id: "575BD63AC749BEC5"
@@ -422,13 +422,13 @@
 				item: "botania:rune_greed"
 				type: "item"
 			}]
-			title: "Rune de l'Avarice"
+			title: "{hxpack.quest.botania.rune_of_greed.title}"
 			x: 3.5d
 			y: 11.0d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des sept &5runes des péchés&r, nécessaires aux objets les plus puissants de Botania."]
+			description: ["{hxpack.quest.botania.rune_of_sloth.desc.1}"]
 			id: "139DD4C6D43B8C8E"
 			rewards: [{
 				id: "282011121EF91692"
@@ -440,13 +440,13 @@
 				item: "botania:rune_sloth"
 				type: "item"
 			}]
-			title: "Rune de la Paresse"
+			title: "{hxpack.quest.botania.rune_of_sloth.title}"
 			x: -0.5d
 			y: 7.5d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des sept &5runes des péchés&r, nécessaires aux objets les plus puissants de Botania."]
+			description: ["{hxpack.quest.botania.rune_of_wrath.desc.1}"]
 			id: "30E05874DB33BEA4"
 			rewards: [{
 				id: "0ABA381EB3E0A489"
@@ -458,13 +458,13 @@
 				item: "botania:rune_wrath"
 				type: "item"
 			}]
-			title: "Rune de la Colère"
+			title: "{hxpack.quest.botania.rune_of_wrath.title}"
 			x: 5.5d
 			y: 7.5d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des sept &5runes des péchés&r, nécessaires aux objets les plus puissants de Botania."]
+			description: ["{hxpack.quest.botania.rune_of_envy.desc.1}"]
 			id: "4EE837238E3BE488"
 			rewards: [{
 				id: "3E7FD8DF11022BAC"
@@ -476,13 +476,13 @@
 				item: "botania:rune_envy"
 				type: "item"
 			}]
-			title: "Rune de l'Envie"
+			title: "{hxpack.quest.botania.rune_of_envy.title}"
 			x: 5.5d
 			y: 8.5d
 		}
 		{
 			dependencies: ["6ADB8409A615AB4A"]
-			description: ["Une des sept &5runes des péchés&r, nécessaires aux objets les plus puissants de Botania."]
+			description: ["{hxpack.quest.botania.rune_of_pride.desc.1}"]
 			id: "6E3C46FFE1EE5311"
 			rewards: [{
 				id: "33CB59F23F92D174"
@@ -494,13 +494,13 @@
 				item: "botania:rune_pride"
 				type: "item"
 			}]
-			title: "Rune de l'Orgueil"
+			title: "{hxpack.quest.botania.rune_of_pride.title}"
 			x: -0.5d
 			y: 8.5d
 		}
 		{
 			dependencies: ["2A3AB823E0D46753"]
-			description: ["Jette des lingots de fer dans un Réservoir de Mana rempli pour obtenir de l'&bAcier de Mana&r."]
+			description: ["{hxpack.quest.botania.manasteel.desc.1}"]
 			id: "48D778E09DC74C24"
 			rewards: [{
 				count: 16
@@ -513,13 +513,13 @@
 				item: "botania:manasteel_ingot"
 				type: "item"
 			}]
-			title: "Acier de Mana"
+			title: "{hxpack.quest.botania.manasteel.title}"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2A3AB823E0D46753"]
-			description: ["Jette des diamants dans un Réservoir de Mana rempli pour obtenir des &bDiamants de Mana&r."]
+			description: ["{hxpack.quest.botania.mana_diamond.desc.1}"]
 			id: "1756DB7A472D8954"
 			rewards: [{
 				count: 8
@@ -532,13 +532,13 @@
 				item: "botania:mana_diamond"
 				type: "item"
 			}]
-			title: "Diamant de Mana"
+			title: "{hxpack.quest.botania.mana_diamond.title}"
 			x: 2.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["2A3AB823E0D46753"]
-			description: ["Jette des perles de l'Ender dans un Réservoir de Mana rempli pour obtenir des &bPerles de Mana&r."]
+			description: ["{hxpack.quest.botania.mana_pearl.desc.1}"]
 			id: "3232324752FB8750"
 			rewards: [{
 				count: 16
@@ -551,15 +551,15 @@
 				item: "botania:mana_pearl"
 				type: "item"
 			}]
-			title: "Perle de Mana"
+			title: "{hxpack.quest.botania.mana_pearl.title}"
 			x: 2.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["48D778E09DC74C24"]
 			description: [
-				"La &aPlaque d'Agglomération Terrestre&r fusionne acier, perle et diamant de mana grâce à un puissant flux de mana."
-				"&7Elle doit être posée sur un motif de lapis-lazuli et de roche vivante : consulte le Lexica."
+				"{hxpack.quest.botania.the_terrestrial_plate.desc.1}"
+				"{hxpack.quest.botania.the_terrestrial_plate.desc.2}"
 			]
 			id: "3B7D2A74B80540ED"
 			rewards: [{
@@ -572,7 +572,7 @@
 				item: "botania:terra_plate"
 				type: "item"
 			}]
-			title: "La Plaque Terrestre"
+			title: "{hxpack.quest.botania.the_terrestrial_plate.title}"
 			x: 3.5d
 			y: 4.0d
 		}
@@ -582,7 +582,7 @@
 				"1756DB7A472D8954"
 				"3232324752FB8750"
 			]
-			description: ["Pose un lingot d'acier, une perle et un diamant de mana sur la plaque et envoie-lui du mana pour forger du &aTerrasteel&r."]
+			description: ["{hxpack.quest.botania.terrasteel.desc.1}"]
 			id: "3B703192E3C3B8B2"
 			rewards: [{
 				count: 2
@@ -595,15 +595,15 @@
 				item: "botania:terrasteel_ingot"
 				type: "item"
 			}]
-			title: "Le Terrasteel"
+			title: "{hxpack.quest.botania.terrasteel.title}"
 			x: 4.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["3B703192E3C3B8B2"]
 			description: [
-				"Construis le &dPortail d'Alfheim&r en bois vivant et active-le avec ta baguette. Deux &bPylônes Natura&r posés sur des réservoirs l'alimenteront."
-				"&7Les elfes échangeront tes objets contre leurs propres matériaux."
+				"{hxpack.quest.botania.the_elven_gateway.desc.1}"
+				"{hxpack.quest.botania.the_elven_gateway.desc.2}"
 			]
 			id: "2720AA8B69815435"
 			rewards: [{
@@ -625,13 +625,13 @@
 					type: "item"
 				}
 			]
-			title: "Le Portail Elfique"
+			title: "{hxpack.quest.botania.the_elven_gateway.title}"
 			x: 5.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2720AA8B69815435"]
-			description: ["Jette des diamants de mana dans le portail pour recevoir de la &dPierre de Dragon&r."]
+			description: ["{hxpack.quest.botania.dragonstone.desc.1}"]
 			id: "18A79E60F6299361"
 			rewards: [{
 				count: 4
@@ -644,13 +644,13 @@
 				item: "botania:dragonstone"
 				type: "item"
 			}]
-			title: "Pierre de Dragon"
+			title: "{hxpack.quest.botania.dragonstone.title}"
 			x: 5.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["2720AA8B69815435"]
-			description: ["Jette de l'acier de mana dans le portail pour recevoir de l'&dElementium&r."]
+			description: ["{hxpack.quest.botania.elementium.desc.1}"]
 			id: "760DA198E8CB1145"
 			rewards: [{
 				count: 8
@@ -663,13 +663,13 @@
 				item: "botania:elementium_ingot"
 				type: "item"
 			}]
-			title: "L'Elementium"
+			title: "{hxpack.quest.botania.elementium.title}"
 			x: 6.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["2720AA8B69815435"]
-			description: ["Jette des perles de mana dans le portail pour recevoir de la &dPoussière de Fée&r."]
+			description: ["{hxpack.quest.botania.pixie_dust.desc.1}"]
 			id: "046CBAF599D7E622"
 			rewards: [{
 				count: 16
@@ -682,13 +682,13 @@
 				item: "botania:pixie_dust"
 				type: "item"
 			}]
-			title: "Poussière de Fée"
+			title: "{hxpack.quest.botania.pixie_dust.title}"
 			x: 4.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["2720AA8B69815435"]
-			description: ["Jette du bois vivant dans le portail pour recevoir du &dBois de Rêve&r."]
+			description: ["{hxpack.quest.botania.dreamwood.desc.1}"]
 			id: "4F475654C5FBAB1B"
 			rewards: [{
 				count: 8
@@ -701,15 +701,15 @@
 				item: "botania:dreamwood"
 				type: "item"
 			}]
-			title: "Le Bois de Rêve"
+			title: "{hxpack.quest.botania.dreamwood.title}"
 			x: 6.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["2FD02D110AAD3612"]
 			description: [
-				"Les &eÉtincelles&r transportent le mana entre les réservoirs et d'autres blocs sans passer par un diffuseur."
-				"&7Pose-en une sur chaque réservoir pour créer un réseau."
+				"{hxpack.quest.botania.sparks.desc.1}"
+				"{hxpack.quest.botania.sparks.desc.2}"
 			]
 			id: "198652EDD2BD4A96"
 			rewards: [{
@@ -723,7 +723,7 @@
 				item: "botania:spark"
 				type: "item"
 			}]
-			title: "Les Étincelles"
+			title: "{hxpack.quest.botania.sparks.title}"
 			x: 1.0d
 			y: 1.0d
 		}
@@ -732,7 +732,7 @@
 				"760DA198E8CB1145"
 				"4F475654C5FBAB1B"
 			]
-			description: ["L'&dInfuseur de Mana&r de Mythic Botany permet de créer des alliages encore plus puissants, comme l'&6Alfsteel&r."]
+			description: ["{hxpack.quest.botania.the_mana_infuser.desc.1}"]
 			id: "4A2F4682D8B00723"
 			rewards: [{
 				count: 4
@@ -745,13 +745,13 @@
 				item: "mythicbotany:mana_infuser"
 				type: "item"
 			}]
-			title: "L'Infuseur de Mana"
+			title: "{hxpack.quest.botania.the_mana_infuser.title}"
 			x: 8.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["4A2F4682D8B00723"]
-			description: ["Forge de l'&6Alfsteel&r dans l'Infuseur de Mana : le métal le plus résistant de la magie elfique."]
+			description: ["{hxpack.quest.botania.alfsteel.desc.1}"]
 			id: "6BC746FE07512E11"
 			rewards: [{
 				id: "69D8C6D1A2472699"
@@ -763,13 +763,13 @@
 				item: "mythicbotany:alfsteel_ingot"
 				type: "item"
 			}]
-			title: "L'Alfsteel"
+			title: "{hxpack.quest.botania.alfsteel.title}"
 			x: 8.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["6BC746FE07512E11"]
-			description: ["Une version renforcée des pylônes elfiques, forgée en &6Alfsteel&r."]
+			description: ["{hxpack.quest.botania.the_alfsteel_pylon.desc.1}"]
 			id: "2840E6092CC6E6EE"
 			rewards: [{
 				id: "7D125BF71E6A10F9"
@@ -781,15 +781,15 @@
 				item: "mythicbotany:alfsteel_pylon"
 				type: "item"
 			}]
-			title: "Le Pylône d'Alfsteel"
+			title: "{hxpack.quest.botania.the_alfsteel_pylon.title}"
 			x: 8.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2840E6092CC6E6EE"]
 			description: [
-				"Prépare l'arène : une &fBalise&r active entourée de quatre &dPylônes de Gaïa&r. Fais un clic droit sur la balise avec un lingot de Terrasteel pour invoquer le &5Gardien de Gaïa&r."
-				"&7Lis bien le Lexica avant le combat : l'arène doit être dégagée et le boss est impitoyable."
+				"{hxpack.quest.botania.gaia_guardian_i.desc.1}"
+				"{hxpack.quest.botania.gaia_guardian_i.desc.2}"
 			]
 			icon: "botania:gaia_head"
 			id: "48A5E5047B1A072F"
@@ -819,15 +819,15 @@
 					value: 1L
 				}
 			]
-			title: "Gardien de Gaïa I"
+			title: "{hxpack.quest.botania.gaia_guardian_i.title}"
 			x: 8.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["48A5E5047B1A072F"]
 			description: [
-				"Invoque la version renforcée du Gardien avec un &dLingot de Gaïa&r. Il peut lâcher le &eDé du Destin&r."
-				"&7Prépare-toi bien, ce combat est bien plus dur que le premier."
+				"{hxpack.quest.botania.gaia_guardian_ii.desc.1}"
+				"{hxpack.quest.botania.gaia_guardian_ii.desc.2}"
 			]
 			icon: "botania:dice"
 			id: "1AECD2ED34971837"
@@ -849,13 +849,13 @@
 					type: "item"
 				}
 			]
-			title: "Gardien de Gaïa II"
+			title: "{hxpack.quest.botania.gaia_guardian_ii.title}"
 			x: 8.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["4A2F4682D8B00723"]
-			description: ["Fabrique le &6Gjallarhorn&r. Il te permettra de recueillir l'eau sacrée de &bMímir&r."]
+			description: ["{hxpack.quest.botania.the_gjallarhorn.desc.1}"]
 			id: "262090B5AC5D0035"
 			rewards: [{
 				id: "350441A0971EB495"
@@ -867,13 +867,13 @@
 				item: "mythicbotany:gjallar_horn_empty"
 				type: "item"
 			}]
-			title: "Le Cor de Gjallar"
+			title: "{hxpack.quest.botania.the_gjallarhorn.title}"
 			x: 9.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["4A2F4682D8B00723"]
-			description: ["Une branche de l'Arbre-Monde, ingrédient clé des artefacts nordiques."]
+			description: ["{hxpack.quest.botania.yggdrasil_branch.desc.1}"]
 			id: "061C4274BF60C8D4"
 			rewards: [{
 				id: "7D82AD3B1B570CAE"
@@ -885,7 +885,7 @@
 				item: "mythicbotany:yggdrasil_branch"
 				type: "item"
 			}]
-			title: "Branche d'Yggdrasil"
+			title: "{hxpack.quest.botania.yggdrasil_branch.title}"
 			x: 9.0d
 			y: 3.5d
 		}
@@ -894,7 +894,7 @@
 				"061C4274BF60C8D4"
 				"262090B5AC5D0035"
 			]
-			description: ["Remplis ton Gjallarhorn avec l'eau du &bPuits de Mímir&r."]
+			description: ["{hxpack.quest.botania.m_mir_s_water.desc.1}"]
 			id: "0C502597EAE56966"
 			rewards: [{
 				id: "30E332E9E51B8A0D"
@@ -906,7 +906,7 @@
 				item: "mythicbotany:gjallar_horn_full"
 				type: "item"
 			}]
-			title: "L'Eau de Mímir"
+			title: "{hxpack.quest.botania.m_mir_s_water.title}"
 			x: 10.0d
 			y: 4.0d
 		}
@@ -915,22 +915,22 @@
 				"0C502597EAE56966"
 				"48A5E5047B1A072F"
 			]
-			description: ["Après avoir bu l'&bEau du Puits de Mímir&r, le Gardien de Gaïa pourra lâcher la &6Tablette de Fimbultyr&r !"]
+			description: ["{hxpack.quest.botania.the_fimbultyr_tablet.desc.1}"]
 			id: "62C252C354D1775D"
 			tasks: [{
 				id: "088736BCB9D824A4"
 				item: "mythicbotany:fimbultyr_tablet"
 				type: "item"
 			}]
-			title: "La Tablette de Fimbultyr"
+			title: "{hxpack.quest.botania.the_fimbultyr_tablet.title}"
 			x: 10.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["62C252C354D1775D"]
 			description: [
-				"Le &dPorte-Rune Central&r et ses &dPorte-Runes&r forment l'autel des rituels nordiques."
-				"&7Dispose les runes autour du porte-rune central en suivant les motifs du Lexica."
+				"{hxpack.quest.botania.the_rune_ritual.desc.1}"
+				"{hxpack.quest.botania.the_rune_ritual.desc.2}"
 			]
 			id: "2B75EEEA114F8223"
 			rewards: [{
@@ -952,59 +952,59 @@
 					type: "item"
 				}
 			]
-			title: "Le Rituel des Runes"
+			title: "{hxpack.quest.botania.the_rune_ritual.title}"
 			x: 11.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["2B75EEEA114F8223"]
-			description: ["Le légendaire marteau de Thor, forgé grâce au rituel des runes."]
+			description: ["{hxpack.quest.botania.mj_llnir.desc.1}"]
 			id: "42382AC1537D2603"
 			tasks: [{
 				id: "0B54C8AF61ECD922"
 				item: "mythicbotany:mjoellnir"
 				type: "item"
 			}]
-			title: "Mjöllnir"
+			title: "{hxpack.quest.botania.mj_llnir.title}"
 			x: 11.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2B75EEEA114F8223"]
-			description: ["Obtenu par un rituel runique, ce sang est la base d'un hydromel légendaire."]
+			description: ["{hxpack.quest.botania.kvasir_s_blood.desc.1}"]
 			id: "2F41A21A78266FB7"
 			tasks: [{
 				id: "7119330CCF92E50F"
 				item: "mythicbotany:kvasir_blood"
 				type: "item"
 			}]
-			title: "Le Sang de Kvasir"
+			title: "{hxpack.quest.botania.kvasir_s_blood.title}"
 			x: 11.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2F41A21A78266FB7"]
-			description: ["Transforme le Sang de Kvasir en &6Hydromel de Kvasir&r."]
+			description: ["{hxpack.quest.botania.kvasir_s_mead.desc.1}"]
 			id: "20E990CA58B98058"
 			tasks: [{
 				id: "744DD79DC79D59B4"
 				item: "mythicbotany:kvasir_mead"
 				type: "item"
 			}]
-			title: "L'Hydromel de Kvasir"
+			title: "{hxpack.quest.botania.kvasir_s_mead.title}"
 			x: 11.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["20E990CA58B98058"]
-			description: ["Pour entrer dans &aAlfheim&r, tu dois boire l'&6Hydromel de Kvasir&r !"]
+			description: ["{hxpack.quest.botania.the_elven_realm.desc.1}"]
 			id: "3EA7B2BBD16371A0"
 			tasks: [{
 				dimension: "mythicbotany:alfheim"
 				id: "7844F287AA513406"
 				type: "dimension"
 			}]
-			title: "Le Royaume des Elfes"
+			title: "{hxpack.quest.botania.the_elven_realm.title}"
 			x: 11.5d
 			y: 4.0d
 		}
@@ -1014,8 +1014,8 @@
 				"18A79E60F6299361"
 			]
 			description: [
-				"Le &dComposite de Botania&r condense toute ta maîtrise de la magie florale."
-				"&7Il te sera indispensable pour l'endgame."
+				"{hxpack.quest.botania.botania_composite.desc.1}"
+				"{hxpack.quest.botania.botania_composite.desc.2}"
 			]
 			hide_dependency_lines: true
 			id: "1AF70E21A4B6F191"
@@ -1031,7 +1031,7 @@
 				item: "hxpack:botania_composite"
 				type: "item"
 			}]
-			title: "Composite Botanique"
+			title: "{hxpack.quest.botania.botania_composite.title}"
 			x: 13.0d
 			y: 1.0d
 		}

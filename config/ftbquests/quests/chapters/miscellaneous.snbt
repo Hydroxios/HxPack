@@ -13,6 +13,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			description: ["{hxpack.quest.miscellaneous.psd.desc}"]
 			id: "0FEF372763211DCF"
 			tasks: [{
 				id: "70046F0E4DDC95E6"
@@ -24,6 +25,7 @@
 		}
 		{
 			dependencies: ["0FEF372763211DCF"]
+			description: ["{hxpack.quest.miscellaneous.machine_tiny.desc}"]
 			id: "2104B4CB486AE078"
 			tasks: [{
 				id: "7011DEC1420A179A"
@@ -35,6 +37,7 @@
 		}
 		{
 			dependencies: ["2104B4CB486AE078"]
+			description: ["{hxpack.quest.miscellaneous.machine_small.desc}"]
 			id: "359A03FA60E2E68B"
 			tasks: [{
 				id: "38042C12154F7EC2"
@@ -46,6 +49,7 @@
 		}
 		{
 			dependencies: ["359A03FA60E2E68B"]
+			description: ["{hxpack.quest.miscellaneous.machine_normal.desc}"]
 			id: "7E3038013B40973D"
 			tasks: [{
 				id: "1F734526EA561528"
@@ -57,6 +61,7 @@
 		}
 		{
 			dependencies: ["7E3038013B40973D"]
+			description: ["{hxpack.quest.miscellaneous.machine_large.desc}"]
 			id: "72FA95EADE7BE1C3"
 			tasks: [{
 				id: "00E86D6CE792ED08"
@@ -68,6 +73,7 @@
 		}
 		{
 			dependencies: ["72FA95EADE7BE1C3"]
+			description: ["{hxpack.quest.miscellaneous.machine_giant.desc}"]
 			id: "4B47C7F49EF6FC8E"
 			tasks: [{
 				id: "4EFB65AFC4C093F5"
@@ -79,6 +85,7 @@
 		}
 		{
 			dependencies: ["4B47C7F49EF6FC8E"]
+			description: ["{hxpack.quest.miscellaneous.machine_maximum.desc}"]
 			id: "046AAA3EAFE70D08"
 			tasks: [{
 				id: "7E59567C5225A5F1"
@@ -89,6 +96,7 @@
 			y: 0.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.stone_wand.desc}"]
 			id: "519DD16890F95CB5"
 			tasks: [{
 				id: "2475BBD3911382C0"
@@ -107,6 +115,7 @@
 		}
 		{
 			dependencies: ["519DD16890F95CB5"]
+			description: ["{hxpack.quest.miscellaneous.iron_wand.desc}"]
 			id: "44B7F4E2D201F6AB"
 			tasks: [{
 				id: "343F540F5E2DF361"
@@ -125,6 +134,7 @@
 		}
 		{
 			dependencies: ["44B7F4E2D201F6AB"]
+			description: ["{hxpack.quest.miscellaneous.diamond_wand.desc}"]
 			id: "6F10107B8C41AFA4"
 			tasks: [{
 				id: "66014F4393334E11"
@@ -143,6 +153,7 @@
 		}
 		{
 			dependencies: ["6F10107B8C41AFA4"]
+			description: ["{hxpack.quest.miscellaneous.infinity_wand.desc}"]
 			id: "3D2C5BFD4B836933"
 			tasks: [{
 				id: "49FD6D2E120A3CFE"
@@ -159,6 +170,7 @@
 			y: 1.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.jetpack_wood.desc}"]
 			id: "487136CF2D39E022"
 			rewards: [{
 				count: 8
@@ -184,6 +196,7 @@
 		}
 		{
 			dependencies: ["487136CF2D39E022"]
+			description: ["{hxpack.quest.miscellaneous.jetpack_stone.desc}"]
 			id: "097ABC3A7DE2A596"
 			rewards: [{
 				count: 2
@@ -209,6 +222,7 @@
 		}
 		{
 			dependencies: ["097ABC3A7DE2A596"]
+			description: ["{hxpack.quest.miscellaneous.jetpack_iron.desc}"]
 			id: "5BC9EFF170C4CA77"
 			rewards: [{
 				count: 8
@@ -234,6 +248,7 @@
 		}
 		{
 			dependencies: ["5BC9EFF170C4CA77"]
+			description: ["{hxpack.quest.miscellaneous.jetpack_gold.desc}"]
 			id: "2FF432F404E6B651"
 			rewards: [{
 				count: 8
@@ -259,6 +274,7 @@
 		}
 		{
 			dependencies: ["2FF432F404E6B651"]
+			description: ["{hxpack.quest.miscellaneous.jetpack_diamond.desc}"]
 			id: "15D6ADF8CF300265"
 			rewards: [{
 				count: 4
@@ -284,6 +300,7 @@
 		}
 		{
 			dependencies: ["15D6ADF8CF300265"]
+			description: ["{hxpack.quest.miscellaneous.jetpack_emerald.desc}"]
 			id: "7529D37CA418CDA6"
 			rewards: [{
 				count: 4
@@ -309,6 +326,7 @@
 		}
 		{
 			dependencies: ["18E9E321A8F12D78"]
+			description: ["{hxpack.quest.miscellaneous.loot_fabricator.desc}"]
 			id: "2A714E2534B3C705"
 			rewards: [{
 				count: 8
@@ -326,6 +344,7 @@
 		}
 		{
 			dependencies: ["18E9E321A8F12D78"]
+			description: ["{hxpack.quest.miscellaneous.sim_chamber.desc}"]
 			id: "6E794AF1B9516860"
 			rewards: [{
 				count: 8
@@ -342,6 +361,7 @@
 			y: -3.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.deep_learner.desc}"]
 			id: "18E9E321A8F12D78"
 			rewards: [{
 				id: "35206C67B8DC0E24"
@@ -364,6 +384,7 @@
 			y: -4.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_saw.desc}"]
 			id: "6A8056D6A5476776"
 			tasks: [{
 				id: "3C04EB8224C59DCD"
@@ -374,6 +395,7 @@
 			y: -4.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_fan.desc}"]
 			id: "77D765E1463A88F8"
 			tasks: [{
 				id: "50B79BC33F3874F2"
@@ -384,6 +406,7 @@
 			y: -4.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_conveyor.desc}"]
 			id: "0B40071C49B1237C"
 			tasks: [{
 				id: "796B9F293530C7BD"
@@ -394,6 +417,7 @@
 			y: -4.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_tank_sink.desc}"]
 			id: "333B33ADC820BD89"
 			tasks: [{
 				id: "174161E7779F1C27"
@@ -404,6 +428,7 @@
 			y: -5.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_xp_tap.desc}"]
 			id: "687E254F7B847B83"
 			tasks: [{
 				id: "5AFD9436C22B4122"
@@ -414,6 +439,7 @@
 			y: -5.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_ender_inhibitor.desc}"]
 			id: "357C67249009B66A"
 			tasks: [{
 				id: "07D522EECE21E4BB"
@@ -424,6 +450,7 @@
 			y: -5.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_absorption_hopper.desc}"]
 			id: "0C17E38D730B8AAA"
 			tasks: [{
 				id: "1030C54B1E2C4C8B"
@@ -434,6 +461,7 @@
 			y: -6.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.mgu_mob_swab.desc}"]
 			id: "3288B8EA3E187CCA"
 			rewards: [{
 				id: "436ADC46F3C3B3D5"
@@ -450,6 +478,7 @@
 		}
 		{
 			dependencies: ["3288B8EA3E187CCA"]
+			description: ["{hxpack.quest.miscellaneous.mgu_rotten_egg.desc}"]
 			id: "383B9D270734C5AE"
 			tasks: [{
 				id: "41C21199FB295B05"
@@ -460,6 +489,7 @@
 			y: -6.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.ender_chest.desc}"]
 			id: "2DB1663937DC4B6A"
 			tasks: [{
 				id: "0B766059D374D3BD"
@@ -470,6 +500,7 @@
 			y: -6.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.ender_tank.desc}"]
 			id: "7B7D1888009E4D58"
 			tasks: [{
 				id: "75B24AE0B17368A6"
@@ -480,6 +511,7 @@
 			y: -5.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.sstorage_chest.desc}"]
 			id: "4A42F780B5358F44"
 			rewards: [{
 				id: "79D6B3816BAAB0F6"
@@ -508,6 +540,7 @@
 		}
 		{
 			dependencies: ["4A42F780B5358F44"]
+			description: ["{hxpack.quest.miscellaneous.sstorage_iron.desc}"]
 			id: "2B594E7E967449F9"
 			rewards: [{
 				id: "28C12D87B02801E2"
@@ -536,6 +569,7 @@
 		}
 		{
 			dependencies: ["2B594E7E967449F9"]
+			description: ["{hxpack.quest.miscellaneous.sstorage_gold.desc}"]
 			id: "3904263A91F0362B"
 			rewards: [{
 				id: "08DCBA7E7749FBF8"
@@ -564,6 +598,7 @@
 		}
 		{
 			dependencies: ["3904263A91F0362B"]
+			description: ["{hxpack.quest.miscellaneous.sstorage_diamond.desc}"]
 			id: "53C921C725C1662B"
 			rewards: [{
 				id: "29DB432F3BE5BFD3"
@@ -592,6 +627,7 @@
 		}
 		{
 			dependencies: ["53C921C725C1662B"]
+			description: ["{hxpack.quest.miscellaneous.sstorage_netherite.desc}"]
 			id: "51E6BA6D80EA37CC"
 			rewards: [{
 				id: "70298F34BE288D6E"
@@ -619,6 +655,7 @@
 			y: -2.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.backpack.desc}"]
 			id: "254BD96FEDFD44CB"
 			tasks: [{
 				id: "062E69B02CD8F775"
@@ -649,6 +686,7 @@
 		}
 		{
 			dependencies: ["254BD96FEDFD44CB"]
+			description: ["{hxpack.quest.miscellaneous.backpack_iron.desc}"]
 			id: "7905700A8CF7579F"
 			tasks: [{
 				id: "7E4BD089C9B403D9"
@@ -685,6 +723,7 @@
 		}
 		{
 			dependencies: ["7905700A8CF7579F"]
+			description: ["{hxpack.quest.miscellaneous.backpack_gold.desc}"]
 			id: "707FE77A6766B800"
 			tasks: [{
 				id: "52F42DC542F651D5"
@@ -725,6 +764,7 @@
 		}
 		{
 			dependencies: ["707FE77A6766B800"]
+			description: ["{hxpack.quest.miscellaneous.backpack_diamond.desc}"]
 			id: "3D5E68F830B3E5A8"
 			tasks: [{
 				id: "65D2F06A89944495"
@@ -773,6 +813,7 @@
 		}
 		{
 			dependencies: ["3D5E68F830B3E5A8"]
+			description: ["{hxpack.quest.miscellaneous.backpack_netherite.desc}"]
 			id: "61777245008FF378"
 			tasks: [{
 				id: "7E1FD43ED689398C"
@@ -828,6 +869,7 @@
 			y: -2.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.heart_amulet.desc}"]
 			id: "3A16024735F9B379"
 			rewards: [{
 				id: "3B6869082027B71B"
@@ -844,6 +886,7 @@
 		}
 		{
 			dependencies: ["3A16024735F9B379"]
+			description: ["{hxpack.quest.miscellaneous.red_canister.desc}"]
 			id: "2C23C01316E296F4"
 			rewards: [{
 				id: "0E9CBF846D4E0C08"
@@ -861,6 +904,7 @@
 		}
 		{
 			dependencies: ["3A16024735F9B379"]
+			description: ["{hxpack.quest.miscellaneous.green_canister.desc}"]
 			id: "3B4BC09DFBF3D33B"
 			rewards: [{
 				id: "04E9D591C92EA979"
@@ -878,6 +922,7 @@
 		}
 		{
 			dependencies: ["3A16024735F9B379"]
+			description: ["{hxpack.quest.miscellaneous.yellow_canister.desc}"]
 			id: "2B043071576E6336"
 			rewards: [{
 				id: "0860D94253986BAC"
@@ -895,6 +940,7 @@
 		}
 		{
 			dependencies: ["3A16024735F9B379"]
+			description: ["{hxpack.quest.miscellaneous.blue_canister.desc}"]
 			id: "5DB07EB146DC5FD3"
 			rewards: [{
 				id: "40463E37703E0E72"
@@ -917,6 +963,7 @@
 				"3B4BC09DFBF3D33B"
 				"5DB07EB146DC5FD3"
 			]
+			description: ["{hxpack.quest.miscellaneous.soul_amulet.desc}"]
 			id: "11AD8042806A9863"
 			rewards: [{
 				id: "0ABB1998483D10F1"
@@ -933,6 +980,7 @@
 		}
 		{
 			dependencies: ["11AD8042806A9863"]
+			description: ["{hxpack.quest.miscellaneous.soul_canister.desc}"]
 			id: "4D716FE0445D914D"
 			rewards: [{
 				id: "231E3E15BC899D9E"
@@ -949,6 +997,7 @@
 			y: -3.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.waystone.desc}"]
 			id: "5D64B4DFA5DFBB42"
 			rewards: [{
 				id: "43D18A0145DA4070"
@@ -964,6 +1013,7 @@
 			y: -6.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.warp_stone.desc}"]
 			id: "537698BE0D800913"
 			rewards: [{
 				id: "1757AADB3AD2DB9E"
@@ -986,6 +1036,7 @@
 			y: -5.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.builder.desc}"]
 			id: "1C288AF9F6E862EC"
 			tasks: [{
 				id: "015030508A9A36F8"
@@ -996,6 +1047,7 @@
 			y: 1.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.crafter1.desc}"]
 			id: "6EF4277FBBEBF482"
 			tasks: [{
 				id: "007A49B64F260C32"
@@ -1007,6 +1059,7 @@
 		}
 		{
 			dependencies: ["6EF4277FBBEBF482"]
+			description: ["{hxpack.quest.miscellaneous.crafter2.desc}"]
 			id: "3516550A7B86E892"
 			tasks: [{
 				id: "39B45C5B5C752D71"
@@ -1018,6 +1071,7 @@
 		}
 		{
 			dependencies: ["3516550A7B86E892"]
+			description: ["{hxpack.quest.miscellaneous.crafter3.desc}"]
 			id: "51860C019E61BC54"
 			tasks: [{
 				id: "6431DA8FF3E3A564"
@@ -1028,6 +1082,7 @@
 			y: 1.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.pipez_wrench.desc}"]
 			id: "5572E169BA207E6A"
 			tasks: [{
 				id: "0572D6C7BC53F4CA"
@@ -1039,6 +1094,7 @@
 		}
 		{
 			dependencies: ["5572E169BA207E6A"]
+			description: ["{hxpack.quest.miscellaneous.item_pipe.desc}"]
 			id: "23A123002B434DB8"
 			tasks: [{
 				id: "1D8E92BAE812D52D"
@@ -1050,6 +1106,7 @@
 		}
 		{
 			dependencies: ["5572E169BA207E6A"]
+			description: ["{hxpack.quest.miscellaneous.fluid_pipe.desc}"]
 			id: "4FDD839C3B6E4EC2"
 			tasks: [{
 				id: "44627711EC3FC46E"
@@ -1061,6 +1118,7 @@
 		}
 		{
 			dependencies: ["5572E169BA207E6A"]
+			description: ["{hxpack.quest.miscellaneous.energy_pipe.desc}"]
 			id: "68F31D231324F51E"
 			tasks: [{
 				id: "29B685B8477E32AB"
@@ -1076,6 +1134,7 @@
 				"68F31D231324F51E"
 				"4FDD839C3B6E4EC2"
 			]
+			description: ["{hxpack.quest.miscellaneous.universal_pipe.desc}"]
 			id: "1ADECCFC0BD2DC05"
 			tasks: [{
 				id: "4429A73BA0A32B64"
@@ -1087,6 +1146,7 @@
 		}
 		{
 			dependencies: ["5572E169BA207E6A"]
+			description: ["{hxpack.quest.miscellaneous.basic_upgrade.desc}"]
 			id: "10EE331F4087F0FD"
 			tasks: [{
 				id: "52905DBC30B76A75"
@@ -1098,6 +1158,7 @@
 		}
 		{
 			dependencies: ["10EE331F4087F0FD"]
+			description: ["{hxpack.quest.miscellaneous.improved_upgrade.desc}"]
 			id: "0F985C976B1E28F5"
 			tasks: [{
 				id: "5F70B7F4F7972AEA"
@@ -1109,6 +1170,7 @@
 		}
 		{
 			dependencies: ["0F985C976B1E28F5"]
+			description: ["{hxpack.quest.miscellaneous.advanced_upgrade.desc}"]
 			id: "613B7E0FD34F8CB6"
 			tasks: [{
 				id: "25F15DD721481B83"
@@ -1120,6 +1182,7 @@
 		}
 		{
 			dependencies: ["613B7E0FD34F8CB6"]
+			description: ["{hxpack.quest.miscellaneous.ultimate_upgrade.desc}"]
 			id: "1F791287B4B2F204"
 			tasks: [{
 				id: "73663156762D3BB8"
@@ -1130,6 +1193,7 @@
 			y: 0.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.time_in_a_bottle.desc}"]
 			id: "4F9B2D60E43B5534"
 			tasks: [{
 				id: "36F0502746AC5DD8"
@@ -1144,6 +1208,7 @@
 			y: -5.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.basic_magnet.desc}"]
 			id: "712BC7409E284A6B"
 			rewards: [{
 				id: "1E7B67AE23E39290"
@@ -1165,6 +1230,7 @@
 		}
 		{
 			dependencies: ["712BC7409E284A6B"]
+			description: ["{hxpack.quest.miscellaneous.advanced_magnet.desc}"]
 			id: "028347E2BC58CEA5"
 			rewards: [{
 				id: "70D87E7E98192721"
@@ -1185,6 +1251,7 @@
 			y: 0.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.finding_biomes.desc}"]
 			id: "6CE24CB7C5064809"
 			tasks: [{
 				id: "2B80C75F03992197"
@@ -1195,11 +1262,12 @@
 				}
 				type: "item"
 			}]
-			title: "Finding Biomes"
+			title: "{hxpack.quest.miscellaneous.finding_biomes.title}"
 			x: 3.0d
 			y: -0.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.finding_structures.desc}"]
 			id: "5F70DA7E835B17DF"
 			tasks: [{
 				id: "08B517FC7284775F"
@@ -1210,11 +1278,12 @@
 				}
 				type: "item"
 			}]
-			title: "Finding Structures"
+			title: "{hxpack.quest.miscellaneous.finding_structures.title}"
 			x: 3.0d
 			y: 0.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.elevator.desc}"]
 			id: "60C0A7CA808F54E3"
 			tasks: [{
 				id: "187F8C1D90A45A42"
@@ -1225,6 +1294,7 @@
 			y: -0.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.sleeping_bag.desc}"]
 			id: "398ACE840C2F0E1F"
 			tasks: [{
 				id: "1ABEA069A07C93AC"
@@ -1235,6 +1305,7 @@
 			y: 0.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.tempad.desc}"]
 			id: "04AC6AF4F79CFF01"
 			tasks: [{
 				id: "5674EE9234821A5A"
@@ -1249,6 +1320,7 @@
 			y: -4.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.drawer.desc}"]
 			id: "3B9C18061B51A6A9"
 			tasks: [{
 				id: "03E489196B38142B"
@@ -1260,6 +1332,7 @@
 		}
 		{
 			dependencies: ["3B9C18061B51A6A9"]
+			description: ["{hxpack.quest.miscellaneous.storage_controller.desc}"]
 			id: "4C67DA6A51ACFB5F"
 			tasks: [
 				{
@@ -1287,6 +1360,7 @@
 		}
 		{
 			dependencies: ["3B9C18061B51A6A9"]
+			description: ["{hxpack.quest.miscellaneous.compacting_drawer.desc}"]
 			id: "0EF2AF613921AF01"
 			tasks: [
 				{
@@ -1305,6 +1379,7 @@
 		}
 		{
 			dependencies: ["3B9C18061B51A6A9"]
+			description: ["{hxpack.quest.miscellaneous.fluid_drawer.desc}"]
 			id: "33D3B695FE5AFF06"
 			tasks: [{
 				id: "60F274F64B253BB1"
@@ -1316,6 +1391,7 @@
 		}
 		{
 			dependencies: ["3B9C18061B51A6A9"]
+			description: ["{hxpack.quest.miscellaneous.void_upgrade.desc}"]
 			id: "6D74D0A844E3D48F"
 			tasks: [{
 				id: "3D6F83C5D28CEA3B"
@@ -1327,6 +1403,7 @@
 		}
 		{
 			dependencies: ["3B9C18061B51A6A9"]
+			description: ["{hxpack.quest.miscellaneous.copper_upgrade.desc}"]
 			id: "0CABAA864902382E"
 			tasks: [{
 				id: "48740467293F1D61"
@@ -1338,6 +1415,7 @@
 		}
 		{
 			dependencies: ["0CABAA864902382E"]
+			description: ["{hxpack.quest.miscellaneous.gold_upgrade.desc}"]
 			id: "07FB0B473BC6BB28"
 			tasks: [{
 				id: "5BB787C3DDF5B7BA"
@@ -1349,6 +1427,7 @@
 		}
 		{
 			dependencies: ["07FB0B473BC6BB28"]
+			description: ["{hxpack.quest.miscellaneous.diamond_upgrade.desc}"]
 			id: "69AEA7488A054B7C"
 			tasks: [{
 				id: "675B1223BD23DE4C"
@@ -1360,6 +1439,7 @@
 		}
 		{
 			dependencies: ["69AEA7488A054B7C"]
+			description: ["{hxpack.quest.miscellaneous.netherite_upgrade.desc}"]
 			id: "79FC5FBAA70F611C"
 			tasks: [{
 				id: "331457DCA8587215"
@@ -1371,6 +1451,7 @@
 		}
 		{
 			dependencies: ["3B9C18061B51A6A9"]
+			description: ["{hxpack.quest.miscellaneous.io_upgrades.desc}"]
 			id: "1AD481CF422F7E5F"
 			rewards: [
 				{
@@ -1396,11 +1477,12 @@
 					type: "item"
 				}
 			]
-			title: "I/O Upgrades"
+			title: "{hxpack.quest.miscellaneous.io_upgrades.title}"
 			x: -9.5d
 			y: -1.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.megatorch.desc}"]
 			id: "5E5D5F32EA6EF3AE"
 			rewards: [{
 				id: "3B08675A1A118852"
@@ -1416,6 +1498,7 @@
 			y: -2.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.feral_flare.desc}"]
 			id: "29DD2842D643C6FC"
 			rewards: [{
 				count: 2
@@ -1433,6 +1516,7 @@
 		}
 		{
 			dependencies: ["1C288AF9F6E862EC"]
+			description: ["{hxpack.quest.miscellaneous.shape_card.desc}"]
 			id: "4B62542693B6F081"
 			tasks: [{
 				id: "70BD896A8D0660A8"
@@ -1444,6 +1528,7 @@
 		}
 		{
 			dependencies: ["1C288AF9F6E862EC"]
+			description: ["{hxpack.quest.miscellaneous.shape_card_void.desc}"]
 			id: "16013337302E05E0"
 			tasks: [{
 				id: "4DE03F427CAD63EB"
@@ -1454,6 +1539,7 @@
 			y: 0.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.angel_ring.desc}"]
 			id: "123CFA4688B8C5E9"
 			rewards: [{
 				id: "4D24BCBE00886A4A"
@@ -1469,6 +1555,7 @@
 			y: -6.0d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.flux_dust.desc}"]
 			id: "56B7E5A0D3B6B8FF"
 			tasks: [{
 				id: "2C5F651DD0CFC386"
@@ -1480,6 +1567,7 @@
 		}
 		{
 			dependencies: ["56B7E5A0D3B6B8FF"]
+			description: ["{hxpack.quest.miscellaneous.flux_core.desc}"]
 			id: "1224153369403B1F"
 			rewards: [{
 				count: 8
@@ -1497,6 +1585,7 @@
 		}
 		{
 			dependencies: ["1224153369403B1F"]
+			description: ["{hxpack.quest.miscellaneous.flux_block.desc}"]
 			id: "6AB02F0FB9DCBD3A"
 			rewards: [{
 				count: 4
@@ -1514,6 +1603,7 @@
 		}
 		{
 			dependencies: ["6AB02F0FB9DCBD3A"]
+			description: ["{hxpack.quest.miscellaneous.flux_controller.desc}"]
 			id: "108B35585392A60E"
 			rewards: [{
 				count: 4
@@ -1531,6 +1621,7 @@
 		}
 		{
 			dependencies: ["6AB02F0FB9DCBD3A"]
+			description: ["{hxpack.quest.miscellaneous.flux_io.desc}"]
 			id: "7867A7991986E988"
 			rewards: [
 				{
@@ -1556,12 +1647,13 @@
 					type: "item"
 				}
 			]
-			title: "I/O"
+			title: "{hxpack.quest.miscellaneous.io.title}"
 			x: 10.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["6AB02F0FB9DCBD3A"]
+			description: ["{hxpack.quest.miscellaneous.basic_flux_storage.desc}"]
 			id: "20FC8121E057CA97"
 			rewards: [{
 				id: "2A2640275AB8ADED"
@@ -1579,6 +1671,7 @@
 		}
 		{
 			dependencies: ["20FC8121E057CA97"]
+			description: ["{hxpack.quest.miscellaneous.herculean_flux_storage.desc}"]
 			id: "0407424F61B4A001"
 			rewards: [{
 				id: "7EB3C4E95015F053"
@@ -1596,6 +1689,7 @@
 		}
 		{
 			dependencies: ["0407424F61B4A001"]
+			description: ["{hxpack.quest.miscellaneous.gargantuan_flux_storage.desc}"]
 			id: "5B8F99D81E71751B"
 			rewards: [{
 				id: "7D0F0C41BEE682B7"
@@ -1613,6 +1707,7 @@
 		}
 		{
 			dependencies: ["6AB02F0FB9DCBD3A"]
+			description: ["{hxpack.quest.miscellaneous.flux_configurator.desc}"]
 			id: "7AFDB638A8AC8DD9"
 			rewards: [{
 				count: 8
@@ -1630,6 +1725,7 @@
 		}
 		{
 			dependencies: ["57F265F87B1B9A8D"]
+			description: ["{hxpack.quest.miscellaneous.sp_1.desc}"]
 			id: "67E04BB72C0C407F"
 			rewards: [{
 				id: "59602487AF2F256F"
@@ -1646,6 +1742,7 @@
 		}
 		{
 			dependencies: ["67E04BB72C0C407F"]
+			description: ["{hxpack.quest.miscellaneous.sp_2.desc}"]
 			id: "50AAC24420204F18"
 			rewards: [{
 				id: "14917CA8C9035E77"
@@ -1662,6 +1759,7 @@
 		}
 		{
 			dependencies: ["50AAC24420204F18"]
+			description: ["{hxpack.quest.miscellaneous.sp_3.desc}"]
 			id: "4ED98D58169BF256"
 			rewards: [{
 				id: "7EC6CCDAA3A0B87A"
@@ -1678,6 +1776,7 @@
 		}
 		{
 			dependencies: ["4ED98D58169BF256"]
+			description: ["{hxpack.quest.miscellaneous.sp_4.desc}"]
 			id: "17CB395EE3A7230D"
 			rewards: [{
 				id: "25EF50D0EF2A9BEE"
@@ -1694,6 +1793,7 @@
 		}
 		{
 			dependencies: ["17CB395EE3A7230D"]
+			description: ["{hxpack.quest.miscellaneous.sp_5.desc}"]
 			id: "73CFE4EEB0B864D1"
 			rewards: [{
 				id: "7BB2F73B7A2F81C5"
@@ -1710,6 +1810,7 @@
 		}
 		{
 			dependencies: ["73CFE4EEB0B864D1"]
+			description: ["{hxpack.quest.miscellaneous.sp_6.desc}"]
 			id: "6C092ADC55D9C4E3"
 			rewards: [{
 				id: "25F360B51AE85BE6"
@@ -1726,6 +1827,7 @@
 		}
 		{
 			dependencies: ["6C092ADC55D9C4E3"]
+			description: ["{hxpack.quest.miscellaneous.sp_7.desc}"]
 			id: "5AF30ED3F49B4837"
 			rewards: [{
 				id: "71E1372D7944D9C4"
@@ -1742,6 +1844,7 @@
 		}
 		{
 			dependencies: ["5AF30ED3F49B4837"]
+			description: ["{hxpack.quest.miscellaneous.sp_8.desc}"]
 			id: "08FE962B64B8F1A8"
 			rewards: [{
 				id: "120109D09C72F5F6"
@@ -1758,6 +1861,7 @@
 		}
 		{
 			dependencies: ["08FE962B64B8F1A8"]
+			description: ["{hxpack.quest.miscellaneous.sp_wyvern.desc}"]
 			id: "2BF8D44FF16C1B1C"
 			rewards: [{
 				id: "03879738D90E5AA4"
@@ -1774,6 +1878,7 @@
 		}
 		{
 			dependencies: ["2BF8D44FF16C1B1C"]
+			description: ["{hxpack.quest.miscellaneous.sp_draconic.desc}"]
 			id: "09128FA76A20A0E3"
 			rewards: [{
 				id: "3F5E8A1C5B8727EB"
@@ -1790,6 +1895,7 @@
 		}
 		{
 			dependencies: ["09128FA76A20A0E3"]
+			description: ["{hxpack.quest.miscellaneous.sp_chaotic.desc}"]
 			id: "75E6E84989197B11"
 			rewards: [{
 				id: "13404CB2CE6EAC77"
@@ -1806,6 +1912,7 @@
 		}
 		{
 			dependencies: ["0DBAF89D60C29FDB"]
+			description: ["{hxpack.quest.miscellaneous.sp_infinity.desc}"]
 			id: "3B417AC9A5D478BF"
 			rewards: [{
 				id: "4A0BA2FEAF459437"
@@ -1822,6 +1929,7 @@
 		}
 		{
 			dependencies: ["67E04BB72C0C407F"]
+			description: ["{hxpack.quest.miscellaneous.sp_efficiency.desc}"]
 			id: "2606A22F9F52E4DF"
 			rewards: [{
 				id: "16D9780F0A362A1B"
@@ -1838,6 +1946,7 @@
 		}
 		{
 			dependencies: ["67E04BB72C0C407F"]
+			description: ["{hxpack.quest.miscellaneous.sp_traversal.desc}"]
 			id: "5C586508858FF33D"
 			rewards: [{
 				id: "499895845A213C83"
@@ -1854,6 +1963,7 @@
 		}
 		{
 			dependencies: ["67E04BB72C0C407F"]
+			description: ["{hxpack.quest.miscellaneous.sp_capacity.desc}"]
 			id: "595ECAC0FD5E11A3"
 			rewards: [{
 				id: "684557354CFEABF4"
@@ -1870,6 +1980,7 @@
 		}
 		{
 			dependencies: ["67E04BB72C0C407F"]
+			description: ["{hxpack.quest.miscellaneous.sp_block_charging.desc}"]
 			id: "6C10522636FFE221"
 			rewards: [{
 				id: "71092629BD0CF5CA"
@@ -1885,6 +1996,7 @@
 			y: 5.5d
 		}
 		{
+			description: ["{hxpack.quest.miscellaneous.cave_key.desc}"]
 			id: "6BC288481DCF7736"
 			rewards: [{
 				count: 4
@@ -1902,6 +2014,7 @@
 		}
 		{
 			dependencies: ["75E6E84989197B11"]
+			description: ["{hxpack.quest.miscellaneous.sp_neutronium.desc}"]
 			id: "0DBAF89D60C29FDB"
 			rewards: [{
 				id: "44CAF15A896373B2"
@@ -1917,5 +2030,5 @@
 			y: 5.0d
 		}
 	]
-	title: "Miscellaneous"
+	title: "{hxpack.quest.miscellaneous.title}"
 }
